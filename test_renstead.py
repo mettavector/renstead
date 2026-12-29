@@ -99,6 +99,7 @@ class RensteadTests(unittest.TestCase):
     def test_static_build_and_local_server(self):
         dist = build_static.build()
         self.assertTrue((dist / "index.html").is_file())
+        self.assertTrue((dist / "favicon.svg").is_file())
         self.assertTrue((dist / "scene3d.bundle.js").is_file())
         self.assertTrue((dist / "catalog.json").is_file())
         self.assertTrue((dist / ".nojekyll").is_file())
@@ -122,6 +123,13 @@ class RensteadTests(unittest.TestCase):
                 html = r.read().decode("utf-8")
                 self.assertIn("Renstead", html)
                 self.assertIn("scene3d.bundle.js", html)
+                self.assertIn("favicon.svg", html)
+            with urllib.request.urlopen(f"http://127.0.0.1:{port}/favicon.svg") as r:
+                self.assertEqual(r.status, 200)
+                self.assertIn("svg", r.headers.get("Content-Type", "").lower())
+            with urllib.request.urlopen(f"http://127.0.0.1:{port}/styles.css") as r:
+                self.assertEqual(r.status, 200)
+                self.assertIn("[hidden] { display: none !important; }", r.read().decode("utf-8"))
             with urllib.request.urlopen(f"http://127.0.0.1:{port}/scene3d.bundle.js") as r:
                 self.assertEqual(r.status, 200)
                 self.assertIn("javascript", r.headers.get("Content-Type", "").lower())
