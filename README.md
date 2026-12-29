@@ -29,9 +29,9 @@ You can also click **Refresh GitHub** or **Pin / Unpin Featured Win** inside the
 python3 build_static.py  # or: npm run build
 ```
 
-Writes a self-contained static bundle (`index.html`, `styles.css`, `app.js`, `catalog.json`, `.nojekyll`) to `docs/` for GitHub Pages (`main` branch, `/docs` folder).
+Writes a self-contained static bundle (`index.html`, `styles.css`, `app.js`, `catalog.json`, `.nojekyll`) to `docs/`.
 
-For automated daily GitHub Actions syncing without local runs, copy `scripts/deploy-pages.workflow.yml` into `.github/workflows/deploy-pages.yml` (requires GitHub `workflow` scope or adding via the GitHub web UI) and switch Pages source to **GitHub Actions**.
+GitHub Pages is deployed automatically by `.github/workflows/deploy-pages.yml` on every push to `main`, via manual dispatch, and on a deterministic daily schedule (`14:00 UTC`), running `sync.py`, `build_static.py`, and the unit tests with `GITHUB_TOKEN`.
 
 ## Test
 
