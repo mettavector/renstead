@@ -208,5 +208,19 @@
     "impactMetric": "Audits portable dialysis equipment weight specs",
     "benefit": "Tracks verifying what components are included in published portable dialysis machine weights for patient travel planning.",
     "verificationSummary": "Compiled manufacturer weight disclosures and open gaps."
+  },
+  "https://github.com/Pritha17/Nephron-Mg_Ca_transport/pull/1": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "8 / 8 male & female DCT ACE-inhibition targets restored (1.0x → 0.5x)",
+    "benefit": "Fixes a comparison-instead-of-assignment typo (== vs =) in set_params.py:848 that silently dropped 50% ACE inhibition across distal convoluted tubule (DCT) NCC, Na-K-ATPase, and ENaC transporters.",
+    "verificationSummary": "Reproduced 1.0x uninhibited transporter activities across all 8 male and female rat DCT targets on fresh HEAD fcce5c6; after patching, all 8 targets scale to exact 0.5x while 9 non-target DCT transporters, mTAL ACE targets, and NCC-70 controls remain unchanged."
+  },
+  "https://github.com/Durbek-Gafur/hemodialysis/pull/1": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Eliminates orthogonal-axis bounce corruption & skipped particle updates",
+    "benefit": "Fixes wall-bounce clamping in physics.py so boundary collisions adjust only the colliding axis instead of shifting both X and Y coordinates, and prevents list mutation during update() from skipping neighboring solute particles.",
+    "verificationSummary": "Reproduced -15.0 px spurious Y-axis shift on X-wall collisions and frozen neighboring particles after membrane removal on HEAD 352ef04; after patching, orthogonal error is 0.0 px, all particles update, and interior particle trajectories remain identical."
   }
 }
