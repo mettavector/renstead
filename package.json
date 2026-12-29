@@ -6,7 +6,12 @@
   "scripts": {
     "dev": "python3 server.py",
     "sync": "python3 sync.py",
+    "build:3d": "./node_modules/.bin/esbuild src/scene3d.mjs --bundle --minify --format=iife --outfile=web/scene3d.bundle.js",
     "build": "python3 build_static.py",
     "test": "python3 -B -m unittest discover -s . -p 'test_*.py' -v"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.12",
+    "three": "^0.180.0"
   }
 }

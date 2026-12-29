@@ -2,9 +2,11 @@
 
 **Renstead** is the open-source contribution showcase for a computational nephrology NeoLab—tracking verified pull requests, issues, and upstream adoptions across kidney simulation, transport physics, hemodynamics, and kidney care access repositories.
 
-## Scope
+## Scope & 3D Stack Atlas
 
 `sync.py` enforces a strict repository allowlist defined in `data/repos.json`. Only pull requests and issues belonging to those computational nephrology and biomedical simulation repositories are included in the catalog and published site.
+
+`data/stack.json` maps both the **Biological Nephron** and **Dialysis & Artificial Kidney** simulation chains across active Renstead repos, adopted candidate SOTA repos, and under-modeled open research whitespaces, rendered interactively via `src/scene3d.mjs` (pre-bundled locally into `web/scene3d.bundle.js` with `npm run build:3d` so CI stays fast and Python-only).
 
 ## Run locally
 
@@ -29,7 +31,7 @@ You can also click **Refresh GitHub** or **Pin / Unpin Featured Win** inside the
 python3 build_static.py  # or: npm run build
 ```
 
-Writes a self-contained static bundle (`index.html`, `styles.css`, `app.js`, `catalog.json`, `.nojekyll`) to `docs/`.
+Writes a self-contained static bundle (`index.html`, `styles.css`, `app.js`, `scene3d.bundle.js`, `catalog.json`, `.nojekyll`) to `docs/`.
 
 GitHub Pages is deployed automatically by `.github/workflows/deploy-pages.yml` on every push to `main`, via manual dispatch, and on a deterministic daily schedule (`14:00 UTC`), running `sync.py`, `build_static.py`, and the unit tests with `GITHUB_TOKEN`.
 

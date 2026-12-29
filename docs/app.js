@@ -3,9 +3,13 @@ const esc = (s) =>
   String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
 let catalog = null;
+let scene3d = null;
 const state = {
-  status: "OPEN",  // 'OPEN' | 'MERGED' | 'ALL'
-  type: "ALL",     // 'ALL' | 'PR' | 'Issue'
+  track: "kidney",
+  stageId: "pct",
+  stageFilterRepos: null, // null | { label: string, repos: Set<string> }
+  status: "OPEN",
+  type: "ALL",
   repo: "",
   query: "",
   selectedDate: "",
@@ -33,11 +37,156 @@ function stateBadge(st) {
   return `<span class="badge ${cls}">${label}</span>`;
 }
 
+// ==================== HERO 3D CFD FLOW FIELD + PARALLAX ====================
+function initFlowFieldHero() {
+  const canvas = $("#flowCanvas");
+  if (!canvas) return;
+  const ctx = canvas.getContext("2d");
+  const canvasLayer = $("#canvasLayer");
+  const hudLayer = $("#hudLayer");
+  const heroContent = $("#heroContent");
+  const scrollCue = $("#scrollCue");
+
+  const C1 = [52, 211, 153];   // viridian (#34d399)
+  const C2 = [234, 179, 8];    // warm gold (#eab308)
+  const C3 = [167, 243, 208];  // pale mint (#a7f3d0)
+  const C1L = [5, 150, 105];
+  const C2L = [180, 83, 9];
+  const C3L = [16, 185, 129];
+
+  let width = 1000, height = 600;
+  let scrollProgress = 0;
+  let pointerX = 0, pointerY = 0;
+  let smoothPX = 0, smoothPY = 0;
+  let t = 0;
+
+  const streamlines = [];
+  for (let s = 0; s < 26; s++) {
+    const row = (s / 25 - 0.5) * 2.6;
+    const zOff = Math.sin(s * 1.7) * 0.85;
+    const pts = [];
+    for (let i = 0; i < 48; i++) {
+      const u = i / 47;
+      const x = (u - 0.5) * 4.4;
+      const dist2 = x * x * 0.55 + row * row * 1.4;
+      const deflect = Math.exp(-dist2 * 0.9) * (row >= 0 ? 0.65 : -0.65);
+      const y = row + deflect + Math.sin(x * 1.5 + s * 0.4) * 0.10;
+      const z = zOff * (1 - 0.25 * Math.exp(-dist2)) + Math.cos(x * 1.1 + s) * 0.16;
+      pts.push({ x, y, z, u });
+    }
+    streamlines.push({ pts, seed: s });
+  }
+
+  const rgba = (arr, a) => `rgba(${arr[0]}, ${arr[1]}, ${arr[2]}, ${a.toFixed(3)})`;
+
+  function resize() {
+    const rect = canvasLayer.getBoundingClientRect();
+    width = Math.max(300, rect.width);
+    height = Math.max(300, rect.height);
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.round(width * dpr);
+    canvas.height = Math.round(height * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+
+  function project(x, y, z, rotY, rotX, shiftX, shiftY, scale) {
+    const cy = Math.cos(rotY), sy = Math.sin(rotY);
+    const x1 = x * cy - z * sy;
+    const z1 = x * sy + z * cy;
+    const cx = Math.cos(rotX), sx = Math.sin(rotX);
+    const y2 = y * cx - z1 * sx;
+    const z2 = y * sx + z1 * cx;
+    const fov = 5.2;
+    const p = fov / (fov + z2 + 2.8);
+    return { sx: width * shiftX + x1 * scale * p, sy: height * shiftY + y2 * scale * p, z: z2, p };
+  }
+
+  function draw() {
+    t += 0.009;
+    smoothPX += (pointerX - smoothPX) * 0.06;
+    smoothPY += (pointerY - smoothPY) * 0.06;
+    ctx.clearRect(0, 0, width, height);
+
+    const isLight = document.documentElement.getAttribute("data-theme") === "light";
+    const glow1 = isLight ? "rgba(5, 150, 105, 0.14)" : "rgba(52, 211, 153, 0.20)";
+    const glow2 = isLight ? "rgba(180, 83, 9, 0.06)" : "rgba(234, 179, 8, 0.09)";
+
+    const gx = width * 0.67 + smoothPX * 16;
+    const gy = height * 0.44 - scrollProgress * 22 + smoothPY * 10;
+    const grad = ctx.createRadialGradient(gx, gy, 10, gx, gy, Math.max(width, height) * 0.55);
+    grad.addColorStop(0, glow1);
+    grad.addColorStop(0.45, glow2);
+    grad.addColorStop(1, "rgba(0,0,0,0)");
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, width, height);
+
+    const rotY = (t * 0.45 + scrollProgress * 1.25 + smoothPX * 0.35) * 0.45 - 0.25;
+    const rotX = (0.30 + Math.sin(t * 0.35) * 0.10 + scrollProgress * 0.40 - smoothPY * 0.22) * 0.7;
+    const baseScale = Math.min(width, height) * 0.38 * (1 + scrollProgress * 0.12) * 0.82;
+
+    streamlines.forEach((line, idx) => {
+      const proj = line.pts.map((pt) => {
+        const wave = Math.sin(t * 2.0 - pt.u * 7.0 + idx * 0.3) * 0.06;
+        return project(pt.x, pt.y + wave, pt.z, rotY, rotX, 0.62, 0.44, baseScale);
+      });
+      const pal = isLight ? [C1L, C2L, C3L] : [C1, C2, C3];
+      const col = pal[idx % 3];
+
+      ctx.lineWidth = 1.15;
+      ctx.strokeStyle = rgba(col, isLight ? 0.25 : 0.28);
+      ctx.beginPath();
+      for (let i = 0; i < proj.length; i++) {
+        if (i === 0) ctx.moveTo(proj[i].sx, proj[i].sy);
+        else ctx.lineTo(proj[i].sx, proj[i].sy);
+      }
+      ctx.stroke();
+
+      const head = (t * 0.22 + idx * 0.13 + scrollProgress * 0.4) % 1;
+      const hi = Math.floor(head * (proj.length - 6));
+      ctx.lineWidth = 2.4;
+      ctx.strokeStyle = rgba(col, 0.88);
+      ctx.beginPath();
+      for (let j = 0; j < 6; j++) {
+        const pt = proj[hi + j];
+        if (j === 0) ctx.moveTo(pt.sx, pt.sy);
+        else ctx.lineTo(pt.sx, pt.sy);
+      }
+      ctx.stroke();
+    });
+
+    requestAnimationFrame(draw);
+  }
+
+  function onScroll() {
+    const sy = window.scrollY || 0;
+    scrollProgress = Math.max(0, Math.min(1, sy / 420));
+    canvasLayer.style.transform = `translate3d(0, ${(sy * 0.36).toFixed(1)}px, 0) scale(${(1 + scrollProgress * 0.06).toFixed(3)})`;
+    hudLayer.style.transform = `translate3d(0, ${(sy * 0.22).toFixed(1)}px, 0)`;
+    hudLayer.style.opacity = Math.max(0, 1 - scrollProgress * 1.4).toFixed(3);
+    heroContent.style.transform = `translate3d(0, ${(-sy * 0.11).toFixed(1)}px, 0)`;
+    heroContent.style.opacity = Math.max(0.15, 1 - scrollProgress * 1.05).toFixed(3);
+    scrollCue.style.opacity = Math.max(0, 1 - scrollProgress * 3.5).toFixed(3);
+  }
+
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("mousemove", (e) => {
+    pointerX = (e.clientX / Math.max(1, window.innerWidth) - 0.5) * 2;
+    pointerY = (e.clientY / Math.max(1, window.innerHeight) - 0.5) * 2;
+  });
+  window.addEventListener("resize", resize);
+
+  resize();
+  onScroll();
+  requestAnimationFrame(draw);
+}
+
+// ==================== THEME ====================
 function applyTheme(theme) {
   document.documentElement.setAttribute("data-theme", theme);
   localStorage.setItem("renstead-theme", theme);
   $("#themeLabel").textContent = theme === "dark" ? "Light" : "Dark";
   $("#themeIcon").textContent = theme === "dark" ? "☀" : "◐";
+  scene3d?.setTheme(theme);
 }
 
 function initTheme() {
@@ -49,7 +198,7 @@ function initTheme() {
   };
 }
 
-function showStatus(msg, isError = false) {
+function showStatus(msg) {
   const el = $("#statusBanner");
   if (!msg) {
     el.hidden = true;
@@ -58,11 +207,9 @@ function showStatus(msg, isError = false) {
   }
   el.hidden = false;
   el.textContent = msg;
-  el.style.borderColor = isError ? "var(--clay)" : "";
 }
 
 async function fetchCatalog() {
-  // Try local Python API first; fall back seamlessly to static ./catalog.json for deployed bundles
   try {
     const res = await fetch("/api/catalog", { cache: "no-store" });
     if (res.ok) return await res.json();
@@ -72,39 +219,165 @@ async function fetchCatalog() {
   return await res.json();
 }
 
+// ==================== KPIs ====================
 function renderKPIs() {
   const s = catalog.stats;
   const kpis = [
     { val: s.openPRs, label: "Open PRs", accent: true },
-    { val: (s.mergedPRs || 0) + (s.adoptions || 0), label: "Merged & Adopted Upstream", accent: false },
-    { val: s.reposImproved, label: "Kidney & Transport Repos", accent: true },
+    { val: (s.mergedPRs || 0) + (s.adoptions || 0), label: "Merged & Upstream Adopted", accent: false },
+    { val: s.reposImproved, label: "Active Kidney Repos", accent: true },
     { val: s.openIssues, label: "Open Issues", accent: false },
   ];
   $("#kpiGrid").innerHTML = kpis
     .map(
       (k) => `
       <div class="kpi">
+        <div class="kpi-k">${esc(k.label)}</div>
         <div class="kpi-val ${k.accent ? "accent" : ""}">${k.val}</div>
-        <div class="kpi-label">${esc(k.label)}</div>
       </div>`
     )
     .join("");
 }
 
+// ==================== 3D STACK EXPLORER ====================
+function currentTrackObj() {
+  const list = catalog.stack?.tracks || [];
+  return list.find((t) => t.id === state.track) || list[0];
+}
+
+function renderStackUI() {
+  const tr = currentTrackObj();
+  if (!tr) return;
+  if (!tr.stages.some((s) => s.id === state.stageId)) {
+    state.stageId = tr.stages[0].id;
+  }
+
+  $("#stageTabs").innerHTML = tr.stages
+    .map(
+      (st) => `
+      <button type="button" class="stage-tab tier-${st.tier} ${st.id === state.stageId ? "on" : ""}" data-stage-tab="${esc(st.id)}">
+        <span class="dot-tier dot-${st.tier === "whitespace" ? "ws" : st.tier}"></span>
+        <span>${esc(st.code)} · ${esc(st.name)}</span>
+      </button>`
+    )
+    .join("");
+
+  const st = tr.stages.find((s) => s.id === state.stageId) || tr.stages[0];
+  const activeRepos = st.activeRepos || [];
+  const matchingCount = catalog.items.filter((it) => activeRepos.includes(it.repo)).length;
+
+  const activeHtml = activeRepos.length
+    ? `<div>
+        <div class="stage-block-label">Active Renstead Repos (${matchingCount} tracked items)</div>
+        <div class="stage-chips">
+          ${activeRepos.map((r) => `<button type="button" class="repo-chip" data-filter-repo="${esc(r)}">${esc(r)}</button>`).join("")}
+        </div>
+        <div style="margin-top:8px">
+          <button type="button" class="btn" id="filterStageLedgerBtn">Filter Ledger to this stage (${matchingCount}) ↓</button>
+        </div>
+      </div>`
+    : `<div class="muted" style="font-size:12px">No active Renstead PRs at this stage yet—see candidate repos and research whitespaces below.</div>`;
+
+  const candHtml = (st.candidateRepos || []).length
+    ? `<div>
+        <div class="stage-block-label">Adopted Candidate Repos (SOTA Targets)</div>
+        <div class="cand-list">
+          ${st.candidateRepos
+            .map(
+              (c) => `
+              <div class="cand-item">
+                <a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">${esc(c.repo)} ↗</a>
+                <div class="cand-note">${esc(c.note)}</div>
+              </div>`
+            )
+            .join("")}
+        </div>
+      </div>`
+    : "";
+
+  const wsHtml = (st.whitespaces || []).length
+    ? st.whitespaces
+        .map(
+          (w) => `
+          <div class="ws-callout">
+            <strong>Open Research Whitespace</strong>
+            ${esc(w)}
+          </div>`
+        )
+        .join("")
+    : "";
+
+  $("#stageDetail").innerHTML = `
+    <div class="stage-detail-top">
+      <h3>${esc(st.code)} · ${esc(st.name)}</h3>
+      <span class="scale-tag">${esc(st.scale)}</span>
+    </div>
+    <p class="muted" style="margin:0;line-height:1.5">${esc(st.summary)}</p>
+    ${activeHtml}
+    ${candHtml}
+    ${wsHtml}
+  `;
+
+  const filterBtn = $("#filterStageLedgerBtn");
+  if (filterBtn) {
+    filterBtn.onclick = () => {
+      state.stageFilterRepos = { label: `${st.code} · ${st.name}`, repos: new Set(activeRepos) };
+      state.repo = "";
+      $("#repoFilter").value = "";
+      state.status = "ALL";
+      $("#stateGroup").querySelectorAll(".seg").forEach((b) => b.classList.toggle("on", b.dataset.state === "ALL"));
+      renderTable();
+      $("#ledger").scrollIntoView({ behavior: "smooth", block: "start" });
+    };
+  }
+
+  // Whitespaces strip
+  const wsList = catalog.stack?.whitespaces || [];
+  $("#whitespacesGrid").innerHTML = wsList
+    .map(
+      (w) => `
+      <button type="button" class="ws-card" data-ws-track="${esc(w.track)}" data-ws-stage="${esc(w.stageId)}">
+        <div class="ws-card-title">${esc(w.title)}</div>
+        <div class="ws-card-body">${esc(w.summary)}</div>
+      </button>`
+    )
+    .join("");
+}
+
+function init3DAtlas() {
+  const canvas = $("#scene3dCanvas");
+  const overlay = $("#scene3dOverlay");
+  if (!canvas || typeof window.createRenstead3D !== "function") {
+    $("#scene3dFallback").hidden = false;
+    return;
+  }
+  scene3d = window.createRenstead3D({
+    canvas,
+    overlay,
+    onSelectStage: (stageId) => {
+      state.stageId = stageId;
+      renderStackUI();
+    },
+  });
+  if (!scene3d) {
+    $("#scene3dFallback").hidden = false;
+  } else {
+    scene3d.selectStage(state.stageId);
+  }
+}
+
+// ==================== 365-DAY CONTRIBUTION GRAPH ====================
 function renderHeatmap() {
   const hm = catalog.heatmap365;
   $("#heatmapSummary").textContent =
     `${hm.totalContributions} NeoLab PRs & issues across ${hm.activeDays} active days (${fmtDayIso(hm.startDate)} – ${fmtDayIso(hm.endDate)})`;
 
-  // Pad start to Sunday so rows align with Sun..Sat
   const [sy, sm, sd] = hm.startDate.split("-").map(Number);
   const startDow = new Date(Date.UTC(sy, sm - 1, sd)).getUTCDay();
   const cells = [];
   for (let i = 0; i < startDow; i++) cells.push(null);
   for (const d of hm.days) cells.push(d);
 
-  // Month labels positioned at first column containing a new month,
-  // enforcing a >= 2-column gap (skipping a tiny leading partial week like Dec 30-31 before Jan)
   const weeks = Math.ceil(cells.length / 7);
   const monthCols = new Array(weeks).fill("");
   let lastMonth = -1;
@@ -115,7 +388,6 @@ function renderHeatmap() {
       if (!c) continue;
       const m = Number(c.date.slice(5, 7)) - 1;
       if (m !== lastMonth) {
-        // If column 0 only has a few trailing days and column 1 starts the next month, skip col 0 label
         const nextColFirst = cells[(w + 1) * 7];
         const nextMonth = nextColFirst ? Number(nextColFirst.date.slice(5, 7)) - 1 : m;
         if (w === 0 && nextMonth !== m) {
@@ -156,6 +428,7 @@ function renderHeatmap() {
   }
 }
 
+// ==================== FEATURED WINS ====================
 function renderFeatured() {
   const byUrl = new Map(catalog.items.map((it) => [it.url, it]));
   const wins = (catalog.featuredUrls || []).map((u) => byUrl.get(u)).filter(Boolean);
@@ -182,6 +455,7 @@ function renderFeatured() {
     .join("");
 }
 
+// ==================== CONTRIBUTIONS LEDGER ====================
 function updateRepoFilterOptions() {
   const repos = [...new Set(catalog.items.map((it) => it.repo))].sort((a, b) => a.localeCompare(b));
   const sel = $("#repoFilter");
@@ -203,6 +477,7 @@ function filteredItems() {
     if (state.status !== "ALL" && it.state !== state.status) return false;
     if (state.type !== "ALL" && it.type !== state.type) return false;
     if (state.repo && it.repo !== state.repo) return false;
+    if (state.stageFilterRepos && !state.stageFilterRepos.repos.has(it.repo)) return false;
     if (state.selectedDate && (it.createdAt || "").slice(0, 10) !== state.selectedDate) return false;
     if (q) {
       const hay = [it.repo, "#" + it.number, it.title, it.benefit, it.repoPurpose, it.nephrologyImpact, it.category].join(" ").toLowerCase();
@@ -216,6 +491,14 @@ function renderTable() {
   $("#stateOpenCount").textContent = catalog.items.filter((it) => it.state === "OPEN").length;
   $("#stateMergedCount").textContent = catalog.items.filter((it) => it.state === "MERGED").length;
   $("#stateAllCount").textContent = catalog.items.length;
+
+  const clearStageBtn = $("#clearStageBtn");
+  if (state.stageFilterRepos) {
+    clearStageBtn.hidden = false;
+    clearStageBtn.textContent = `Stage: ${state.stageFilterRepos.label} ×`;
+  } else {
+    clearStageBtn.hidden = true;
+  }
 
   const list = filteredItems();
   const statusLabel = state.status === "ALL" ? "all states" : state.status.toLowerCase();
@@ -263,15 +546,15 @@ function renderTable() {
     .join("");
 }
 
+// ==================== DETAIL DRAWER ====================
 function openDrawer(url) {
   const it = catalog.items.find((x) => x.url === url);
   if (!it) return;
   state.selectedUrl = url;
   const isPinned = (catalog.featuredUrls || []).includes(it.url) && it.featured;
-  const pinBtn =
-    catalog.localMode
-      ? `<button class="btn" id="pinToggleBtn">${isPinned ? "★ Unpin Featured Win" : "☆ Pin to Featured Wins"}</button>`
-      : "";
+  const pinBtn = catalog.localMode
+    ? `<button class="btn" id="pinToggleBtn">${isPinned ? "★ Unpin Featured Win" : "☆ Pin to Featured Wins"}</button>`
+    : "";
 
   $("#drawerContent").innerHTML = `
     <div class="drawer-top">
@@ -288,7 +571,7 @@ function openDrawer(url) {
     </div>
     ${it.impactMetric ? `<div class="win-metric">${esc(it.impactMetric)}</div>` : ""}
     <div class="drawer-actions">
-      <a class="btn btn-primary" href="${esc(it.url)}" target="_blank" rel="noopener noreferrer">Open on GitHub ↗</a>
+      <a class="btn-cta" href="${esc(it.url)}" target="_blank" rel="noopener noreferrer">Open on GitHub ↗</a>
       ${pinBtn}
     </div>
     <div class="detail-box">
@@ -340,7 +623,7 @@ function openDrawer(url) {
         renderFeatured();
         openDrawer(it.url);
       } catch (err) {
-        showStatus(err.message, true);
+        showStatus(err.message);
       } finally {
         pinEl.disabled = false;
       }
@@ -354,7 +637,7 @@ function closeDrawer() {
   $("#detailDrawer").hidden = true;
 }
 
-// Floating tooltip management (heatmap cells & nephrology info icons)
+// ==================== TOOLTIP ====================
 function showTooltip(target, html) {
   const tt = $("#tooltip");
   tt.innerHTML = html;
@@ -368,12 +651,69 @@ function showTooltip(target, html) {
   tt.style.top = `${top}px`;
   tt.style.left = `${left}px`;
 }
-
 function hideTooltip() {
   $("#tooltip").hidden = true;
 }
 
+// ==================== EVENTS ====================
 function bindEvents() {
+  // 3D track switch
+  $("#trackGroup").addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-track]");
+    if (!btn) return;
+    state.track = btn.dataset.track;
+    $("#trackGroup").querySelectorAll(".seg").forEach((b) => b.classList.toggle("on", b === btn));
+    const tr = currentTrackObj();
+    state.stageId = tr?.stages?.[0]?.id || "";
+    scene3d?.setTrack(state.track);
+    scene3d?.selectStage(state.stageId);
+    renderStackUI();
+  });
+
+  // Stage tab click
+  $("#stageTabs").addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-stage-tab]");
+    if (!btn) return;
+    state.stageId = btn.dataset.stageTab;
+    scene3d?.selectStage(state.stageId);
+    renderStackUI();
+  });
+
+  // Click active repo chip inside stage inspector -> filter ledger to that repo
+  $("#stageDetail").addEventListener("click", (e) => {
+    const chip = e.target.closest("[data-filter-repo]");
+    if (!chip) return;
+    state.stageFilterRepos = null;
+    state.repo = chip.dataset.filterRepo;
+    $("#repoFilter").value = state.repo;
+    state.status = "ALL";
+    $("#stateGroup").querySelectorAll(".seg").forEach((b) => b.classList.toggle("on", b.dataset.state === "ALL"));
+    renderTable();
+    $("#ledger").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+
+  // Click whitespace card -> jump 3D camera to that track & stage
+  $("#whitespacesGrid").addEventListener("click", (e) => {
+    const card = e.target.closest("[data-ws-stage]");
+    if (!card) return;
+    const nextTrack = card.dataset.wsTrack;
+    const nextStage = card.dataset.wsStage;
+    if (nextTrack !== state.track) {
+      state.track = nextTrack;
+      $("#trackGroup").querySelectorAll(".seg").forEach((b) => b.classList.toggle("on", b.dataset.track === state.track));
+      scene3d?.setTrack(state.track);
+    }
+    state.stageId = nextStage;
+    scene3d?.selectStage(nextStage);
+    renderStackUI();
+    $("#atlas3d").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+
+  $("#zoomInBtn").onclick = () => scene3d?.zoomBy(-1.4);
+  $("#zoomOutBtn").onclick = () => scene3d?.zoomBy(1.4);
+  $("#reset3dBtn").onclick = () => scene3d?.resetView();
+
+  // Ledger controls
   $("#stateGroup").addEventListener("click", (e) => {
     const btn = e.target.closest("[data-state]");
     if (!btn) return;
@@ -392,11 +732,16 @@ function bindEvents() {
   };
   $("#repoFilter").onchange = (e) => {
     state.repo = e.target.value;
+    state.stageFilterRepos = null;
     renderTable();
   };
   $("#clearDateBtn").onclick = () => {
     state.selectedDate = "";
     renderHeatmap();
+    renderTable();
+  };
+  $("#clearStageBtn").onclick = () => {
+    state.stageFilterRepos = null;
     renderTable();
   };
 
@@ -436,7 +781,7 @@ function bindEvents() {
     renderTable();
   });
 
-  // Nephrology info icon hover/focus (table & featured wins)
+  // Nephrology info icon hover/focus
   const showNephro = (e) => {
     const btn = e.target.closest(".info-btn[data-nephro-url]");
     if (!btn) return;
@@ -453,7 +798,7 @@ function bindEvents() {
     if (e.target.closest(".info-btn[data-nephro-url]")) hideTooltip();
   });
 
-  // Open detail drawer on clicking Featured Win card or Table row
+  // Detail drawer trigger
   document.addEventListener("click", (e) => {
     if (e.target.closest("[data-stop-row]") || e.target.closest(".info-btn")) return;
     const trigger = e.target.closest("[data-open-url]");
@@ -469,7 +814,6 @@ function bindEvents() {
       openDrawer(document.activeElement.dataset.openUrl);
     }
   });
-
   $("#drawerBackdrop").onclick = closeDrawer;
 
   // Refresh from GitHub (local mode only)
@@ -486,18 +830,19 @@ function bindEvents() {
       renderAll();
       if (state.selectedUrl) openDrawer(state.selectedUrl);
     } catch (err) {
-      showStatus(err.message, true);
+      showStatus(err.message);
     } finally {
       btn.disabled = false;
-      btn.textContent = "↻ Refresh GitHub";
+      btn.textContent = "↻ Refresh";
     }
   };
 }
 
 function renderAll() {
-  $("#syncStamp").textContent = catalog.generatedAt ? `Synced ${fmtDate(catalog.generatedAt)}` : "";
+  $("#syncStamp").textContent = catalog.generatedAt ? `SYNCED ${fmtDate(catalog.generatedAt).toUpperCase()}` : "";
   $("#refreshBtn").hidden = !catalog.localMode;
   renderKPIs();
+  renderStackUI();
   renderHeatmap();
   renderFeatured();
   updateRepoFilterOptions();
@@ -506,12 +851,14 @@ function renderAll() {
 
 async function boot() {
   initTheme();
+  initFlowFieldHero();
   bindEvents();
   try {
     catalog = await fetchCatalog();
     renderAll();
+    init3DAtlas();
   } catch (err) {
-    showStatus(err.message, true);
+    showStatus(err.message);
   }
 }
 

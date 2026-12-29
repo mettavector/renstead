@@ -15,6 +15,7 @@ DATA_DIR = ROOT / "data"
 REPOS_FILE = DATA_DIR / "repos.json"
 OVERRIDES_FILE = DATA_DIR / "overrides.json"
 ADOPTIONS_FILE = DATA_DIR / "adoptions.json"
+STACK_FILE = DATA_DIR / "stack.json"
 CATALOG_FILE = DATA_DIR / "catalog.json"
 DEFAULT_ACCOUNT = "mettavector"
 
@@ -199,6 +200,7 @@ def build_catalog(
     repos_meta: dict,
     overrides: dict,
     adoptions: list[dict],
+    stack: dict | None = None,
     account: str = DEFAULT_ACCOUNT,
 ) -> dict:
     now = dt.datetime.now(dt.timezone.utc)
@@ -278,6 +280,7 @@ def build_catalog(
         "generatedAt": now.isoformat(),
         "stats": stats,
         "adoptions": adoptions,
+        "stack": stack or {},
         "heatmap365": build_heatmap_365(items, today),
         "featuredUrls": [x["url"] for x in featured],
         "repos": repos_meta,
@@ -289,8 +292,9 @@ def sync_live(account: str = DEFAULT_ACCOUNT) -> dict:
     repos_meta = load_json(REPOS_FILE, {})
     overrides = load_json(OVERRIDES_FILE, {})
     adoptions = load_json(ADOPTIONS_FILE, [])
+    stack = load_json(STACK_FILE, {})
     raw_items = fetch_github_items(account, set(repos_meta.keys()))
-    catalog = build_catalog(raw_items, repos_meta, overrides, adoptions, account=account)
+    catalog = build_catalog(raw_items, repos_meta, overrides, adoptions, stack=stack, account=account)
     atomic_write_json(CATALOG_FILE, catalog)
     return catalog
 

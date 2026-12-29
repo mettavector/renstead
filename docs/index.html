@@ -7,47 +7,123 @@
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <div class="brand">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-            <rect x="2.5" y="2.5" width="19" height="19" rx="6" stroke="currentColor" stroke-width="1.6"/>
-            <path d="M7.5 14.5C7.5 10.5 10.2 7.5 14.8 7.5C14.8 11.9 12.2 15.2 7.5 15.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-            <circle cx="15.5" cy="15.5" r="2" fill="var(--clay)"/>
-          </svg>
-        </span>
-        <span class="wordmark">Renstead</span>
-        <span class="brand-pill">Computational Nephrology NeoLab</span>
+  <nav class="site-nav">
+    <div class="nav-inner container">
+      <a class="brand" href="#top">
+        <span class="brand-glyph" aria-hidden="true"></span>
+        <span>Renstead</span>
+      </a>
+      <div class="nav-links">
+        <a href="#atlas3d">3D Atlas</a>
+        <a href="#activity">Activity</a>
+        <a href="#wins">Wins</a>
+        <a href="#ledger">Ledger</a>
       </div>
-      <div class="topbar-actions">
+      <div class="nav-actions">
         <span class="sync-stamp" id="syncStamp"></span>
-        <button class="btn btn-subtle" id="refreshBtn" hidden>↻ Refresh GitHub</button>
+        <button class="btn btn-subtle" id="refreshBtn" hidden>↻ Refresh</button>
         <button class="btn btn-icon" id="themeToggle" aria-label="Toggle light mode" title="Toggle dark / light theme">
           <span id="themeIcon" aria-hidden="true">☀</span>
           <span id="themeLabel">Light</span>
         </button>
       </div>
     </div>
-  </header>
+  </nav>
 
-  <main class="container">
-    <section class="hero">
-      <div class="hero-copy">
-        <div class="eyebrow">Open Scientific Infrastructure · Public Wins</div>
-        <h1>Verifying and repairing the open code behind kidney research.</h1>
-        <p class="lead">
-          Renstead tracks verified upstream fixes across computational nephrology, transport physics, and biomedical simulation—pairing plain-language impact with reproducible checks.
+  <!-- HERO: 3D CFD Flow Field + Emerald Atlas -->
+  <section id="top" class="hero">
+    <div id="canvasLayer" class="hero-canvas-layer">
+      <canvas id="flowCanvas"></canvas>
+    </div>
+    <div class="hero-vignette"></div>
+
+    <div id="hudLayer" class="hero-hud" aria-hidden="true">
+      <div class="hud-tag"><span class="hud-dot"></span><span>MICRO-LUMEN CFD // RENSTEAD</span></div>
+      <div>REYNOLDS 0.18 · ΔP 16.4 mmHg</div>
+      <div>EMERALD ATLAS · FLOW FIELD</div>
+    </div>
+
+    <div class="container hero-container">
+      <div id="heroContent" class="hero-content">
+        <div class="hero-eyebrow">Computational Nephrology NeoLab</div>
+        <h1 class="hero-title">Simulating living filtration from molecules to organs.</h1>
+        <p class="hero-sub">
+          Renstead verifies, repairs, and connects the open scientific software behind kidney physiology and artificial kidneys—pairing plain-language impact with reproducible checks.
         </p>
+        <div class="hero-actions">
+          <a class="btn-cta" href="#atlas3d">Explore 3D Stack →</a>
+          <a class="btn-glass" href="#ledger">Contributions Ledger</a>
+        </div>
       </div>
-      <div class="kpi-grid" id="kpiGrid" aria-label="Headline contribution metrics"></div>
-    </section>
+    </div>
 
+    <div id="scrollCue" class="scroll-cue" aria-hidden="true">
+      <span class="scroll-cue-line"></span>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <main class="container main-content">
     <div id="statusBanner" class="status-banner" role="status" hidden></div>
 
-    <section class="panel heatmap-panel" aria-labelledby="heatmapHeading">
+    <!-- Headline KPI Strip -->
+    <section class="kpi-grid" id="kpiGrid" aria-label="Headline contribution metrics"></section>
+
+    <!-- 3D Interactive Kidney & Artificial Kidney Stack Explorer -->
+    <section id="atlas3d" class="panel atlas-panel" aria-labelledby="atlasHeading">
       <div class="panel-head">
         <div>
+          <div class="kicker">Interactive 3D Stack &amp; Open Research Map</div>
+          <h2 id="atlasHeading">Kidney Filtration &amp; Dialysis Simulation Chain</h2>
+          <p class="muted" id="atlasSub">Drag to orbit · Click any 3D hotspot to inspect active repos, candidate SOTA targets, and open research whitespaces.</p>
+        </div>
+        <div class="segmented" role="group" aria-label="3D Track Selector" id="trackGroup">
+          <button class="seg on" data-track="kidney">Biological Nephron</button>
+          <button class="seg" data-track="dialysis">Dialysis &amp; Artificial Kidney</button>
+        </div>
+      </div>
+
+      <div class="atlas-legend">
+        <span class="leg-item"><span class="dot-tier dot-active"></span>Active Renstead repos</span>
+        <span class="leg-item"><span class="dot-tier dot-candidate"></span>Adopted candidate repos (SOTA targets)</span>
+        <span class="leg-item"><span class="dot-tier dot-ws"></span>Open research whitespaces</span>
+      </div>
+
+      <div class="atlas-grid">
+        <div class="viewer-shell">
+          <canvas id="scene3dCanvas" aria-label="Interactive 3D filtration diagram"></canvas>
+          <div id="scene3dOverlay" class="scene3d-overlay"></div>
+          <div id="scene3dFallback" class="scene3d-fallback" hidden>
+            3D WebGL unavailable in this browser—use the interactive stage list on the right to explore the chain.
+          </div>
+          <div class="viewer-controls">
+            <button type="button" class="vc-btn" id="zoomInBtn" title="Zoom in">+</button>
+            <button type="button" class="vc-btn" id="zoomOutBtn" title="Zoom out">−</button>
+            <button type="button" class="vc-btn" id="reset3dBtn" title="Reset camera">Reset</button>
+          </div>
+        </div>
+
+        <div class="stage-panel">
+          <div class="stage-tabs" id="stageTabs" role="tablist" aria-label="Flow stages"></div>
+          <div class="stage-detail" id="stageDetail"></div>
+        </div>
+      </div>
+
+      <!-- Open Research Whitespaces Strip -->
+      <div class="whitespaces-block">
+        <div class="ws-head">
+          <span class="ws-kicker">Open Research Whitespaces · Call for Contributors &amp; Labs</span>
+          <span class="muted">Under-modeled frontiers across open-source computational nephrology</span>
+        </div>
+        <div class="ws-grid" id="whitespacesGrid"></div>
+      </div>
+    </section>
+
+    <!-- 365-Day NeoLab Contribution Graph -->
+    <section id="activity" class="panel heatmap-panel" aria-labelledby="heatmapHeading">
+      <div class="panel-head">
+        <div>
+          <div class="kicker">365-Day Activity Trail</div>
           <h2 id="heatmapHeading">NeoLab Contribution Graph</h2>
           <p class="muted" id="heatmapSummary">365-day trail of NeoLab PRs and issues</p>
         </div>
@@ -75,10 +151,11 @@
       </div>
     </section>
 
-    <section class="featured-section" aria-labelledby="featuredHeading">
+    <!-- Featured Wins -->
+    <section id="wins" class="featured-section" aria-labelledby="featuredHeading">
       <div class="section-head">
         <div>
-          <div class="eyebrow">Spotlight</div>
+          <div class="kicker">Spotlight · Verified Impact</div>
           <h2 id="featuredHeading">Featured Wins</h2>
         </div>
         <p class="muted">Highest-impact verified fixes—click any card for full context and technical checks.</p>
@@ -86,13 +163,16 @@
       <div class="featured-grid" id="featuredGrid"></div>
     </section>
 
-    <section class="panel table-panel" aria-labelledby="tableHeading">
+    <!-- Contributions Ledger -->
+    <section id="ledger" class="panel table-panel" aria-labelledby="tableHeading">
       <div class="table-header">
         <div>
+          <div class="kicker">Open-Source Record</div>
           <h2 id="tableHeading">Contributions Ledger</h2>
           <p class="muted" id="tableCount">Loading contributions…</p>
         </div>
         <div class="segmented-group">
+          <button class="chip chip-active" id="clearStageBtn" hidden></button>
           <div class="segmented" role="group" aria-label="State filter" id="stateGroup">
             <button class="seg on" data-state="OPEN">Open <span class="seg-count" id="stateOpenCount">0</span></button>
             <button class="seg" data-state="MERGED">Merged <span class="seg-count" id="stateMergedCount">0</span></button>
@@ -130,20 +210,19 @@
     </section>
   </main>
 
-  <footer class="footer container">
-    <span>Renstead · Computational Nephrology NeoLab</span>
-    <span class="muted">Hover any <strong>i</strong> icon for nephrology context · Click any row for full PR details</span>
+  <footer class="site-footer container">
+    <span>RENSTEAD · COMPUTATIONAL NEPHROLOGY NEOLAB · EMERALD ATLAS</span>
+    <span>HOVER ANY (i) FOR NEPHROLOGY CONTEXT · CLICK ANY ROW FOR FULL PR DETAILS</span>
   </footer>
 
-  <!-- Floating tooltip for heatmap and nephrology info popovers -->
   <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
 
-  <!-- Slide-over Detail Drawer -->
   <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
   <aside class="drawer" id="detailDrawer" aria-label="Contribution details" hidden>
     <div class="drawer-inner" id="drawerContent"></div>
   </aside>
 
+  <script src="./scene3d.bundle.js"></script>
   <script src="./app.js"></script>
 </body>
 </html>

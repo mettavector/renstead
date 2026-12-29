@@ -80,6 +80,16 @@ class RensteadTests(unittest.TestCase):
         self.assertEqual(len(cat["heatmap365"]["days"]), 365)
         self.assertGreaterEqual(cat["stats"]["openPRs"], 13)
         self.assertEqual(len(cat["featuredUrls"]), 3)
+        self.assertIn("stack", cat)
+        tracks = {t["id"]: t for t in cat["stack"]["tracks"]}
+        self.assertEqual(set(tracks.keys()), {"kidney", "dialysis"})
+        self.assertEqual(len(tracks["kidney"]["stages"]), 5)
+        self.assertEqual(len(tracks["dialysis"]["stages"]), 5)
+        self.assertEqual(len(cat["stack"]["whitespaces"]), 3)
+        for track in tracks.values():
+            for stage in track["stages"]:
+                for repo in stage.get("activeRepos", []):
+                    self.assertIn(repo, repos)
         for it in cat["items"]:
             self.assertIn(it["repo"], repos)
             self.assertTrue(it["benefit"], it["url"])
@@ -89,10 +99,12 @@ class RensteadTests(unittest.TestCase):
     def test_static_build_and_local_server(self):
         dist = build_static.build()
         self.assertTrue((dist / "index.html").is_file())
+        self.assertTrue((dist / "scene3d.bundle.js").is_file())
         self.assertTrue((dist / "catalog.json").is_file())
         self.assertTrue((dist / ".nojekyll").is_file())
         static_cat = json.loads((dist / "catalog.json").read_text(encoding="utf-8"))
         self.assertFalse(static_cat["localMode"])
+        self.assertIn("stack", static_cat)
 
         orig_port = server.PORT
         httpd = ThreadingHTTPServer(("127.0.0.1", 0), server.RensteadHandler)
@@ -109,6 +121,11 @@ class RensteadTests(unittest.TestCase):
                 self.assertEqual(r.status, 200)
                 html = r.read().decode("utf-8")
                 self.assertIn("Renstead", html)
+                self.assertIn("scene3d.bundle.js", html)
+            with urllib.request.urlopen(f"http://127.0.0.1:{port}/scene3d.bundle.js") as r:
+                self.assertEqual(r.status, 200)
+                self.assertIn("javascript", r.headers.get("Content-Type", "").lower())
+                self.assertGreater(len(r.read()), 10000)
         finally:
             httpd.shutdown()
             httpd.server_close()
