@@ -42,7 +42,7 @@ function applyTheme(theme) {
 
 function initTheme() {
   const saved = localStorage.getItem("renstead-theme");
-  applyTheme(saved === "dark" ? "dark" : "light");
+  applyTheme(saved === "light" ? "light" : "dark");
   $("#themeToggle").onclick = () => {
     const cur = document.documentElement.getAttribute("data-theme");
     applyTheme(cur === "dark" ? "light" : "dark");
