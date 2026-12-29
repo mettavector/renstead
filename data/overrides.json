@@ -264,5 +264,26 @@
     "impactMetric": "Flags 5 missing features, Vf unit mismatch & 2.49e+44 outlier",
     "benefit": "Documents 5 training-notebook feature names missing from Dataset-CORE_COFs.csv, a pore-volume (cm3/g) vs dimensionless void-fraction mismatch for Vf across datasets, a 2.49e+44 outlier row, and a duplicate N/C column header.",
     "verificationSummary": "Reproduced KeyError across all 6 notebooks on fresh HEAD 13a09c3, confirmed Vf = Porosity/Density in CORE (median 1.297) vs dimensionless Porosity in Berkeley (median 0.9002), and pinpointed row 48225 at Vf = 2.49e+44."
+  },
+  "https://github.com/cadet/CADET-Core/pull/931": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Fixes C++ heap-buffer-overflow & wrong srcRow copy (12/12 ASan/UBSan)",
+    "benefit": "Fixes CompressedSparseMatrix::copyRowToRowSamePattern in C++ to index mat._rowStart with srcRow instead of destRow, preventing silent wrong-row copies and out-of-bounds heap reads, with row-bounds assertions and a Catch2 regression test.",
+    "verificationSummary": "Reproduced 4 wrong copied values and AddressSanitizer heap-buffer-overflow (EXIT 134) on upstream HEAD a83b6c6; after patching, all 12 Catch2 assertions pass under ASan/UBSan with zero compiler warnings."
+  },
+  "https://github.com/mccsssk2/HumanCirculationModel2022_MDPI/issues/1": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Exposes 4.9%–5.4% silent step drops in dialysis output loop",
+    "benefit": "Documents that MATLAB's floating-point mod(i_iter*DELTAT, WRITE_INTERVAL) == 0 silently drops 148 of 3,000 steps (4.93%) in the default 30 s run and 77,771 of 1,440,000 steps (5.40%) across a 4-hour dialysis session, with an integer-stride fix.",
+    "verificationSummary": "Verified via exact IEEE-754 double-precision evaluation starting at i_iter = 29 (mod = 0.009999999999999953 != 0); negative control integer stride drops 0 of 1,440,000 steps."
+  },
+  "https://github.com/mathworks/Dialysis-Machine-Simulink/issues/4": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Identifies 1,000x unit mismatch in Calculate Critical RBV",
+    "benefit": "Reports that dialysisDemo.slx converts dry weight DW into milliliters (70,812 mL) before passing it alongside ultrafiltration UF in liters (2.6 L) to calculate_cRBV, understating the UF/DW term by 1,000x.",
+    "verificationSummary": "Verified directly from Models/dialysisDemo.slx XML (system_286.xml and chart_13.xml) on HEAD 5aeae83, confirming UF/DW = 0.0000367 instead of 0.03672 while neighboring UFR and measured-RBV subsystems are unit-consistent."
   }
 }

@@ -1,14 +1,14 @@
 {
   "app": "Renstead",
   "account": "mettavector",
-  "generatedAt": "2026-12-29T23:00:02.287942+00:00",
+  "generatedAt": "2026-12-29T23:01:23.601434+00:00",
   "stats": {
-    "openPRs": 24,
+    "openPRs": 25,
     "mergedPRs": 0,
     "adoptions": 2,
     "openIssues": 16,
-    "reposImproved": 22,
-    "total": 42
+    "reposImproved": 23,
+    "total": 43
   },
   "adoptions": [
     {
@@ -298,9 +298,9 @@
   "heatmap365": {
     "startDate": "2025-12-30",
     "endDate": "2026-12-29",
-    "totalContributions": 42,
+    "totalContributions": 43,
     "activeDays": 3,
-    "maxPerDay": 23,
+    "maxPerDay": 24,
     "days": [
       {
         "date": "2025-12-30",
@@ -3216,10 +3216,10 @@
       },
       {
         "date": "2026-12-29",
-        "prs": 17,
+        "prs": 18,
         "issues": 6,
         "merged": 0,
-        "total": 23,
+        "total": 24,
         "level": 4
       }
     ]
@@ -3353,6 +3353,28 @@
   },
   "items": [
     {
+      "id": "cadet/CADET-Core#931",
+      "repo": "cadet/CADET-Core",
+      "number": 931,
+      "type": "PR",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "Fix srcRow indexing in CompressedSparseMatrix::copyRowToRowSamePattern",
+      "url": "https://github.com/cadet/CADET-Core/pull/931",
+      "createdAt": "2026-12-29T22:59:58Z",
+      "updatedAt": "2026-12-29T23:00:17Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Sorbent & Separation",
+      "benefit": "Fixes CompressedSparseMatrix::copyRowToRowSamePattern in C++ to index mat._rowStart with srcRow instead of destRow, preventing silent wrong-row copies and out-of-bounds heap reads, with row-bounds assertions and a Catch2 regression test.",
+      "repoPurpose": "High-performance open-source packed-bed column adsorption, chromatography, and breakthrough-curve solver.",
+      "nephrologyImpact": "Predicting solute breakthrough and competitive adsorption in compact sorbent cartridges is essential for engineering safe, long-duration dialysate regeneration loops.",
+      "verificationSummary": "Reproduced 4 wrong copied values and AddressSanitizer heap-buffer-overflow (EXIT 134) on upstream HEAD a83b6c6; after patching, all 12 Catch2 assertions pass under ASan/UBSan with zero compiler warnings.",
+      "impactMetric": "Fixes C++ heap-buffer-overflow & wrong srcRow copy (12/12 ASan/UBSan)",
+      "featured": false,
+      "bodyExcerpt": "CompressedSparseMatrix::copyRowToRowSamePattern(const CompressedSparseMatrix& mat, int srcRow, int destRow) in src/libcadet/linalg/CompressedSparseMatrix.cpp previously indexed mat._rowStart with destRow instead of srcRo…"
+    },
+    {
       "id": "mccsssk2/HumanCirculationModel2022_MDPI#1",
       "repo": "mccsssk2/HumanCirculationModel2022_MDPI",
       "number": 1,
@@ -3366,11 +3388,11 @@
       "closedAt": "0001-01-01T00:00:00Z",
       "labels": [],
       "category": "Dialysis Kinetics",
-      "benefit": "Researchers using pm30D_dialysis_FIP2021.m to analyze whole-body hemodynamic and dialysis solute trajectories expect output00001.dat to contain uniformly spaced 10 ms samples (WRITE_INTERVAL = 0.01, DELTAT = 0.01). Because the write condition tests floating-point equality on m…",
+      "benefit": "Documents that MATLAB's floating-point mod(i_iter*DELTAT, WRITE_INTERVAL) == 0 silently drops 148 of 3,000 steps (4.93%) in the default 30 s run and 77,771 of 1,440,000 steps (5.40%) across a 4-hour dialysis session, with an integer-stride fix.",
       "repoPurpose": "Whole-body cardiovascular circulation, baroreflex, and Ursino multi-pool hemodialysis solute/volume kinetics model.",
       "nephrologyImpact": "Intradialytic hypotension causes cardiac stunning, fatigue, and accelerated loss of residual kidney function. Coupling vascular refilling and baroreflex models enables safer ultrafiltration profiles.",
-      "verificationSummary": "",
-      "impactMetric": "",
+      "verificationSummary": "Verified via exact IEEE-754 double-precision evaluation starting at i_iter = 29 (mod = 0.009999999999999953 != 0); negative control integer stride drops 0 of 1,440,000 steps.",
+      "impactMetric": "Exposes 4.9%–5.4% silent step drops in dialysis output loop",
       "featured": false,
       "bodyExcerpt": "Researchers using pm30D_dialysis_FIP2021.m to analyze whole-body hemodynamic and dialysis solute trajectories expect output00001.dat to contain uniformly spaced 10 ms samples (WRITE_INTERVAL = 0.01, DELTAT = 0.01). Becau…"
     },
@@ -3388,11 +3410,11 @@
       "closedAt": "0001-01-01T00:00:00Z",
       "labels": [],
       "category": "Device Control",
-      "benefit": "Engineers and educators using Models/dialysisDemo.slx to explore hemodialysis ultrafiltration control rely on the Calculate Critical RBV subsystem to compute the critical relative blood volume threshold (cRBV) and upper warning threshold (ucRBV) from patient parameters. Curren…",
+      "benefit": "Reports that dialysisDemo.slx converts dry weight DW into milliliters (70,812 mL) before passing it alongside ultrafiltration UF in liters (2.6 L) to calculate_cRBV, understating the UF/DW term by 1,000x.",
       "repoPurpose": "Reference control-system model for hemodialysis transmembrane pressure (TMP) and relative blood-volume ultrafiltration regulation.",
       "nephrologyImpact": "Closed-loop ultrafiltration control is foundational to both safer in-center dialysis machines and next-generation wearable or miniaturized artificial kidneys.",
-      "verificationSummary": "",
-      "impactMetric": "",
+      "verificationSummary": "Verified directly from Models/dialysisDemo.slx XML (system_286.xml and chart_13.xml) on HEAD 5aeae83, confirming UF/DW = 0.0000367 instead of 0.03672 while neighboring UFR and measured-RBV subsystems are unit-consistent.",
+      "impactMetric": "Identifies 1,000x unit mismatch in Calculate Critical RBV",
       "featured": false,
       "bodyExcerpt": "Engineers and educators using Models/dialysisDemo.slx to explore hemodialysis ultrafiltration control rely on the Calculate Critical RBV subsystem to compute the critical relative blood volume threshold (cRBV) and upper…"
     },
