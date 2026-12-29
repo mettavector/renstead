@@ -299,7 +299,7 @@ function createRenstead3D({ canvas, overlay, onSelectStage, onReady }) {
       pos: new THREE.Vector3(3.25, 1.78, 0.25),
       focus: new THREE.Vector3(2.6, 0.2, 0),
       code: "5",
-      tier: "candidate",
+      tier: "active",
       label: "Distal & RAAS",
     };
 
@@ -333,7 +333,7 @@ function createRenstead3D({ canvas, overlay, onSelectStage, onReady }) {
       pos: new THREE.Vector3(-3.4, 2.02, 0.2),
       focus: new THREE.Vector3(-3.4, 0.85, 0),
       code: "A",
-      tier: "candidate",
+      tier: "active",
       label: "Patient Kinetics",
     };
 
@@ -476,7 +476,7 @@ function createRenstead3D({ canvas, overlay, onSelectStage, onReady }) {
       pos: new THREE.Vector3(0.95, 2.15, 0.2),
       focus: new THREE.Vector3(0.95, 0, 0),
       code: "D",
-      tier: "active",
+      tier: "whitespace",
       label: "Hollow-Fiber Core",
     };
 
@@ -529,8 +529,8 @@ function createRenstead3D({ canvas, overlay, onSelectStage, onReady }) {
       pos: new THREE.Vector3(3.25, 1.72, 0.2),
       focus: new THREE.Vector3(3.15, 0.2, 0),
       code: "E",
-      tier: "whitespace",
-      label: "Sorbent & Bioreactor",
+      tier: "active",
+      label: "Sorbent Loop",
     };
 
     return { group: g, tracers, pulses, stageMeshes, anchors };
@@ -745,7 +745,7 @@ function createRenstead3D({ canvas, overlay, onSelectStage, onReady }) {
       pos: new THREE.Vector3(3.35, -0.15, 0.25),
       focus: new THREE.Vector3(2.8, -0.95, 0),
       code: "V",
-      tier: "candidate",
+      tier: "active",
       label: "UF & Drainage",
     };
 

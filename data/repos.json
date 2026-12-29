@@ -58,5 +58,65 @@
     "category": "Kidney Care Access",
     "purpose": "Public follow-up ledger tracking practical kidney care access gaps, dialysis center mapping accuracy, and portable dialysis equipment documentation.",
     "nephrologyImpact": "Directly improves real-world access for patients living with CKD and dialysis—catching broken patient travel-support links, OpenStreetMap dialysis clinic mapping mismatches, and unclear portable-dialysis weight specs."
+  },
+  "Layton-Lab/Coupled-nephron-glomerular-model": {
+    "category": "Kidney Simulation",
+    "purpose": "Open computational model coupling glomerular hemodynamics directly to renal tubular solute and water flow.",
+    "nephrologyImpact": "Glomerular pressure and tubular reabsorption regulate each other continuously. Keeping coupled glomerular-tubular models reproducible helps researchers study hyperfiltration, autoregulation, and diabetic kidney injury."
+  },
+  "Layton-Lab/SGLT2i-JGA": {
+    "category": "Kidney Simulation",
+    "purpose": "Mechanistic simulation of the juxtaglomerular apparatus (JGA), tubuloglomerular feedback (TGF), and acute SGLT2 inhibitor response.",
+    "nephrologyImpact": "SGLT2 inhibitors are among the most impactful disease-modifying therapies for chronic kidney disease. Reliable open JGA feedback models clarify how tubular drug action lowers damaging intraglomerular pressure."
+  },
+  "Layton-Lab/nephron": {
+    "category": "Kidney Simulation",
+    "purpose": "Multi-segment Python 3 epithelial transport model spanning proximal tubule, Loop of Henle, thick ascending limb, distal tubule, and collecting duct.",
+    "nephrologyImpact": "Connects proximal reabsorption all the way to final urine excretion across human, rat, and mouse nephrons, enabling in-silico testing of diuretics, SGLT2/NKCC2/ENaC inhibitors, and nephron-loss progression."
+  },
+  "Layton-Lab/nephron-calcium": {
+    "category": "Kidney Simulation",
+    "purpose": "Mathematical model of coupled renal sodium and calcium epithelial transport along the nephron.",
+    "nephrologyImpact": "Disordered calcium and mineral handling drives kidney stones, vascular calcification, and CKD-mineral bone disorder. Verified open models help predict how diuretics and transporter shifts alter urinary calcium."
+  },
+  "Pritha17/Nephron-Mg_Ca_transport": {
+    "category": "Kidney Simulation",
+    "purpose": "Superficial and juxtamedullary nephron transport model for magnesium, calcium, and sodium handling and transporter pathologies.",
+    "nephrologyImpact": "Hypomagnesemia and divalent ion imbalance frequently complicate CKD, diuretic therapy, and transplantation. Open multi-ion nephron solvers expand mechanistic insight beyond sodium alone."
+  },
+  "hallowkm/RenalModel": {
+    "category": "Systems Physiology",
+    "purpose": "Quantitative systems physiology model linking renal sodium/water handling to systemic blood pressure and renin-angiotensin-aldosterone (RAAS) regulation.",
+    "nephrologyImpact": "Hypertension and kidney disease form a self-reinforcing cycle. Connecting nephron-level transport to whole-body fluid volume and RAAS dynamics bridges cellular simulations to clinical blood-pressure outcomes."
+  },
+  "kaveelim/UKMSim": {
+    "category": "Dialysis Kinetics",
+    "purpose": "Open urea kinetic modeling (Kt/V) simulator for hemodialysis dose and solute-clearance calculations.",
+    "nephrologyImpact": "Dialysis adequacy directly affects patient survival and symptom burden. Transparent, verifiable urea-kinetics tooling helps researchers and engineers evaluate alternative treatment schedules and lower-flow regimens."
+  },
+  "mccsssk2/HumanCirculationModel2022_MDPI": {
+    "category": "Dialysis Kinetics",
+    "purpose": "Whole-body cardiovascular circulation, baroreflex, and Ursino multi-pool hemodialysis solute/volume kinetics model.",
+    "nephrologyImpact": "Intradialytic hypotension causes cardiac stunning, fatigue, and accelerated loss of residual kidney function. Coupling vascular refilling and baroreflex models enables safer ultrafiltration profiles."
+  },
+  "Durbek-Gafur/hemodialysis": {
+    "category": "Dialysis Kinetics",
+    "purpose": "Open membrane electrolyte clearance simulator modeling blood-to-dialysate solute exchange during hemodialysis.",
+    "nephrologyImpact": "Rapid potassium and bicarbonate shifts during dialysis carry serious arrhythmia risks. Reproducible electrolyte-clearance models support safer personalized dialysate prescriptions."
+  },
+  "mathworks/Dialysis-Machine-Simulink": {
+    "category": "Device Control",
+    "purpose": "Reference control-system model for hemodialysis transmembrane pressure (TMP) and relative blood-volume ultrafiltration regulation.",
+    "nephrologyImpact": "Closed-loop ultrafiltration control is foundational to both safer in-center dialysis machines and next-generation wearable or miniaturized artificial kidneys."
+  },
+  "MaryamZarghami/cof-urea-screening-ml": {
+    "category": "Sorbent Materials",
+    "purpose": "Machine-learning screening workflow for covalent organic framework (COF) materials targeting urea adsorption.",
+    "nephrologyImpact": "Compact, high-capacity urea sorbents are a core bottleneck for portable and wearable artificial kidneys that regenerate dialysate instead of consuming >100 liters of water per session."
+  },
+  "cadet/CADET-Core": {
+    "category": "Sorbent & Separation",
+    "purpose": "High-performance open-source packed-bed column adsorption, chromatography, and breakthrough-curve solver.",
+    "nephrologyImpact": "Predicting solute breakthrough and competitive adsorption in compact sorbent cartridges is essential for engineering safe, long-duration dialysate regeneration loops."
   }
 }

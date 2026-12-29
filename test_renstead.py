@@ -89,6 +89,8 @@ class RensteadTests(unittest.TestCase):
         self.assertEqual(len(cat["stack"]["whitespaces"]), 3)
         for track in tracks.values():
             for stage in track["stages"]:
+                self.assertNotIn("candidateRepos", stage)
+                self.assertGreater(len(stage.get("activeRepos", [])), 0)
                 for repo in stage.get("activeRepos", []):
                     self.assertIn(repo, repos)
         for it in cat["items"]:

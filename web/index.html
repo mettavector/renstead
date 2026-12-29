@@ -17,6 +17,7 @@
         <span>Renstead</span>
       </a>
       <div class="nav-links">
+        <a href="#mission">Mission</a>
         <a href="#atlas3d">3D Atlas</a>
         <a href="#activity">Activity</a>
         <a href="#wins">Wins</a>
@@ -51,11 +52,11 @@
         <div class="hero-eyebrow">Computational Nephrology NeoLab</div>
         <h1 class="hero-title">Simulating living filtration from molecules to organs.</h1>
         <p class="hero-sub">
-          Renstead verifies, repairs, and connects the open scientific software behind kidney physiology and artificial kidneys—pairing plain-language impact with reproducible checks.
+          Renstead is an open research lab advancing computational nephrology—verifying foundational kidney and artificial-kidney models, repairing silent numerical flaws, and mapping what the field needs to reach patients sooner.
         </p>
         <div class="hero-actions">
           <a class="btn-cta" href="#atlas3d">Explore 3D Stack →</a>
-          <a class="btn-glass" href="#ledger">Contributions Ledger</a>
+          <a class="btn-glass" href="#mission">Our Mission</a>
         </div>
       </div>
     </div>
@@ -72,13 +73,43 @@
     <!-- Headline KPI Strip -->
     <section class="kpi-grid" id="kpiGrid" aria-label="Headline contribution metrics"></section>
 
+    <!-- Mission & Public Research Introduction -->
+    <section id="mission" class="panel mission-panel" aria-labelledby="missionHeading">
+      <div class="mission-grid">
+        <div class="mission-lead">
+          <div class="kicker">Our Mission · Open Science for Kidney Care</div>
+          <h2 id="missionHeading">Advancing the frontier of kidney simulation to improve patient outcomes.</h2>
+          <p class="mission-copy">
+            Hundreds of millions of people worldwide live with chronic kidney disease, yet the computational software used to design gentler dialyzers, evaluate kidney-protective drugs, and engineer next-generation artificial kidneys remains scattered across disconnected labs and brittle codebases.
+          </p>
+          <p class="mission-copy">
+            Every pull request, issue report, and reproducibility audit on Renstead works toward one goal: strengthening the open scientific infrastructure of computational nephrology. By catching silent physics and numerical bugs, unifying active simulation tools, and spotlighting under-modeled frontiers, we help researchers build faster—and bring safer, more accessible kidney therapies closer to patients.
+          </p>
+        </div>
+        <div class="mission-pillars">
+          <div class="pillar-card">
+            <div class="pillar-num">01 · Verify &amp; Repair</div>
+            <p>Reproduce subtle numerical, ion-accounting, and solver bottlenecks in foundational kidney and biomedical transport repositories—then contribute clean, tested fixes upstream.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-num">02 · Connect the Stack</div>
+            <p>Bring biological nephron physiology, hemodialysis circuits, and miniaturized bioartificial kidney models into one open map so scientists can see how each layer fits together.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-num">03 · Illuminate Gaps</div>
+            <p>Draw attention to genuinely under-modeled research whitespaces—from glomerular sieving to living renal cell bioreactors—where new open solvers can unlock clinical progress.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- 3D Interactive Kidney & Artificial Kidney Stack Explorer -->
     <section id="atlas3d" class="panel atlas-panel" aria-labelledby="atlasHeading">
       <div class="panel-head">
         <div>
           <div class="kicker">Interactive 3D Stack &amp; Open Research Map</div>
-          <h2 id="atlasHeading">Kidney Filtration &amp; Dialysis Simulation Chain</h2>
-          <p class="muted" id="atlasSub">Drag to orbit · Click any 3D hotspot to inspect active repos, candidate SOTA targets, and open research whitespaces.</p>
+          <h2 id="atlasHeading">From Living Nephrons to Artificial Kidneys</h2>
+          <p class="muted" id="atlasSub">Drag to orbit and click any stage to explore the Active Renstead Repos modeling each step—and the open research whitespaces awaiting validated solvers.</p>
         </div>
         <div class="segmented" role="group" aria-label="3D Track Selector" id="trackGroup">
           <button class="seg on" data-track="kidney">Biological Nephron</button>
@@ -88,9 +119,8 @@
       </div>
 
       <div class="atlas-legend">
-        <span class="leg-item"><span class="dot-tier dot-active"></span>Active Renstead repos</span>
-        <span class="leg-item"><span class="dot-tier dot-candidate"></span>Adopted candidate repos (SOTA targets)</span>
-        <span class="leg-item"><span class="dot-tier dot-ws"></span>Open research whitespaces</span>
+        <span class="leg-item"><span class="dot-tier dot-active"></span>Active Renstead Repos</span>
+        <span class="leg-item"><span class="dot-tier dot-ws"></span>Open Research Whitespaces</span>
       </div>
 
       <div class="atlas-grid">
@@ -116,8 +146,8 @@
       <!-- Open Research Whitespaces Strip -->
       <div class="whitespaces-block">
         <div class="ws-head">
-          <span class="ws-kicker">Open Research Whitespaces · Call for Contributors &amp; Labs</span>
-          <span class="muted">Under-modeled frontiers across open-source computational nephrology</span>
+          <span class="ws-kicker">Open Research Whitespaces · Invitation to Collaborators &amp; Labs</span>
+          <span class="muted">High-impact frontiers in computational nephrology still lacking validated open models</span>
         </div>
         <div class="ws-grid" id="whitespacesGrid"></div>
       </div>
@@ -127,9 +157,9 @@
     <section id="activity" class="panel heatmap-panel" aria-labelledby="heatmapHeading">
       <div class="panel-head">
         <div>
-          <div class="kicker">365-Day Activity Trail</div>
-          <h2 id="heatmapHeading">NeoLab Contribution Graph</h2>
-          <p class="muted" id="heatmapSummary">365-day trail of NeoLab PRs and issues</p>
+          <div class="kicker">Open-Source Activity Trail</div>
+          <h2 id="heatmapHeading">365-Day Contribution Graph</h2>
+          <p class="muted" id="heatmapSummary">Verified pull requests and issues across active computational nephrology repositories</p>
         </div>
         <div class="heatmap-controls">
           <button class="chip chip-active" id="clearDateBtn" hidden></button>
@@ -162,7 +192,7 @@
           <div class="kicker">Spotlight · Verified Impact</div>
           <h2 id="featuredHeading">Featured Wins</h2>
         </div>
-        <p class="muted">Highest-impact verified fixes—click any card for full context and technical checks.</p>
+        <p class="muted">Selected numerical, physical, and reliability breakthroughs—open any card for plain-language context and verification notes.</p>
       </div>
       <div class="featured-grid" id="featuredGrid"></div>
     </section>
@@ -171,7 +201,7 @@
     <section id="ledger" class="panel table-panel" aria-labelledby="tableHeading">
       <div class="table-header">
         <div>
-          <div class="kicker">Open-Source Record</div>
+          <div class="kicker">Public Scientific Record</div>
           <h2 id="tableHeading">Contributions Ledger</h2>
           <p class="muted" id="tableCount">Loading contributions…</p>
         </div>
@@ -215,8 +245,8 @@
   </main>
 
   <footer class="site-footer container">
-    <span>RENSTEAD · COMPUTATIONAL NEPHROLOGY NEOLAB · EMERALD ATLAS</span>
-    <span>HOVER ANY (i) FOR NEPHROLOGY CONTEXT · CLICK ANY ROW FOR FULL PR DETAILS</span>
+    <span>RENSTEAD · COMPUTATIONAL NEPHROLOGY NEOLAB · OPEN SCIENCE FOR KIDNEY CARE</span>
+    <span>HOVER ANY (i) FOR NEPHROLOGY IMPACT · SELECT ANY ROW FOR FULL DETAILS</span>
   </footer>
 
   <div class="tooltip" id="tooltip" role="tooltip" hidden></div>

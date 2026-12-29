@@ -274,32 +274,37 @@ function renderStackUI() {
   const activeRepos = st.activeRepos || [];
   const matchingCount = catalog.items.filter((it) => activeRepos.includes(it.repo)).length;
 
+  const repoCardsHtml = activeRepos
+    .map((repo) => {
+      const repoItems = catalog.items.filter((it) => it.repo === repo).length;
+      const meta = catalog.repos?.[repo] || {};
+      const ghUrl = `https://github.com/${repo}`;
+      const filterChip = repoItems
+        ? `<button type="button" class="repo-chip" data-filter-repo="${esc(repo)}">${repoItems} tracked · Filter ↓</button>`
+        : "";
+      const note = meta.purpose ? `<div class="active-repo-note">${esc(meta.purpose)}</div>` : "";
+      return `
+        <div class="active-repo-card">
+          <div class="active-repo-row">
+            <a class="active-repo-link" href="${esc(ghUrl)}" target="_blank" rel="noopener noreferrer">${esc(repo)} ↗</a>
+            ${filterChip}
+          </div>
+          ${note}
+        </div>`;
+    })
+    .join("");
+
+  const stageFilterBtnHtml = matchingCount
+    ? `<div style="margin-top:8px">
+         <button type="button" class="btn" id="filterStageLedgerBtn">Filter Ledger to this stage (${matchingCount}) ↓</button>
+       </div>`
+    : "";
+
   const activeHtml = activeRepos.length
     ? `<div>
-        <div class="stage-block-label">Active Renstead Repos (${matchingCount} tracked items)</div>
-        <div class="stage-chips">
-          ${activeRepos.map((r) => `<button type="button" class="repo-chip" data-filter-repo="${esc(r)}">${esc(r)}</button>`).join("")}
-        </div>
-        <div style="margin-top:8px">
-          <button type="button" class="btn" id="filterStageLedgerBtn">Filter Ledger to this stage (${matchingCount}) ↓</button>
-        </div>
-      </div>`
-    : `<div class="muted" style="font-size:12px">No active Renstead PRs at this stage yet—see candidate repos and research whitespaces below.</div>`;
-
-  const candHtml = (st.candidateRepos || []).length
-    ? `<div>
-        <div class="stage-block-label">Adopted Candidate Repos (SOTA Targets)</div>
-        <div class="cand-list">
-          ${st.candidateRepos
-            .map(
-              (c) => `
-              <div class="cand-item">
-                <a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">${esc(c.repo)} ↗</a>
-                <div class="cand-note">${esc(c.note)}</div>
-              </div>`
-            )
-            .join("")}
-        </div>
+        <div class="stage-block-label">Active Renstead Repos (${activeRepos.length}${matchingCount ? ` · ${matchingCount} tracked contributions` : ""})</div>
+        <div class="active-repo-list">${repoCardsHtml}</div>
+        ${stageFilterBtnHtml}
       </div>`
     : "";
 
@@ -322,7 +327,6 @@ function renderStackUI() {
     </div>
     <p class="muted" style="margin:0;line-height:1.5">${esc(st.summary)}</p>
     ${activeHtml}
-    ${candHtml}
     ${wsHtml}
   `;
 

@@ -390,6 +390,54 @@ button, input, select { font: inherit; color: inherit; }
 }
 .kpi-val.accent { color: var(--accent); }
 
+/* Mission / Lab Introduction */
+.mission-panel {
+  background: linear-gradient(135deg, var(--bg-2), color-mix(in srgb, var(--accent-soft) 45%, var(--bg-2)));
+}
+.mission-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+.mission-lead h2 {
+  font-size: 27px;
+  line-height: 1.22;
+  margin-bottom: 14px;
+  color: var(--text);
+}
+.mission-copy {
+  color: var(--text-soft);
+  font-size: 14.5px;
+  line-height: 1.68;
+  margin-bottom: 12px;
+}
+.mission-copy:last-child { margin-bottom: 0; }
+.mission-pillars {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.pillar-card {
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 13px 15px;
+}
+.pillar-num {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 5px;
+}
+.pillar-card p {
+  font-size: 12.8px;
+  line-height: 1.54;
+  color: var(--text-soft);
+}
+
 /* Panels */
 .panel {
   background: var(--bg-2);
@@ -606,33 +654,46 @@ button, input, select { font: inherit; color: inherit; }
   margin-bottom: 5px;
 }
 .stage-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.active-repo-list { display: flex; flex-direction: column; gap: 7px; }
+.active-repo-card {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid color-mix(in srgb, var(--accent) 28%, var(--border));
+  background: color-mix(in srgb, var(--accent-soft) 55%, var(--surface-solid));
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.active-repo-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.active-repo-link {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--accent-3);
+}
+.active-repo-note {
+  color: var(--text-soft);
+  font-size: 11.5px;
+  line-height: 1.44;
+}
 .repo-chip {
   font-family: var(--mono);
-  font-size: 11px;
-  padding: 4px 9px;
-  border-radius: 6px;
+  font-size: 10.5px;
+  padding: 2px 8px;
+  border-radius: 99px;
   border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
   background: var(--accent-soft);
-  color: var(--accent-3);
+  color: var(--accent);
   cursor: pointer;
 }
 [data-theme="light"] .repo-chip { color: var(--accent-3); }
 .repo-chip:hover { border-color: var(--accent); }
-.cand-list { display: flex; flex-direction: column; gap: 6px; }
-.cand-item {
-  padding: 7px 9px;
-  border-radius: 7px;
-  border: 1px solid color-mix(in srgb, var(--accent-2) 32%, transparent);
-  background: var(--gold-soft);
-  font-size: 12px;
-}
-.cand-item a {
-  font-family: var(--mono);
-  font-size: 11px;
-  color: var(--accent-2);
-  font-weight: 600;
-}
-.cand-note { color: var(--text-soft); font-size: 11.5px; margin-top: 2px; }
 .ws-callout {
   padding: 9px 11px;
   border-radius: 8px;
@@ -1077,7 +1138,7 @@ button, input, select { font: inherit; color: inherit; }
 
 @media (max-width: 960px) {
   .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .atlas-grid { grid-template-columns: 1fr; }
+  .mission-grid, .atlas-grid { grid-template-columns: 1fr; }
   .featured-grid, .ws-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 680px) {

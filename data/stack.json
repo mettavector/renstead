@@ -13,7 +13,6 @@
           "tier": "active",
           "summary": "Arterial pressure, afferent/efferent resistance, and single-nephron blood flow driving glomerular filtration rate (GFR).",
           "activeRepos": ["SimVascular/svZeroDSolver"],
-          "candidateRepos": [],
           "whitespaces": []
         },
         {
@@ -23,18 +22,9 @@
           "scale": "nm → µm",
           "tier": "whitespace",
           "summary": "Ultrafiltration across the glomerular capillary wall, podocyte slit-diaphragm charge selectivity, and macula densa tubuloglomerular feedback (TGF).",
-          "activeRepos": [],
-          "candidateRepos": [
-            {
-              "repo": "Layton-Lab/Coupled-nephron-glomerular-model",
-              "url": "https://github.com/Layton-Lab/Coupled-nephron-glomerular-model",
-              "note": "Couples glomerular hemodynamics directly with tubular flow."
-            },
-            {
-              "repo": "Layton-Lab/SGLT2i-JGA",
-              "url": "https://github.com/Layton-Lab/SGLT2i-JGA",
-              "note": "Models juxtaglomerular apparatus (JGA) feedback and acute SGLT2 inhibitor response."
-            }
+          "activeRepos": [
+            "Layton-Lab/Coupled-nephron-glomerular-model",
+            "Layton-Lab/SGLT2i-JGA"
           ],
           "whitespaces": [
             "Glomerular slit-diaphragm & podocyte macromolecular sieving (albuminuria and charge-selective barrier damage remain heavily under-modeled in open source)."
@@ -47,8 +37,11 @@
           "scale": "µm · ~65% reabs.",
           "tier": "active",
           "summary": "Epithelial reabsorption of Na+, K+, Cl-, HCO3-, glucose, and water paired with human single-cell AKI/CKD transporter expression maps.",
-          "activeRepos": ["iNephron/W-PCT-E", "iNephron/BondGraph_PCT", "KPMP/pegasus-web"],
-          "candidateRepos": [],
+          "activeRepos": [
+            "iNephron/W-PCT-E",
+            "iNephron/BondGraph_PCT",
+            "KPMP/pegasus-web"
+          ],
           "whitespaces": []
         },
         {
@@ -58,23 +51,11 @@
           "scale": "mm · gradient",
           "tier": "active",
           "summary": "Countercurrent solute and water exchange establishing the medullary osmotic gradient that allows urine concentration.",
-          "activeRepos": ["CalebBell/ht"],
-          "candidateRepos": [
-            {
-              "repo": "Layton-Lab/nephron",
-              "url": "https://github.com/Layton-Lab/nephron",
-              "note": "Python 3 multi-segment nephron model spanning PCT, Loop of Henle, TAL, DCT, and collecting duct."
-            },
-            {
-              "repo": "Layton-Lab/nephron-calcium",
-              "url": "https://github.com/Layton-Lab/nephron-calcium",
-              "note": "Coupled renal sodium and calcium epithelial transport along the nephron."
-            },
-            {
-              "repo": "Pritha17/Nephron-Mg_Ca_transport",
-              "url": "https://github.com/Pritha17/Nephron-Mg_Ca_transport",
-              "note": "Superficial and juxtamedullary nephron Mg2+/Ca2+/Na+ transport and transporter pathologies."
-            }
+          "activeRepos": [
+            "CalebBell/ht",
+            "Layton-Lab/nephron",
+            "Layton-Lab/nephron-calcium",
+            "Pritha17/Nephron-Mg_Ca_transport"
           ],
           "whitespaces": []
         },
@@ -83,20 +64,11 @@
           "code": "5",
           "name": "Distal / Collecting Duct & Whole-Body RAAS",
           "scale": "mm → organism",
-          "tier": "candidate",
-          "summary": "Final sodium/potassium/water fine-tuning across distal segments coupled to systemic blood pressure and renin-angiotensin-aldosterone (RAAS) control.",
-          "activeRepos": [],
-          "candidateRepos": [
-            {
-              "repo": "Layton-Lab/nephron",
-              "url": "https://github.com/Layton-Lab/nephron",
-              "note": "Distal convoluted tubule, connecting tubule, and collecting duct solute/water transport."
-            },
-            {
-              "repo": "hallowkm/RenalModel",
-              "url": "https://github.com/hallowkm/RenalModel",
-              "note": "Quantitative systems physiology model linking renal handling to systemic blood pressure regulation."
-            }
+          "tier": "active",
+          "summary": "Final sodium, potassium, and water fine-tuning across distal segments coupled to systemic blood pressure and renin-angiotensin-aldosterone (RAAS) regulation.",
+          "activeRepos": [
+            "Layton-Lab/nephron",
+            "hallowkm/RenalModel"
           ],
           "whitespaces": []
         }
@@ -112,25 +84,13 @@
           "code": "A",
           "name": "Patient Multi-Pool Kinetics & BP Refilling",
           "scale": "whole-body",
-          "tier": "candidate",
+          "tier": "active",
           "summary": "Intracellular/extracellular urea and phosphate equilibration, plasma refilling, and intradialytic hypotension dynamics during treatment.",
-          "activeRepos": ["mettavector/kidney-access-followups"],
-          "candidateRepos": [
-            {
-              "repo": "kaveelim/UKMSim",
-              "url": "https://github.com/kaveelim/UKMSim",
-              "note": "Urea kinetic modeling (Kt/V) simulator for dialysis adequacy."
-            },
-            {
-              "repo": "mccsssk2/HumanCirculationModel2022_MDPI",
-              "url": "https://github.com/mccsssk2/HumanCirculationModel2022_MDPI",
-              "note": "Whole-body circulation, baroreflex, and Ursino hemodialysis kinetics."
-            },
-            {
-              "repo": "Durbek-Gafur/hemodialysis",
-              "url": "https://github.com/Durbek-Gafur/hemodialysis",
-              "note": "Membrane electrolyte clearance kinetics simulator."
-            }
+          "activeRepos": [
+            "mettavector/kidney-access-followups",
+            "kaveelim/UKMSim",
+            "mccsssk2/HumanCirculationModel2022_MDPI",
+            "Durbek-Gafur/hemodialysis"
           ],
           "whitespaces": []
         },
@@ -142,7 +102,6 @@
           "tier": "active",
           "summary": "Pulsatile access blood flow waveforms, venous stenosis resistance, and vascular access recirculation.",
           "activeRepos": ["SimVascular/svZeroDSolver"],
-          "candidateRepos": [],
           "whitespaces": []
         },
         {
@@ -157,7 +116,6 @@
             "OSEL-DAM/CFD-and-Blood-Damage-Benchmarks",
             "Andrew-Keenlyside/zvCFD"
           ],
-          "candidateRepos": [],
           "whitespaces": []
         },
         {
@@ -165,20 +123,14 @@
           "code": "D",
           "name": "Hollow-Fiber Dialyzer, 3D Meshes & Fouling",
           "scale": "µm fibers → 3D",
-          "tier": "active",
-          "summary": "Countercurrent blood-to-dialysate mass transfer, 3D COMSOL/Fluent flow fields, and membrane clearance performance.",
+          "tier": "whitespace",
+          "summary": "Countercurrent blood-to-dialysate mass transfer, 3D COMSOL/Fluent flow fields, ultrafiltration control, and membrane clearance performance.",
           "activeRepos": [
             "CalebBell/ht",
             "loumalouomega/meshioplusplus",
             "ansys/pyfluent",
-            "svd-ai-lab/sim-cli"
-          ],
-          "candidateRepos": [
-            {
-              "repo": "mathworks/Dialysis-Machine-Simulink",
-              "url": "https://github.com/mathworks/Dialysis-Machine-Simulink",
-              "note": "Transmembrane pressure and relative blood-volume ultrafiltration control loop."
-            }
+            "svd-ai-lab/sim-cli",
+            "mathworks/Dialysis-Machine-Simulink"
           ],
           "whitespaces": [
             "Hollow-fiber membrane fouling and protein-bound uremic toxin (PBUT) clearance (indoxyl sulfate, p-cresyl sulfate) lack open, reproducible coupled solvers."
@@ -189,20 +141,11 @@
           "code": "E",
           "name": "Closed-Loop Sorbent Dialysate Regeneration",
           "scale": "portable · closed-loop",
-          "tier": "candidate",
+          "tier": "active",
           "summary": "Packed-bed urea and uremic toxin adsorption (COF, urease, zirconium sorbents) enabling low-volume portable and wearable hemodialysis loops.",
-          "activeRepos": [],
-          "candidateRepos": [
-            {
-              "repo": "MaryamZarghami/cof-urea-screening-ml",
-              "url": "https://github.com/MaryamZarghami/cof-urea-screening-ml",
-              "note": "Machine-learning screening of covalent organic framework (COF) urea sorbents."
-            },
-            {
-              "repo": "cadet/CADET-Core",
-              "url": "https://github.com/cadet/CADET-Core",
-              "note": "Open-source packed-bed column adsorption and breakthrough solver adaptable to dialysate sorbent beds."
-            }
+          "activeRepos": [
+            "MaryamZarghami/cof-urea-screening-ml",
+            "cadet/CADET-Core"
           ],
           "whitespaces": [
             "Closed-loop sorbent breakthrough coupled with real-time dialysate electrolyte rebalancing remains under-modeled in open source."
@@ -223,7 +166,6 @@
           "tier": "active",
           "summary": "Continuous pumpless perfusion driven directly by the patient's arteriovenous pressure gradient via iliac or vascular graft anastomosis.",
           "activeRepos": ["SimVascular/svZeroDSolver"],
-          "candidateRepos": [],
           "whitespaces": []
         },
         {
@@ -238,7 +180,6 @@
             "loumalouomega/meshioplusplus",
             "svd-ai-lab/sim-cli"
           ],
-          "candidateRepos": [],
           "whitespaces": [
             "Long-term slit-pore protein fouling, steric/electrostatic sieving, and hydraulic permeability decay across nanometer silicon arrays lack open validated solvers."
           ]
@@ -255,7 +196,6 @@
             "OSEL-DAM/CFD-and-Blood-Damage-Benchmarks",
             "Andrew-Keenlyside/zvCFD"
           ],
-          "candidateRepos": [],
           "whitespaces": [
             "Multi-week low-Reynolds microfluidic platelet adhesion and thrombus growth remain largely unvalidated in open CFD blood-damage benchmarks."
           ]
@@ -266,13 +206,12 @@
           "name": "Living Renal Tubule Cell (RPTEC) Bioreactor",
           "scale": "living cells · immunoprotected",
           "tier": "whitespace",
-          "summary": "Encapsulated human proximal tubule epithelial cells reabsorbing water, Na+, K+, HCO3-, and glucose while restoring endocrine/metabolic functions behind an immunoprotective barrier.",
+          "summary": "Encapsulated human proximal tubule epithelial cells reabsorbing water, Na+, K+, HCO3-, and glucose while restoring endocrine and metabolic functions behind an immunoprotective barrier.",
           "activeRepos": [
             "iNephron/W-PCT-E",
             "iNephron/BondGraph_PCT",
             "KPMP/pegasus-web"
           ],
-          "candidateRepos": [],
           "whitespaces": [
             "End-to-end open coupling of living RPTEC viability, oxygen/nutrient transport, immunoprotection, and active epithelial reabsorption inside a miniaturized cartridge does not yet exist."
           ]
@@ -282,25 +221,12 @@
           "code": "V",
           "name": "UF Control, Sorbent Polishing & Bladder Drainage",
           "scale": "closed-loop / ureteral",
-          "tier": "candidate",
+          "tier": "active",
           "summary": "Continuous low-volume filtrate drainage to the bladder in implantable bioartificial kidneys, or miniaturized sorbent polishing and ultrafiltration control in wearable devices.",
-          "activeRepos": [],
-          "candidateRepos": [
-            {
-              "repo": "mathworks/Dialysis-Machine-Simulink",
-              "url": "https://github.com/mathworks/Dialysis-Machine-Simulink",
-              "note": "Transmembrane pressure and blood-volume ultrafiltration control architecture adaptable to miniaturized devices."
-            },
-            {
-              "repo": "MaryamZarghami/cof-urea-screening-ml",
-              "url": "https://github.com/MaryamZarghami/cof-urea-screening-ml",
-              "note": "COF urea sorbent candidate screening for wearable closed-loop polishing."
-            },
-            {
-              "repo": "cadet/CADET-Core",
-              "url": "https://github.com/cadet/CADET-Core",
-              "note": "Packed-bed micro-sorbent column breakthrough modeling."
-            }
+          "activeRepos": [
+            "mathworks/Dialysis-Machine-Simulink",
+            "MaryamZarghami/cof-urea-screening-ml",
+            "cadet/CADET-Core"
           ],
           "whitespaces": []
         }
@@ -320,7 +246,7 @@
       "track": "dialysis",
       "stageId": "dialyzer-core",
       "title": "Hollow-Fiber Membrane Fouling & Protein-Bound Uremic Toxins (PBUTs)",
-      "summary": "Protein adsorption fouling and albumin-bound toxin clearance (indoxyl sulfate, p-cresyl sulfate) lack verified open coupled CFD + mass-transfer benchmarks."
+      "summary": "Protein adsorption fouling and albumin-bound toxin clearance (indoxyl sulfate, p-cresyl sulfate) lack verified open coupled CFD and mass-transfer benchmarks."
     },
     {
       "id": "ws-bioartificial",
