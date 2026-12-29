@@ -222,5 +222,47 @@
     "impactMetric": "Eliminates orthogonal-axis bounce corruption & skipped particle updates",
     "benefit": "Fixes wall-bounce clamping in physics.py so boundary collisions adjust only the colliding axis instead of shifting both X and Y coordinates, and prevents list mutation during update() from skipping neighboring solute particles.",
     "verificationSummary": "Reproduced -15.0 px spurious Y-axis shift on X-wall collisions and frozen neighboring particles after membrane removal on HEAD 352ef04; after patching, orthogonal error is 0.0 px, all particles update, and interior particle trajectories remain identical."
+  },
+  "https://github.com/Layton-Lab/nephron/pull/10": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Unblocks NumPy 2.x runs with bit-for-bit NumPy 1.21 parity",
+    "benefit": "Replaces the removed np.mat(...) call in glucose.sglt1 with np.array(...) so multi-segment nephron simulations no longer crash with AttributeError on NumPy 2.x when entering the S3 segment.",
+    "verificationSummary": "Verified bit-for-bit identical sglt1 output on NumPy 1.21.2, passes on NumPy 2.6.0 within ~2.2e-14 relative difference, and parallel_simulate.py advances cleanly past sup S3 through sup cTAL."
+  },
+  "https://github.com/Layton-Lab/nephron-calcium/pull/1": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Restores NumPy 2.x compatibility for SGLT1 transport",
+    "benefit": "Replaces removed np.mat(...) with np.array(...) in glucose.sglt1 so coupled sodium-calcium nephron simulations run on modern NumPy 2.x environments without AttributeError crashes.",
+    "verificationSummary": "Verified bit-for-bit identical output on NumPy 1.21.2 and clean execution on NumPy 2.6.0 within ~2.2e-14 relative difference; unpatched HEAD raises AttributeError on NumPy 2.6.0."
+  },
+  "https://github.com/hallowkm/RenalModel/issues/4": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Identifies 25-vs-22 ODE initial-condition state mismatch",
+    "benefit": "Documents that runModel.R passes 25 initial conditions (including 3 cumulative excretion variables absent from modelfile.R) for a 22-state ODE system and slices columns 2:26 for steady-state re-initialization.",
+    "verificationSummary": "Verified statically on branch readme-e (commit 4631cef) by counting 22 d/dt(...) compartments in modelfile.R against 25 inits entries in runModel.R (lines 15-33, 43); confirmed distinct from open Issues #2 and #3."
+  },
+  "https://github.com/Layton-Lab/Coupled-nephron-glomerular-model/issues/1": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Flags missing ./datafiles/ blocking all fresh-clone runs",
+    "benefit": "Reports that omitting the ./datafiles/*.dat parameter directory causes both coupled and fixed-SNGFR nephron drivers to fail immediately with FileNotFoundError on fresh checkouts.",
+    "verificationSummary": "Reproduced FileNotFoundError at set_params.py:99 on fresh HEAD ed2e476 in Python 3.9.6 / NumPy 1.21.2 / SciPy 1.7.1 while standalone glomerular_module.py exits 0 cleanly in the same environment."
+  },
+  "https://github.com/Layton-Lab/SGLT2i-JGA/issues/1": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Flags missing datafiles & 8.31 nL/min --disable-tgf mismatch",
+    "benefit": "Documents missing ./datafiles/ and README_sensitivity.txt inside code.zip, a --disable-tgf flag bug that leaves efferent TGF dilation active (8.31 nL/min SNGFR discrepancy), and a TGF reference mismatch against supplement Table S3.",
+    "verificationSummary": "Reproduced FileNotFoundError on unpacked code.zip and confirmed 37.03 vs 45.34 nL/min SNGFR divergence under --disable-tgf using glomerular_module.py on fresh HEAD 1ea3049."
+  },
+  "https://github.com/MaryamZarghami/cof-urea-screening-ml/issues/1": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Flags 5 missing features, Vf unit mismatch & 2.49e+44 outlier",
+    "benefit": "Documents 5 training-notebook feature names missing from Dataset-CORE_COFs.csv, a pore-volume (cm3/g) vs dimensionless void-fraction mismatch for Vf across datasets, a 2.49e+44 outlier row, and a duplicate N/C column header.",
+    "verificationSummary": "Reproduced KeyError across all 6 notebooks on fresh HEAD 13a09c3, confirmed Vf = Porosity/Density in CORE (median 1.297) vs dimensionless Porosity in Berkeley (median 0.9002), and pinpointed row 48225 at Vf = 2.49e+44."
   }
 }

@@ -1,14 +1,14 @@
 {
   "app": "Renstead",
   "account": "mettavector",
-  "generatedAt": "2026-12-29T22:58:51.618858+00:00",
+  "generatedAt": "2026-12-29T23:00:02.287942+00:00",
   "stats": {
     "openPRs": 24,
     "mergedPRs": 0,
     "adoptions": 2,
-    "openIssues": 14,
-    "reposImproved": 20,
-    "total": 40
+    "openIssues": 16,
+    "reposImproved": 22,
+    "total": 42
   },
   "adoptions": [
     {
@@ -298,9 +298,9 @@
   "heatmap365": {
     "startDate": "2025-12-30",
     "endDate": "2026-12-29",
-    "totalContributions": 40,
+    "totalContributions": 42,
     "activeDays": 3,
-    "maxPerDay": 21,
+    "maxPerDay": 23,
     "days": [
       {
         "date": "2025-12-30",
@@ -3204,7 +3204,7 @@
         "issues": 5,
         "merged": 0,
         "total": 11,
-        "level": 3
+        "level": 2
       },
       {
         "date": "2026-12-28",
@@ -3217,9 +3217,9 @@
       {
         "date": "2026-12-29",
         "prs": 17,
-        "issues": 4,
+        "issues": 6,
         "merged": 0,
-        "total": 21,
+        "total": 23,
         "level": 4
       }
     ]
@@ -3353,6 +3353,50 @@
   },
   "items": [
     {
+      "id": "mccsssk2/HumanCirculationModel2022_MDPI#1",
+      "repo": "mccsssk2/HumanCirculationModel2022_MDPI",
+      "number": 1,
+      "type": "Issue",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "Floating-point mod() check in output loop silently drops ~4.9% of output time steps",
+      "url": "https://github.com/mccsssk2/HumanCirculationModel2022_MDPI/issues/1",
+      "createdAt": "2026-12-29T22:59:39Z",
+      "updatedAt": "2026-12-29T22:59:39Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Dialysis Kinetics",
+      "benefit": "Researchers using pm30D_dialysis_FIP2021.m to analyze whole-body hemodynamic and dialysis solute trajectories expect output00001.dat to contain uniformly spaced 10 ms samples (WRITE_INTERVAL = 0.01, DELTAT = 0.01). Because the write condition tests floating-point equality on m…",
+      "repoPurpose": "Whole-body cardiovascular circulation, baroreflex, and Ursino multi-pool hemodialysis solute/volume kinetics model.",
+      "nephrologyImpact": "Intradialytic hypotension causes cardiac stunning, fatigue, and accelerated loss of residual kidney function. Coupling vascular refilling and baroreflex models enables safer ultrafiltration profiles.",
+      "verificationSummary": "",
+      "impactMetric": "",
+      "featured": false,
+      "bodyExcerpt": "Researchers using pm30D_dialysis_FIP2021.m to analyze whole-body hemodynamic and dialysis solute trajectories expect output00001.dat to contain uniformly spaced 10 ms samples (WRITE_INTERVAL = 0.01, DELTAT = 0.01). Becau…"
+    },
+    {
+      "id": "mathworks/Dialysis-Machine-Simulink#4",
+      "repo": "mathworks/Dialysis-Machine-Simulink",
+      "number": 4,
+      "type": "Issue",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "1,000x unit mismatch in Calculate Critical RBV (DW converted to mL while UF is in L)",
+      "url": "https://github.com/mathworks/Dialysis-Machine-Simulink/issues/4",
+      "createdAt": "2026-12-29T22:59:39Z",
+      "updatedAt": "2026-12-29T22:59:39Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Device Control",
+      "benefit": "Engineers and educators using Models/dialysisDemo.slx to explore hemodialysis ultrafiltration control rely on the Calculate Critical RBV subsystem to compute the critical relative blood volume threshold (cRBV) and upper warning threshold (ucRBV) from patient parameters. Curren…",
+      "repoPurpose": "Reference control-system model for hemodialysis transmembrane pressure (TMP) and relative blood-volume ultrafiltration regulation.",
+      "nephrologyImpact": "Closed-loop ultrafiltration control is foundational to both safer in-center dialysis machines and next-generation wearable or miniaturized artificial kidneys.",
+      "verificationSummary": "",
+      "impactMetric": "",
+      "featured": false,
+      "bodyExcerpt": "Engineers and educators using Models/dialysisDemo.slx to explore hemodialysis ultrafiltration control rely on the Calculate Critical RBV subsystem to compute the critical relative blood volume threshold (cRBV) and upper…"
+    },
+    {
       "id": "MaryamZarghami/cof-urea-screening-ml#1",
       "repo": "MaryamZarghami/cof-urea-screening-ml",
       "number": 1,
@@ -3366,11 +3410,11 @@
       "closedAt": "0001-01-01T00:00:00Z",
       "labels": [],
       "category": "Sorbent Materials",
-      "benefit": "Researchers attempting to reproduce the COF urea-adsorption ML models or screen the Berkeley COF library from this repository hit two obstacles: 1. All six training notebooks immediately fail with a KeyError when run on Dataset-CORE_COFs.csv because five feature column names d…",
+      "benefit": "Documents 5 training-notebook feature names missing from Dataset-CORE_COFs.csv, a pore-volume (cm3/g) vs dimensionless void-fraction mismatch for Vf across datasets, a 2.49e+44 outlier row, and a duplicate N/C column header.",
       "repoPurpose": "Machine-learning screening workflow for covalent organic framework (COF) materials targeting urea adsorption.",
       "nephrologyImpact": "Compact, high-capacity urea sorbents are a core bottleneck for portable and wearable artificial kidneys that regenerate dialysate instead of consuming >100 liters of water per session.",
-      "verificationSummary": "",
-      "impactMetric": "",
+      "verificationSummary": "Reproduced KeyError across all 6 notebooks on fresh HEAD 13a09c3, confirmed Vf = Porosity/Density in CORE (median 1.297) vs dimensionless Porosity in Berkeley (median 0.9002), and pinpointed row 48225 at Vf = 2.49e+44.",
+      "impactMetric": "Flags 5 missing features, Vf unit mismatch & 2.49e+44 outlier",
       "featured": false,
       "bodyExcerpt": "Researchers attempting to reproduce the COF urea-adsorption ML models or screen the Berkeley COF library from this repository hit two obstacles"
     },
@@ -3388,11 +3432,11 @@
       "closedAt": "0001-01-01T00:00:00Z",
       "labels": [],
       "category": "Kidney Simulation",
-      "benefit": "Researchers trying to reproduce the acute SGLT2-inhibition and sensitivity analyses accompanying supplement.pdf cannot currently execute code.zip as distributed because the required ./datafiles/ parameter directory (and referenced README_sensitivity.txt) are omitted from the a…",
+      "benefit": "Documents missing ./datafiles/ and README_sensitivity.txt inside code.zip, a --disable-tgf flag bug that leaves efferent TGF dilation active (8.31 nL/min SNGFR discrepancy), and a TGF reference mismatch against supplement Table S3.",
       "repoPurpose": "Mechanistic simulation of the juxtaglomerular apparatus (JGA), tubuloglomerular feedback (TGF), and acute SGLT2 inhibitor response.",
       "nephrologyImpact": "SGLT2 inhibitors are among the most impactful disease-modifying therapies for chronic kidney disease. Reliable open JGA feedback models clarify how tubular drug action lowers damaging intraglomerular pressure.",
-      "verificationSummary": "",
-      "impactMetric": "",
+      "verificationSummary": "Reproduced FileNotFoundError on unpacked code.zip and confirmed 37.03 vs 45.34 nL/min SNGFR divergence under --disable-tgf using glomerular_module.py on fresh HEAD 1ea3049.",
+      "impactMetric": "Flags missing datafiles & 8.31 nL/min --disable-tgf mismatch",
       "featured": false,
       "bodyExcerpt": "Researchers trying to reproduce the acute SGLT2-inhibition and sensitivity analyses accompanying supplement.pdf cannot currently execute code.zip as distributed because the required ./datafiles/ parameter directory (and…"
     },
@@ -3410,11 +3454,11 @@
       "closedAt": "0001-01-01T00:00:00Z",
       "labels": [],
       "category": "Kidney Simulation",
-      "benefit": "Researchers and engineers who clone this repository cannot currently run the coupled nephron-glomerular model or any of the segmental nephron simulations because the required ./datafiles/ parameter directory is missing. Adding the calibrated parameter files (or documenting the…",
+      "benefit": "Reports that omitting the ./datafiles/*.dat parameter directory causes both coupled and fixed-SNGFR nephron drivers to fail immediately with FileNotFoundError on fresh checkouts.",
       "repoPurpose": "Open computational model coupling glomerular hemodynamics directly to renal tubular solute and water flow.",
       "nephrologyImpact": "Glomerular pressure and tubular reabsorption regulate each other continuously. Keeping coupled glomerular-tubular models reproducible helps researchers study hyperfiltration, autoregulation, and diabetic kidney injury.",
-      "verificationSummary": "",
-      "impactMetric": "",
+      "verificationSummary": "Reproduced FileNotFoundError at set_params.py:99 on fresh HEAD ed2e476 in Python 3.9.6 / NumPy 1.21.2 / SciPy 1.7.1 while standalone glomerular_module.py exits 0 cleanly in the same environment.",
+      "impactMetric": "Flags missing ./datafiles/ blocking all fresh-clone runs",
       "featured": false,
       "bodyExcerpt": "Researchers and engineers who clone this repository cannot currently run the coupled nephron-glomerular model or any of the segmental nephron simulations because the required ./datafiles/ parameter directory is missing.…"
     },
@@ -3432,11 +3476,11 @@
       "closedAt": "0001-01-01T00:00:00Z",
       "labels": [],
       "category": "Kidney Simulation",
-      "benefit": "Before: Running a simulation on NumPy 2.0+ (for example, python3 parallel_simulate.py --sex Male --species rat --type superficial) crashes as soon as it reaches the S3 segment with: `` AttributeError: np.mat was removed in the NumPy 2.0 release. Use np.asmatrix` instead.",
+      "benefit": "Replaces removed np.mat(...) with np.array(...) in glucose.sglt1 so coupled sodium-calcium nephron simulations run on modern NumPy 2.x environments without AttributeError crashes.",
       "repoPurpose": "Mathematical model of coupled renal sodium and calcium epithelial transport along the nephron.",
       "nephrologyImpact": "Disordered calcium and mineral handling drives kidney stones, vascular calcification, and CKD-mineral bone disorder. Verified open models help predict how diuretics and transporter shifts alter urinary calcium.",
-      "verificationSummary": "Reproduced the AttributeError on main under NumPy 2.6.0 both via parallel_simulate.py --sex Male --species rat --type superficial (crashing in sup S3) and via direct glucose.sglt1(...) calls. Verified on NumPy 1.21.2 that glucose.sglt1 returns bit-for-bit identical Na+ and glu…",
-      "impactMetric": "",
+      "verificationSummary": "Verified bit-for-bit identical output on NumPy 1.21.2 and clean execution on NumPy 2.6.0 within ~2.2e-14 relative difference; unpatched HEAD raises AttributeError on NumPy 2.6.0.",
+      "impactMetric": "Restores NumPy 2.x compatibility for SGLT1 transport",
       "featured": false,
       "bodyExcerpt": "Before: Running a simulation on NumPy 2.0+ (for example, python3 parallel_simulate.py --sex Male --species rat --type superficial) crashes as soon as it reaches the S3 segment with"
     },
@@ -3454,11 +3498,11 @@
       "closedAt": "0001-01-01T00:00:00Z",
       "labels": [],
       "category": "Kidney Simulation",
-      "benefit": "Before: Running a simulation on NumPy 2.0+ (for example, python3 parallel_simulate.py --sex Male --species rat --type superficial) crashes as soon as it reaches the S3 segment with: `` AttributeError: np.mat was removed in the NumPy 2.0 release. Use np.asmatrix` instead.",
+      "benefit": "Replaces the removed np.mat(...) call in glucose.sglt1 with np.array(...) so multi-segment nephron simulations no longer crash with AttributeError on NumPy 2.x when entering the S3 segment.",
       "repoPurpose": "Multi-segment Python 3 epithelial transport model spanning proximal tubule, Loop of Henle, thick ascending limb, distal tubule, and collecting duct.",
       "nephrologyImpact": "Connects proximal reabsorption all the way to final urine excretion across human, rat, and mouse nephrons, enabling in-silico testing of diuretics, SGLT2/NKCC2/ENaC inhibitors, and nephron-loss progression.",
-      "verificationSummary": "Reproduced the AttributeError on main under NumPy 2.6.0 both via parallel_simulate.py --sex Male --species rat --type superficial (crashing in sup S3) and via direct glucose.sglt1(...) calls. Verified on NumPy 1.21.2 that glucose.sglt1 returns bit-for-bit identical Na+ and glu…",
-      "impactMetric": "",
+      "verificationSummary": "Verified bit-for-bit identical sglt1 output on NumPy 1.21.2, passes on NumPy 2.6.0 within ~2.2e-14 relative difference, and parallel_simulate.py advances cleanly past sup S3 through sup cTAL.",
+      "impactMetric": "Unblocks NumPy 2.x runs with bit-for-bit NumPy 1.21 parity",
       "featured": false,
       "bodyExcerpt": "Before: Running a simulation on NumPy 2.0+ (for example, python3 parallel_simulate.py --sex Male --species rat --type superficial) crashes as soon as it reaches the S3 segment with"
     },
@@ -3520,11 +3564,11 @@
       "closedAt": "0001-01-01T00:00:00Z",
       "labels": [],
       "category": "Systems Physiology",
-      "benefit": "Researchers trying to run the R/RxODE model on the readme-e branch (commit 4631cef) hit a separate startup failure in runModel.R even after working around the parameter-ordering issue in #2: runModel.R passes 25 initial conditions to a 22-compartment ODE system, including thre…",
+      "benefit": "Documents that runModel.R passes 25 initial conditions (including 3 cumulative excretion variables absent from modelfile.R) for a 22-state ODE system and slices columns 2:26 for steady-state re-initialization.",
       "repoPurpose": "Quantitative systems physiology model linking renal sodium/water handling to systemic blood pressure and renin-angiotensin-aldosterone (RAAS) regulation.",
       "nephrologyImpact": "Hypertension and kidney disease form a self-reinforcing cycle. Connecting nephron-level transport to whole-body fluid volume and RAAS dynamics bridges cellular simulations to clinical blood-pressure outcomes.",
-      "verificationSummary": "",
-      "impactMetric": "",
+      "verificationSummary": "Verified statically on branch readme-e (commit 4631cef) by counting 22 d/dt(...) compartments in modelfile.R against 25 inits entries in runModel.R (lines 15-33, 43); confirmed distinct from open Issues #2 and #3.",
+      "impactMetric": "Identifies 25-vs-22 ODE initial-condition state mismatch",
       "featured": false,
       "bodyExcerpt": "Researchers trying to run the R/RxODE model on the readme-e branch (commit 4631cef) hit a separate startup failure in runModel.R even after working around the parameter-ordering issue in #2: runModel.R passes 25 initial…"
     },
