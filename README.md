@@ -6,7 +6,9 @@
 
 `sync.py` enforces a strict repository allowlist defined in `data/repos.json`. Only pull requests and issues belonging to those computational nephrology and biomedical simulation repositories are included in the catalog and published site.
 
-`data/stack.json` maps both the **Biological Nephron** and **Dialysis & Artificial Kidney** simulation chains across active Renstead repos, adopted candidate SOTA repos, and under-modeled open research whitespaces, rendered interactively via `src/scene3d.mjs` (pre-bundled locally into `web/scene3d.bundle.js` with `npm run build:3d` so CI stays fast and Python-only).
+`data/stack.json` maps the **Biological Nephron**, **Hemodialysis Circuit**, and **Bioartificial & Miniaturized Kidney** simulation chains across active Renstead repos, adopted candidate SOTA repos, and under-modeled open research whitespaces, rendered interactively via `src/scene3d.mjs` (pre-bundled locally into `web/scene3d.bundle.js` with `npm run build:3d` so CI stays fast and Python-only).
+
+Optional Google Tag Manager tracking can be enabled for static builds by setting `gtmId` (`GTM-XXXXXXX`) in `data/site.json` (or via `RENSTEAD_GTM_ID`); local development never loads GTM.
 
 ## Run locally
 

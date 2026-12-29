@@ -536,11 +536,230 @@ function createRenstead3D({ canvas, overlay, onSelectStage, onReady }) {
     return { group: g, tracers, pulses, stageMeshes, anchors };
   }
 
+  // ==================== SCENE 3: BIOARTIFICIAL & MINIATURIZED KIDNEY ====================
+  function buildBioartificialScene() {
+    const g = new THREE.Group();
+    const tracers = [];
+    const pulses = [];
+    const stageMeshes = {};
+    const anchors = {};
+
+    // Translucent implantable cartridge chassis outline (compact coffee-cup scale housing)
+    const chassisGeo = new THREE.BoxGeometry(4.9, 3.65, 2.15);
+    const chassisEdges = new THREE.EdgesGeometry(chassisGeo);
+    const chassisWire = new THREE.LineSegments(
+      chassisEdges,
+      new THREE.LineBasicMaterial({ color: COLORS.active, transparent: true, opacity: 0.28 })
+    );
+    chassisWire.position.set(0.25, -0.05, 0);
+    g.add(chassisWire);
+
+    const chassisGlass = new THREE.Mesh(
+      chassisGeo,
+      makeMat(COLORS.glassDark, { transparent: true, opacity: 0.12, roughness: 0.15, emissive: COLORS.active, emissiveIntensity: 0.06 })
+    );
+    chassisGlass.position.set(0.25, -0.05, 0);
+    g.add(chassisGlass);
+
+    // Stage I: Pumpless Arterial Inflow & Iliac Anastomosis (Active Viridian)
+    const s1 = new THREE.Group();
+    const inflow = addTube(
+      s1,
+      [
+        new THREE.Vector3(-4.15, 0.95, 0.15),
+        new THREE.Vector3(-3.25, 1.05, 0.2),
+        new THREE.Vector3(-2.3, 1.02, 0.05),
+        new THREE.Vector3(-1.45, 0.95, 0.0),
+      ],
+      0.16,
+      makeMat(COLORS.blood, { emissiveIntensity: 0.26 }),
+      42
+    );
+    const flange = new THREE.Mesh(
+      new THREE.CylinderGeometry(0.28, 0.28, 0.14, 24),
+      makeMat(COLORS.active, { emissiveIntensity: 0.24, metalness: 0.35 })
+    );
+    flange.rotation.z = Math.PI / 2;
+    flange.position.set(-2.18, 1.0, 0.04);
+    s1.add(flange);
+    tracers.push(...createTracers(s1, inflow.curve, 6, 0xffb4a2, 0.34, 0.075));
+    g.add(s1);
+    stageMeshes["bio-inflow"] = s1;
+    anchors["bio-inflow"] = {
+      pos: new THREE.Vector3(-3.35, 1.62, 0.25),
+      focus: new THREE.Vector3(-2.8, 0.95, 0),
+      code: "I",
+      tier: "active",
+      label: "Pumpless Inflow",
+    };
+
+    // Stage II: Silicon Nanopore / MEMS Hemofilter Stack (Whitespace)
+    const s2 = new THREE.Group();
+    const waferMat = makeMat(COLORS.mint, { transparent: true, opacity: 0.45, emissive: COLORS.active, emissiveIntensity: 0.24, roughness: 0.15, metalness: 0.3 });
+    for (let i = 0; i < 5; i++) {
+      const y = 1.42 - i * 0.24;
+      const plate = new THREE.Mesh(new THREE.BoxGeometry(1.95, 0.07, 1.35), waferMat);
+      plate.position.set(-0.35, y, 0);
+      s2.add(plate);
+      // Glowing slit-pore strips on each silicon wafer
+      const slit = new THREE.Mesh(
+        new THREE.BoxGeometry(1.65, 0.015, 0.95),
+        new THREE.MeshBasicMaterial({ color: COLORS.whitespace, transparent: true, opacity: 0.48 })
+      );
+      slit.position.set(-0.35, y + 0.045, 0);
+      s2.add(slit);
+    }
+    const filterFlow = addTube(
+      s2,
+      [
+        new THREE.Vector3(-1.45, 0.95, 0.0),
+        new THREE.Vector3(-0.35, 0.95, 0.28),
+        new THREE.Vector3(0.75, 0.95, 0.0),
+      ],
+      0.08,
+      makeMat(COLORS.blood, { transparent: true, opacity: 0.72, emissiveIntensity: 0.25 }),
+      28
+    );
+    tracers.push(...createTracers(s2, filterFlow.curve, 5, 0xfef08a, 0.32, 0.06));
+    pulses.push(addPulseRing(s2, new THREE.Vector3(-0.35, 0.95, 0), 1.18, COLORS.whitespace, [Math.PI / 2, 0.15, 0]));
+    g.add(s2);
+    stageMeshes["nanopore-filter"] = s2;
+    anchors["nanopore-filter"] = {
+      pos: new THREE.Vector3(-0.35, 2.08, 0.25),
+      focus: new THREE.Vector3(-0.35, 0.95, 0),
+      code: "II",
+      tier: "whitespace",
+      label: "Nanopore Filter",
+    };
+
+    // Stage III: Microfluidic Shear & Thrombosis Manifold (Active Viridian)
+    const s3 = new THREE.Group();
+    const header = new THREE.Mesh(
+      new THREE.CylinderGeometry(0.32, 0.46, 0.85, 24),
+      makeMat(COLORS.active, { transparent: true, opacity: 0.46, emissiveIntensity: 0.26 })
+    );
+    header.rotation.z = Math.PI / 2;
+    header.position.set(1.25, 0.95, 0);
+    s3.add(header);
+    const microLoop = addTube(
+      s3,
+      [
+        new THREE.Vector3(0.75, 0.95, 0.0),
+        new THREE.Vector3(1.55, 0.95, 0.35),
+        new THREE.Vector3(2.15, 0.35, 0.2),
+        new THREE.Vector3(2.15, -0.85, 0.0),
+        new THREE.Vector3(1.55, -1.15, 0.0),
+      ],
+      0.095,
+      makeMat(COLORS.active, { emissiveIntensity: 0.28 }),
+      44
+    );
+    tracers.push(...createTracers(s3, microLoop.curve, 7, COLORS.mint, 0.36, 0.065));
+    g.add(s3);
+    stageMeshes["micro-thrombosis"] = s3;
+    anchors["micro-thrombosis"] = {
+      pos: new THREE.Vector3(1.75, 1.55, 0.3),
+      focus: new THREE.Vector3(1.4, 0.5, 0),
+      code: "III",
+      tier: "active",
+      label: "Microfluidic Shear",
+    };
+
+    // Stage IV: Living Renal Tubule Cell (RPTEC) Bioreactor (Whitespace)
+    const s4 = new THREE.Group();
+    const bioChamber = new THREE.Mesh(
+      new THREE.BoxGeometry(2.3, 1.25, 1.45),
+      makeMat(COLORS.active, { transparent: true, opacity: 0.18, roughness: 0.15, emissiveIntensity: 0.2 })
+    );
+    bioChamber.position.set(-0.2, -0.92, 0);
+    s4.add(bioChamber);
+    // Rows of glowing living epithelial cell clusters inside bioreactor
+    const cellGeo = new THREE.SphereGeometry(0.11, 12, 12);
+    const cellMat = makeMat(COLORS.active, { emissive: COLORS.mint, emissiveIntensity: 0.45, roughness: 0.2 });
+    for (let ix = -2; ix <= 2; ix++) {
+      for (let iz = -1; iz <= 1; iz++) {
+        const cell = new THREE.Mesh(cellGeo, cellMat);
+        cell.position.set(-0.2 + ix * 0.38, -0.92 + ((ix + iz) % 2) * 0.18, iz * 0.38);
+        s4.add(cell);
+      }
+    }
+    // Filtrate drop tubes feeding upper nanopore filter -> lower living cell bioreactor
+    for (const xOff of [-0.9, -0.35, 0.2]) {
+      const drop = addTube(
+        s4,
+        [new THREE.Vector3(xOff, 0.42, 0), new THREE.Vector3(xOff, -0.32, 0)],
+        0.048,
+        makeMat(COLORS.mint, { transparent: true, opacity: 0.72, emissiveIntensity: 0.25 }),
+        14,
+        8
+      );
+      tracers.push(...createTracers(s4, drop.curve, 2, 0xfef08a, 0.35, 0.05));
+    }
+    pulses.push(addPulseRing(s4, new THREE.Vector3(-0.2, -0.92, 0), 1.26, COLORS.whitespace, [Math.PI / 2, -0.18, 0]));
+    g.add(s4);
+    stageMeshes["cell-bioreactor"] = s4;
+    anchors["cell-bioreactor"] = {
+      pos: new THREE.Vector3(-0.2, -2.05, 0.35),
+      focus: new THREE.Vector3(-0.2, -0.92, 0),
+      code: "IV",
+      tier: "whitespace",
+      label: "RPTEC Bioreactor",
+    };
+
+    // Stage V: UF Control, Sorbent Polishing & Bladder Drainage (Candidate Gold)
+    const s5 = new THREE.Group();
+    const valve = new THREE.Mesh(
+      new THREE.CylinderGeometry(0.42, 0.42, 0.88, 24),
+      makeMat(COLORS.candidate, { transparent: true, opacity: 0.42, emissiveIntensity: 0.25 })
+    );
+    valve.position.set(3.25, -0.85, 0);
+    s5.add(valve);
+    const drain = addTube(
+      s5,
+      [
+        new THREE.Vector3(0.95, -1.05, 0),
+        new THREE.Vector3(2.2, -1.05, 0.1),
+        new THREE.Vector3(3.25, -0.85, 0),
+        new THREE.Vector3(3.25, -2.25, 0),
+      ],
+      0.085,
+      makeMat(COLORS.candidate, { emissiveIntensity: 0.25 }),
+      36
+    );
+    const venousReturn = addTube(
+      s5,
+      [
+        new THREE.Vector3(-1.35, -1.15, 0),
+        new THREE.Vector3(-2.55, -1.15, -0.15),
+        new THREE.Vector3(-4.15, -1.05, -0.15),
+      ],
+      0.14,
+      makeMat(COLORS.active, { emissiveIntensity: 0.24 }),
+      32
+    );
+    tracers.push(...createTracers(s5, drain.curve, 6, 0xfef08a, 0.28, 0.065));
+    tracers.push(...createTracers(s5, venousReturn.curve, 5, COLORS.mint, 0.32, 0.072));
+    g.add(s5);
+    stageMeshes["wearable-drain"] = s5;
+    anchors["wearable-drain"] = {
+      pos: new THREE.Vector3(3.35, -0.15, 0.25),
+      focus: new THREE.Vector3(2.8, -0.95, 0),
+      code: "V",
+      tier: "candidate",
+      label: "UF & Drainage",
+    };
+
+    return { group: g, tracers, pulses, stageMeshes, anchors };
+  }
+
   tracks.kidney = buildKidneyScene();
   tracks.dialysis = buildDialysisScene();
+  tracks.bioartificial = buildBioartificialScene();
   root.add(tracks.kidney.group);
   root.add(tracks.dialysis.group);
+  root.add(tracks.bioartificial.group);
   tracks.dialysis.group.visible = false;
+  tracks.bioartificial.group.visible = false;
 
   // Build clickable 2D pin DOM elements over canvas
   let pins = {};

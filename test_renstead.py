@@ -82,9 +82,10 @@ class RensteadTests(unittest.TestCase):
         self.assertEqual(len(cat["featuredUrls"]), 3)
         self.assertIn("stack", cat)
         tracks = {t["id"]: t for t in cat["stack"]["tracks"]}
-        self.assertEqual(set(tracks.keys()), {"kidney", "dialysis"})
+        self.assertEqual(set(tracks.keys()), {"kidney", "dialysis", "bioartificial"})
         self.assertEqual(len(tracks["kidney"]["stages"]), 5)
         self.assertEqual(len(tracks["dialysis"]["stages"]), 5)
+        self.assertEqual(len(tracks["bioartificial"]["stages"]), 5)
         self.assertEqual(len(cat["stack"]["whitespaces"]), 3)
         for track in tracks.values():
             for stage in track["stages"]:
@@ -106,6 +107,13 @@ class RensteadTests(unittest.TestCase):
         static_cat = json.loads((dist / "catalog.json").read_text(encoding="utf-8"))
         self.assertFalse(static_cat["localMode"])
         self.assertIn("stack", static_cat)
+
+        head_gtm, body_gtm = build_static.render_gtm_snippets("GTM-AB12CD")
+        self.assertIn("https://www.googletagmanager.com/gtm.js?id=", head_gtm)
+        self.assertIn("GTM-AB12CD", head_gtm)
+        self.assertIn("https://www.googletagmanager.com/ns.html?id=GTM-AB12CD", body_gtm)
+        self.assertEqual(build_static.render_gtm_snippets(""), ("", ""))
+        self.assertEqual(build_static.render_gtm_snippets("bad-id"), ("", ""))
 
         orig_port = server.PORT
         httpd = ThreadingHTTPServer(("127.0.0.1", 0), server.RensteadHandler)

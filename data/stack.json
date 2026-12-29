@@ -104,8 +104,8 @@
     },
     {
       "id": "dialysis",
-      "name": "Dialysis & Artificial Kidney",
-      "subtitle": "Extracorporeal Care · Blood Circuit + Regeneration Loop",
+      "name": "Hemodialysis Circuit",
+      "subtitle": "Extracorporeal Care · Blood Circuit + Sorbent Regeneration",
       "stages": [
         {
           "id": "patient-kinetics",
@@ -187,10 +187,10 @@
         {
           "id": "sorbent-bio",
           "code": "E",
-          "name": "Sorbent Regeneration & Bioartificial Bioreactor",
-          "scale": "wearable · closed-loop",
-          "tier": "whitespace",
-          "summary": "Closed-loop urea/toxin adsorption for portable dialysis plus implantable nanopore filtration paired with living renal tubule cell bioreactors.",
+          "name": "Closed-Loop Sorbent Dialysate Regeneration",
+          "scale": "portable · closed-loop",
+          "tier": "candidate",
+          "summary": "Packed-bed urea and uremic toxin adsorption (COF, urease, zirconium sorbents) enabling low-volume portable and wearable hemodialysis loops.",
           "activeRepos": [],
           "candidateRepos": [
             {
@@ -205,8 +205,104 @@
             }
           ],
           "whitespaces": [
-            "Bioartificial kidney coupling (silicon nanopore hemofilter + living renal tubule cell bioreactor) has no open end-to-end computational benchmark."
+            "Closed-loop sorbent breakthrough coupled with real-time dialysate electrolyte rebalancing remains under-modeled in open source."
           ]
+        }
+      ]
+    },
+    {
+      "id": "bioartificial",
+      "name": "Bioartificial & Miniaturized",
+      "subtitle": "Implantable & Wearable · Nanopore Hemofilter + Living RPTEC Bioreactor",
+      "stages": [
+        {
+          "id": "bio-inflow",
+          "code": "I",
+          "name": "Pumpless Arterial Inflow & Anastomosis",
+          "scale": "mm · ΔP ~80 mmHg",
+          "tier": "active",
+          "summary": "Continuous pumpless perfusion driven directly by the patient's arteriovenous pressure gradient via iliac or vascular graft anastomosis.",
+          "activeRepos": ["SimVascular/svZeroDSolver"],
+          "candidateRepos": [],
+          "whitespaces": []
+        },
+        {
+          "id": "nanopore-filter",
+          "code": "II",
+          "name": "Silicon Nanopore / MEMS Hemofilter",
+          "scale": "7–10 nm slit pores",
+          "tier": "whitespace",
+          "summary": "Lithographically etched silicon slit-pore membranes mimicking the glomerular basement membrane for high-flux ultrafiltration while retaining albumin and blocking immune cells.",
+          "activeRepos": [
+            "ansys/pyfluent",
+            "loumalouomega/meshioplusplus",
+            "svd-ai-lab/sim-cli"
+          ],
+          "candidateRepos": [],
+          "whitespaces": [
+            "Long-term slit-pore protein fouling, steric/electrostatic sieving, and hydraulic permeability decay across nanometer silicon arrays lack open validated solvers."
+          ]
+        },
+        {
+          "id": "micro-thrombosis",
+          "code": "III",
+          "name": "Microfluidic Shear & Implant Thrombosis",
+          "scale": "µm channels · months",
+          "tier": "active",
+          "summary": "Sub-millimeter blood manifolds engineered to prevent stasis, platelet activation, clotting, and hemolysis over months of continuous anticoagulation-free implantation.",
+          "activeRepos": [
+            "Luippe/AxiSim-Software",
+            "OSEL-DAM/CFD-and-Blood-Damage-Benchmarks",
+            "Andrew-Keenlyside/zvCFD"
+          ],
+          "candidateRepos": [],
+          "whitespaces": [
+            "Multi-week low-Reynolds microfluidic platelet adhesion and thrombus growth remain largely unvalidated in open CFD blood-damage benchmarks."
+          ]
+        },
+        {
+          "id": "cell-bioreactor",
+          "code": "IV",
+          "name": "Living Renal Tubule Cell (RPTEC) Bioreactor",
+          "scale": "living cells · immunoprotected",
+          "tier": "whitespace",
+          "summary": "Encapsulated human proximal tubule epithelial cells reabsorbing water, Na+, K+, HCO3-, and glucose while restoring endocrine/metabolic functions behind an immunoprotective barrier.",
+          "activeRepos": [
+            "iNephron/W-PCT-E",
+            "iNephron/BondGraph_PCT",
+            "KPMP/pegasus-web"
+          ],
+          "candidateRepos": [],
+          "whitespaces": [
+            "End-to-end open coupling of living RPTEC viability, oxygen/nutrient transport, immunoprotection, and active epithelial reabsorption inside a miniaturized cartridge does not yet exist."
+          ]
+        },
+        {
+          "id": "wearable-drain",
+          "code": "V",
+          "name": "UF Control, Sorbent Polishing & Bladder Drainage",
+          "scale": "closed-loop / ureteral",
+          "tier": "candidate",
+          "summary": "Continuous low-volume filtrate drainage to the bladder in implantable bioartificial kidneys, or miniaturized sorbent polishing and ultrafiltration control in wearable devices.",
+          "activeRepos": [],
+          "candidateRepos": [
+            {
+              "repo": "mathworks/Dialysis-Machine-Simulink",
+              "url": "https://github.com/mathworks/Dialysis-Machine-Simulink",
+              "note": "Transmembrane pressure and blood-volume ultrafiltration control architecture adaptable to miniaturized devices."
+            },
+            {
+              "repo": "MaryamZarghami/cof-urea-screening-ml",
+              "url": "https://github.com/MaryamZarghami/cof-urea-screening-ml",
+              "note": "COF urea sorbent candidate screening for wearable closed-loop polishing."
+            },
+            {
+              "repo": "cadet/CADET-Core",
+              "url": "https://github.com/cadet/CADET-Core",
+              "note": "Packed-bed micro-sorbent column breakthrough modeling."
+            }
+          ],
+          "whitespaces": []
         }
       ]
     }
@@ -228,10 +324,10 @@
     },
     {
       "id": "ws-bioartificial",
-      "track": "dialysis",
-      "stageId": "sorbent-bio",
-      "title": "Bioartificial Kidney (Nanopore Filter + Living Tubule Bioreactor)",
-      "summary": "End-to-end open simulation coupling implantable silicon nanopore hemofiltration with living proximal tubule epithelial cell reabsorption does not yet exist."
+      "track": "bioartificial",
+      "stageId": "cell-bioreactor",
+      "title": "Bioartificial Miniaturized Kidney (Nanopore Filter + Living RPTEC Bioreactor)",
+      "summary": "End-to-end open simulation coupling implantable silicon nanopore hemofiltration, multi-week microfluidic thrombosis resistance, and living proximal tubule cell reabsorption does not yet exist."
     }
   ]
 }

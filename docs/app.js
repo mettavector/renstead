@@ -2,6 +2,12 @@ const $ = (sel) => document.querySelector(sel);
 const esc = (s) =>
   String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
+function trackEvent(event, params = {}) {
+  if (Array.isArray(window.dataLayer)) {
+    window.dataLayer.push({ event, ...params });
+  }
+}
+
 let catalog = null;
 let scene3d = null;
 const state = {
@@ -194,7 +200,9 @@ function initTheme() {
   applyTheme(saved === "light" ? "light" : "dark");
   $("#themeToggle").onclick = () => {
     const cur = document.documentElement.getAttribute("data-theme");
-    applyTheme(cur === "dark" ? "light" : "dark");
+    const next = cur === "dark" ? "light" : "dark";
+    applyTheme(next);
+    trackEvent("theme_toggle", { theme: next });
   };
 }
 
@@ -356,6 +364,7 @@ function init3DAtlas() {
     overlay,
     onSelectStage: (stageId) => {
       state.stageId = stageId;
+      trackEvent("atlas_stage_select", { track: state.track, stage_id: stageId });
       renderStackUI();
     },
   });
@@ -667,6 +676,7 @@ function bindEvents() {
     state.stageId = tr?.stages?.[0]?.id || "";
     scene3d?.setTrack(state.track);
     scene3d?.selectStage(state.stageId);
+    trackEvent("atlas_track_switch", { track: state.track });
     renderStackUI();
   });
 
@@ -676,6 +686,7 @@ function bindEvents() {
     if (!btn) return;
     state.stageId = btn.dataset.stageTab;
     scene3d?.selectStage(state.stageId);
+    trackEvent("atlas_stage_select", { track: state.track, stage_id: state.stageId });
     renderStackUI();
   });
 
@@ -804,6 +815,8 @@ function bindEvents() {
     const trigger = e.target.closest("[data-open-url]");
     if (trigger) {
       hideTooltip();
+      const it = catalog.items.find((x) => x.url === trigger.dataset.openUrl);
+      if (it) trackEvent("contribution_open", { repo: it.repo, number: it.number, type: it.type, state: it.state });
       openDrawer(trigger.dataset.openUrl);
     }
   });
