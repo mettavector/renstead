@@ -1,0 +1,12 @@
+{
+  "name": "renstead",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Renstead — Computational Nephrology NeoLab open-source contributions & wins showcase.",
+  "scripts": {
+    "dev": "python3 server.py",
+    "sync": "python3 sync.py",
+    "build": "python3 build_static.py",
+    "test": "python3 -B -m unittest discover -s . -p 'test_*.py' -v"
+  }
+}

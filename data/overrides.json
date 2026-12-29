@@ -1,0 +1,212 @@
+{
+  "https://github.com/iNephron/BondGraph_PCT/pull/2": {
+    "isNeolab": true,
+    "featured": true,
+    "impactMetric": "60 / 144 flux rows corrected (4 reversed signs)",
+    "benefit": "Fixes swapped potassium (K+) and chloride (Cl-) variable unpacking across all 7 simulation export blocks so named solute fluxes match the model's true ion order.",
+    "verificationSummary": "Verified dSdt returns [Na, K, Cl, HCO3, Gluc] while all 7 export blocks unpacked Cl before K, corrupting 60 of 144 initial rows including 4 wrong signs. After patching, 0 swapped unpackings remain and all 144 rows align."
+  },
+  "https://github.com/CalebBell/ht/pull/33": {
+    "isNeolab": true,
+    "featured": true,
+    "impactMetric": "Eliminates silent 0.0 transfer collapse at Cr → 1",
+    "benefit": "Rewrites counterflow effectiveness-NTU and its inverse with expm1/log1p so nearly balanced flow capacity rates (Cr ≈ 1) stay accurate instead of collapsing finite transfer to 0.0.",
+    "verificationSummary": "Reproduced silent 0.0 / -0.0 transfer at Cr = 1 - 2^-53 and Q = 0.0 in effectiveness_NTU_method. After patch, all 33 tests in tests/test_hx.py pass with relative error within 2e-15 across 6,715 high-precision stress checks."
+  },
+  "https://github.com/iNephron/W-PCT-E/pull/6": {
+    "isNeolab": true,
+    "featured": true,
+    "impactMetric": "21 solver sites protected from stale/failed states",
+    "benefit": "Checks scipy.optimize.root convergence and advances each simulation step from the accepted solution (result.x) rather than trailing trial guesses across all 21 call sites.",
+    "verificationSummary": "Audited all 21 solver call sites in W_PCT_E_Sim_Fig.py; previously, failed solves silently advanced and trailing finite-difference probes overwrote stored fluxes. Centralized into _advance_one_step(guess) with finite-value guards."
+  },
+  "https://github.com/CalebBell/ht/pull/34": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Fixes ZeroDivisionError at R1 = 1 across 3 APIs",
+    "benefit": "Removes division-by-zero and near-saturation precision loss in counterflow NTU_from_P_basic and one-pass plate heat exchanger sizing when streams have matched capacity rates (R1 ≈ 1).",
+    "verificationSummary": "Reproduced ZeroDivisionError in NTU_from_P_basic and NTU_from_P_E plus misleading ValueError in NTU_from_P_plate at R1 = 1. All 35 tests in tests/test_hx.py pass and cross-formula checks agree across 3,266 inputs."
+  },
+  "https://github.com/iNephron/BondGraph_PCT/pull/1": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "8 / 120 figure bars restored to true Case 3 values",
+    "benefit": "Fixes a copy-paste bug in Figure 6A and Figure 8A where Case 2 basolateral (ES) fluxes were plotted twice instead of reading Case 3 knockout data from my_loaded_list2.",
+    "verificationSummary": "Reproduced 8 of 120 mismatched flux table entries (4/60 in Figure_6A, 4/60 in Figure_8A) on fresh upstream HEAD 1f350db; 0/120 mismatches remain after the 2-line fix while Cases 1–2 stay identical."
+  },
+  "https://github.com/iNephron/BondGraph_PCT/pull/3": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Restores dropped Na-glucose carrier flux in ClHCO3=0 export",
+    "benefit": "Exports the computed Na-glucose cotransporter flux (na_nagluc_mi[-1]) instead of a hardcoded 0 when the separate Cl/HCO3 exchanger is switched off.",
+    "verificationSummary": "Confirmed dSdt computes nonzero na_nagluc_mi (~1.14e-10 at initial state) with Param[0]=1 while line 540 exported 0. After patch, exports computed carrier flux and preserves all other fields."
+  },
+  "https://github.com/iNephron/BondGraph_PCT/pull/4": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Prevents missing concentrations plotting as 0 across 24 bars",
+    "benefit": "Adds explicit validation in Figure 6B and 8B concentration plotters so missing, NaN, or malformed records raise a clear ValueError instead of silently plotting as zero.",
+    "verificationSummary": "Verified concentration_mmol preserves genuine 0.0 values while rejecting missing, empty, multi-element, NaN, infinite, and string entries across 360 invalid probes and 30 valid chart pairs."
+  },
+  "https://github.com/iNephron/BondGraph_PCT/pull/5": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Enables side-effect-free model import (0 unintended runs)",
+    "benefit": "Guards top-level simulation and plotting code behind if __name__ == '__main__' so researchers can import dSdt equations cleanly without launching full figure scripts.",
+    "verificationSummary": "Verified clean import with empty stdout, no scipy/matplotlib/altair side effects, and exact 16-element finite derivative output from dSdt."
+  },
+  "https://github.com/iNephron/W-PCT-E/pull/4": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Restores total chloride curve across all 3 Figure 4 panels",
+    "benefit": "Computes flux_cl[t] = fikm_cl[t] + fekm_cl[t] inside Figure 4a–4c loops instead of leaving the plotted total chloride curve stuck at all zeros.",
+    "verificationSummary": "Confirmed flux_cl[t] had zero assignments across all three Figure 4 loops before the patch; after patching, all three panels compute exact transcellular + paracellular chloride totals."
+  },
+  "https://github.com/iNephron/W-PCT-E/pull/5": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Unblocks NHE3 tuning & fixes README filename typo",
+    "benefit": "Removes a duplicate nnhe3 parameter assignment in W_PCT_E_Glob.py that silently overwrote user edits, and fixes the misspelled parameter filename in ReadMe.rst.",
+    "verificationSummary": "Reproduced shadowed nnhe3 where editing the first assignment to 1.375e-9 still loaded 2.75e-9; added test_nhe3_abundance.py verifying both unit cases pass."
+  },
+  "https://github.com/iNephron/W-PCT-E/pull/7": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Eliminates aliased residual buffer overwrites",
+    "benefit": "Returns phi.copy() from eQs() so researchers comparing two tubule states do not have earlier residual arrays silently overwritten in place.",
+    "verificationSummary": "Confirmed module-level phi was returned by reference (r1 is r2 True across consecutive calls); returning phi.copy() preserves all 140 previously clobbered comparison values."
+  },
+  "https://github.com/iNephron/W-PCT-E/pull/8": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "≤ 1.16e-16 rel. error near zero voltage (fixes ±inf)",
+    "benefit": "Replaces 1 - exp(-zab) with -expm1(-abs(zab)) in goldman() near zero membrane voltage to eliminate division-by-zero infinities and cancellation error.",
+    "verificationSummary": "Reproduced ±inf at dv = ±1e-13 and 0.54% error at dv = 1e-10; after patching, relative error stays ≤ 1.16e-16 against 50-digit mpmath references across dv in {±1e-13..±1e-3}."
+  },
+  "https://github.com/iNephron/W-PCT-E/pull/9": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Rejects missing/NaN flux views across 2,161 bad probes",
+    "benefit": "Validates Figure 6A and 8A flux-panel views before plotting so missing membrane transport data raises an error rather than appearing as a genuine zero bar.",
+    "verificationSummary": "Verified check_flux_panel accepts 240 valid zero/nonzero paired views and rejects 2,161 invalid probes (missing keys, NaN, and conflicting route/solute views)."
+  },
+  "https://github.com/KPMP/pegasus-web/pull/674": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Eliminates per-keystroke CSV rebuilds in Atlas Explorer",
+    "benefit": "Reads the visible cluster gene search on form submit and avoids rebuilding CSV export strings on every keystroke in the KPMP Atlas Explorer UI.",
+    "verificationSummary": "Verified submit-driven query handling and skipped redundant CSV regeneration during typing."
+  },
+  "https://github.com/SimVascular/svZeroDSolver/pull/275": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Saves true converged terminal cardiac cycle",
+    "benefit": "Ensures last-cycle output captures the actual final converged cycle when hemodynamic convergence requires extra cardiac cycles.",
+    "verificationSummary": "Reproduced truncated cycle capture under extended convergence and verified final-cycle retention on replay."
+  },
+  "https://github.com/SimVascular/svZeroDSolver/issues/276": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Flags time-axis reset hiding extra-cycle samples",
+    "benefit": "Reports that all-cycle output restarts timestamps during extra convergence cycles, which can overwrite or hide samples in downstream viewers.",
+    "verificationSummary": "Documented reproducible time-restart behavior when convergence exceeds initial cycle counts."
+  },
+  "https://github.com/loumalouomega/meshioplusplus/pull/322": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Accelerates legacy COMSOL binary mesh Python reads",
+    "benefit": "Speeds up reading legacy COMSOL binary mesh (.mphbin) files from Python streams without altering parsed mesh geometry.",
+    "verificationSummary": "Verified identical parsed mesh output with reduced stream-read overhead on COMSOL Mesh 2 fixtures."
+  },
+  "https://github.com/svd-ai-lab/sim-cli/pull/146": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Prevents silent ambiguity on empty COMSOL exports",
+    "benefit": "Clarifies CLI output when `sim export solution --list` returns an empty COMSOL solution list so users distinguish missing solutions from parse failures.",
+    "verificationSummary": "Verified updated CLI messaging and regression checks on empty-solution fixtures."
+  },
+  "https://github.com/svd-ai-lab/sim-cli/issues/145": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Documents empty solution-list ambiguity",
+    "benefit": "Reports that an empty `sim export solution --list` result does not explain whether no solutions were stored or filtering excluded them.",
+    "verificationSummary": "Tracked and paired with PR #146."
+  },
+  "https://github.com/Luippe/AxiSim-Software/pull/2": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Fixes FDA blood-nozzle benchmark legend accuracy",
+    "benefit": "Corrects FDA nozzle validation plot labels to indicate the mean of profile curves rather than a laboratory mean.",
+    "verificationSummary": "Confirmed legend mismatch against the averaged profile-curve calculation and updated plot labels cleanly."
+  },
+  "https://github.com/Luippe/AxiSim-Software/issues/1": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Flags FDA nozzle benchmark label mismatch",
+    "benefit": "Identifies that the FDA nozzle validation plot mislabels an average of profile curves as an experimental lab mean.",
+    "verificationSummary": "Tracked and paired with PR #2."
+  },
+  "https://github.com/ansys/pyfluent/pull/5761": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Removes O(N^2) face-velocity copy during offline assembly",
+    "benefit": "Assembles offline face velocities into a single preallocated output buffer instead of repeatedly copying a growing array per face.",
+    "verificationSummary": "Verified identical assembled velocity arrays while eliminating quadratic memory reallocation."
+  },
+  "https://github.com/ansys/pyfluent/pull/5762": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Clarifies silent zero-array fallback in FileSession docs",
+    "benefit": "Documents that FileSession can return an all-zero array when a queried surface has no saved scalar values, helping CFD users catch missing field exports.",
+    "verificationSummary": "Verified behavior against FileSession source and aligned API documentation."
+  },
+  "https://github.com/ansys/pyfluent/issues/5760": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Reports quadratic face-velocity assembly bottleneck",
+    "benefit": "Reports per-face array copying in offline velocity assembly with a minimal reproduction, paired with PR #5761.",
+    "verificationSummary": "Reproduced on offline face-velocity assembly; paired with PR #5761."
+  },
+  "https://github.com/ansys/pyfluent/issues/5759": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Reports undocumented zero-array scalar fallback",
+    "benefit": "Flags that missing surface scalars silently return zeros in FileSession, paired with documentation PR #5762.",
+    "verificationSummary": "Verified against FileSession implementation; paired with PR #5762."
+  },
+  "https://github.com/OSEL-DAM/CFD-and-Blood-Damage-Benchmarks/issues/1": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Clarifies FDA nozzle geometry scope in benchmark bundle",
+    "benefit": "Requests clear documentation that the released FDA nozzle bundle contains only conical diffuser data so CFD validators do not assume sudden-expansion data is included.",
+    "verificationSummary": "Verified archive contents directly against published FDA benchmark documentation."
+  },
+  "https://github.com/Andrew-Keenlyside/zvCFD/issues/6": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Supplies working source for Re 500 FDA nozzle data",
+    "benefit": "Provides an active public source for missing Re 500 FDA nozzle benchmark measurements so validation scripts can run again.",
+    "verificationSummary": "Verified working data source against the missing benchmark reference."
+  },
+  "https://github.com/mettavector/kidney-access-followups/issues/1": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Tracks repair of 2 broken NKF patient travel-aid links",
+    "benefit": "Tracks whether the National Kidney Foundation updated two misdirected Air Care Alliance referral links affecting traveling dialysis patients.",
+    "verificationSummary": "Recorded initial correction submission covering both referral pages."
+  },
+  "https://github.com/mettavector/kidney-access-followups/issues/2": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Tracks OpenStreetMap dialysis clinic preset fix",
+    "benefit": "Tracks resolving a dialysis-center preset mismatch in OpenStreetMap's Name Suggestion Index so clinics map consistently.",
+    "verificationSummary": "Verified preset mismatch in public NSI index files."
+  },
+  "https://github.com/mettavector/kidney-access-followups/issues/3": {
+    "isNeolab": true,
+    "featured": false,
+    "impactMetric": "Audits portable dialysis equipment weight specs",
+    "benefit": "Tracks verifying what components are included in published portable dialysis machine weights for patient travel planning.",
+    "verificationSummary": "Compiled manufacturer weight disclosures and open gaps."
+  }
+}

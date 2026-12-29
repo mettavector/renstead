@@ -1,0 +1,20 @@
+[
+  {
+    "repo": "loumalouomega/meshioplusplus",
+    "number": 321,
+    "url": "https://github.com/loumalouomega/meshioplusplus/pull/321",
+    "sourceUrl": "https://github.com/loumalouomega/meshioplusplus/issues/319",
+    "mergedAt": "2026-12-28T10:01:35Z",
+    "title": "Public COMSOL Mesh 2 binary example merged upstream",
+    "summary": "Maintainer merged the public COMSOL binary mesh test fixture following our issue report (#319)."
+  },
+  {
+    "repo": "loumalouomega/meshioplusplus",
+    "number": 325,
+    "url": "https://github.com/loumalouomega/meshioplusplus/pull/325",
+    "sourceUrl": "https://github.com/loumalouomega/meshioplusplus/pull/322",
+    "mergedAt": "2026-12-28T14:25:26Z",
+    "title": "Block-read optimization adopted in C++ COMSOL binary mesh reader",
+    "summary": "Maintainer merged the native C++ counterpart to our Python block-reading optimization proposal (#322)."
+  }
+]

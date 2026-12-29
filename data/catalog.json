@@ -1,0 +1,3744 @@
+{
+  "app": "Renstead",
+  "account": "mettavector",
+  "generatedAt": "2026-12-29T20:49:30.050433+00:00",
+  "stats": {
+    "openPRs": 20,
+    "mergedPRs": 0,
+    "adoptions": 2,
+    "openIssues": 10,
+    "reposImproved": 12,
+    "total": 32
+  },
+  "adoptions": [
+    {
+      "repo": "loumalouomega/meshioplusplus",
+      "number": 321,
+      "url": "https://github.com/loumalouomega/meshioplusplus/pull/321",
+      "sourceUrl": "https://github.com/loumalouomega/meshioplusplus/issues/319",
+      "mergedAt": "2026-12-28T10:01:35Z",
+      "title": "Public COMSOL Mesh 2 binary example merged upstream",
+      "summary": "Maintainer merged the public COMSOL binary mesh test fixture following our issue report (#319)."
+    },
+    {
+      "repo": "loumalouomega/meshioplusplus",
+      "number": 325,
+      "url": "https://github.com/loumalouomega/meshioplusplus/pull/325",
+      "sourceUrl": "https://github.com/loumalouomega/meshioplusplus/pull/322",
+      "mergedAt": "2026-12-28T14:25:26Z",
+      "title": "Block-read optimization adopted in C++ COMSOL binary mesh reader",
+      "summary": "Maintainer merged the native C++ counterpart to our Python block-reading optimization proposal (#322)."
+    }
+  ],
+  "heatmap365": {
+    "startDate": "2025-12-30",
+    "endDate": "2026-12-29",
+    "totalContributions": 32,
+    "activeDays": 3,
+    "maxPerDay": 13,
+    "days": [
+      {
+        "date": "2025-12-30",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2025-12-31",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-01",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-02",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-03",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-04",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-05",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-06",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-07",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-08",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-09",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-10",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-11",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-12",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-13",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-14",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-15",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-16",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-17",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-18",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-19",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-20",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-21",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-22",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-23",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-24",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-25",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-26",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-27",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-28",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-29",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-30",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-01-31",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-01",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-02",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-03",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-04",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-05",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-06",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-07",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-08",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-09",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-10",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-11",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-12",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-13",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-14",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-15",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-16",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-17",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-18",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-19",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-20",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-21",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-22",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-23",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-24",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-25",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-26",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-27",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-02-28",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-01",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-02",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-03",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-04",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-05",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-06",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-07",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-08",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-09",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-10",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-11",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-12",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-13",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-14",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-15",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-16",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-17",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-18",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-19",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-20",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-21",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-22",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-23",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-24",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-25",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-26",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-27",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-28",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-29",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-30",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-03-31",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-01",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-02",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-03",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-04",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-05",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-06",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-07",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-08",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-09",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-10",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-11",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-12",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-13",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-14",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-15",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-16",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-17",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-18",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-19",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-20",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-21",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-22",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-23",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-24",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-25",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-26",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-27",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-28",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-29",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-04-30",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-01",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-02",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-03",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-04",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-05",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-06",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-07",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-08",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-09",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-10",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-11",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-12",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-13",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-14",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-15",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-16",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-17",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-18",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-19",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-20",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-21",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-22",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-23",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-24",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-25",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-26",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-27",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-28",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-29",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-30",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-05-31",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-01",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-02",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-03",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-04",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-05",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-06",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-07",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-08",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-09",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-10",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-11",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-12",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-13",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-14",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-15",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-16",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-17",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-18",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-19",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-20",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-21",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-22",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-23",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-24",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-25",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-26",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-27",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-28",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-29",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-06-30",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-01",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-02",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-03",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-04",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-05",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-06",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-07",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-08",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-09",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-10",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-11",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-12",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-13",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-14",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-15",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-16",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-17",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-18",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-19",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-20",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-21",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-22",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-23",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-24",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-25",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-26",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-27",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-28",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-29",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-30",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-07-31",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-01",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-02",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-03",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-04",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-05",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-06",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-07",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-08",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-09",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-10",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-11",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-12",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-13",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-14",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-15",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-16",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-17",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-18",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-19",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-20",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-21",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-22",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-23",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-24",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-25",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-26",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-27",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-28",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-29",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-30",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-08-31",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-01",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-02",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-03",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-04",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-05",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-06",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-07",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-08",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-09",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-10",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-11",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-12",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-13",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-14",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-15",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-16",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-17",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-18",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-19",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-20",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-21",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-22",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-23",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-24",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-25",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-26",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-27",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-28",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-29",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-09-30",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-01",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-02",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-03",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-04",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-05",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-06",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-07",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-08",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-09",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-10",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-11",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-12",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-13",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-14",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-15",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-16",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-17",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-18",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-19",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-20",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-21",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-22",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-23",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-24",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-25",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-26",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-27",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-28",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-29",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-30",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-10-31",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-01",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-02",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-03",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-04",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-05",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-06",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-07",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-08",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-09",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-10",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-11",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-12",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-13",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-14",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-15",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-16",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-17",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-18",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-19",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-20",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-21",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-22",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-23",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-24",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-25",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-26",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-27",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-28",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-29",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-30",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-01",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-02",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-03",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-04",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-05",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-06",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-07",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-08",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-09",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-10",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-11",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-12",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-13",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-14",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-15",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-16",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-17",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-18",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-19",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-20",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-21",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-22",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-23",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-24",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-25",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-26",
+        "prs": 2,
+        "issues": 6,
+        "merged": 0,
+        "total": 8,
+        "level": 3
+      },
+      {
+        "date": "2026-12-27",
+        "prs": 6,
+        "issues": 5,
+        "merged": 0,
+        "total": 11,
+        "level": 4
+      },
+      {
+        "date": "2026-12-28",
+        "prs": 0,
+        "issues": 0,
+        "merged": 0,
+        "total": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-12-29",
+        "prs": 13,
+        "issues": 0,
+        "merged": 0,
+        "total": 13,
+        "level": 4
+      }
+    ]
+  },
+  "featuredUrls": [
+    "https://github.com/iNephron/W-PCT-E/pull/6",
+    "https://github.com/iNephron/BondGraph_PCT/pull/2",
+    "https://github.com/CalebBell/ht/pull/33"
+  ],
+  "repos": {
+    "iNephron/BondGraph_PCT": {
+      "category": "Kidney Simulation",
+      "purpose": "Open-source bond-graph mathematical model of epithelial ion, water, and glucose transport across the proximal convoluted tubule (PCT).",
+      "nephrologyImpact": "Proximal tubule transport drives ~65% of kidney reabsorption and is the direct target of SGLT2 inhibitors and diuretics. Fixing silent ion-label swaps and plotting bugs ensures nephrology researchers studying tubular transport get accurate K+, Cl-, Na+, and glucose fluxes."
+    },
+    "iNephron/W-PCT-E": {
+      "category": "Kidney Simulation",
+      "purpose": "Modular Python implementation of the Weinstein epithelial proximal convoluted tubule (W-PCT-E) physiological transport model.",
+      "nephrologyImpact": "The Weinstein PCT model is a foundational benchmark in computational nephrology for electrolyte balance and NHE3/transporter regulation. Fixing numerical blowups, stale solver handoffs, and missing chloride totals makes published renal transport simulations reliable and reproducible."
+    },
+    "CalebBell/ht": {
+      "category": "Transport Physics",
+      "purpose": "Widely used MIT-licensed Python library for heat and countercurrent mass-transfer engineering calculations (effectiveness-NTU and P-NTU methods).",
+      "nephrologyImpact": "Countercurrent exchange governs both the renal Loop of Henle and hollow-fiber hemodialyzers. Fixing catastrophic cancellation and division-by-zero at balanced flow rates (Cr ≈ 1, R1 ≈ 1) protects clearance and dialyzer-sizing calculations built on standard counterflow transport math."
+    },
+    "KPMP/pegasus-web": {
+      "category": "Kidney Data & Atlas",
+      "purpose": "Web Atlas Explorer for the Kidney Precision Medicine Project (KPMP), enabling clinicians and researchers to explore single-cell kidney biopsy expression maps.",
+      "nephrologyImpact": "KPMP is the premier public human kidney tissue atlas for acute kidney injury (AKI) and chronic kidney disease (CKD). Making gene cluster queries responsive and avoiding redundant CSV rebuilds directly speeds up biomarker and cell-state discovery for kidney researchers."
+    },
+    "SimVascular/svZeroDSolver": {
+      "category": "Hemodynamics",
+      "purpose": "Open-source C++ lumped-parameter (0D) solver for cardiovascular and microvascular blood flow, pressure waveforms, and vascular resistance networks.",
+      "nephrologyImpact": "Glomerular filtration rate (GFR) and dialysis vascular access (AV fistulas/grafts) depend on pulsatile hemodynamics and vascular resistance. Ensuring converged terminal cardiac cycles are saved accurately prevents biased flow and pressure estimates in renal vascular models."
+    },
+    "loumalouomega/meshioplusplus": {
+      "category": "Biomedical Meshing",
+      "purpose": "High-performance C++ library for reading, converting, and manipulating scientific finite-element meshes across COMSOL and other CAE formats.",
+      "nephrologyImpact": "3D kidney, nephron, and hemodialyzer fluid-structure simulations frequently exchange meshes between COMSOL and open-source solvers. Accelerating legacy COMSOL binary mesh reads removes I/O bottlenecks in open renal CFD and transport pipelines."
+    },
+    "svd-ai-lab/sim-cli": {
+      "category": "Simulation Tooling",
+      "purpose": "Command-line utility for inspecting and exporting CAE simulation files (including COMSOL models) in automated scientific workflows.",
+      "nephrologyImpact": "Reproducible computational nephrology pipelines depend on clear diagnostics when extracting field solutions from commercial multiphysics files. Clarifying empty solution exports prevents silent data-pipeline mistakes in kidney and dialyzer modeling."
+    },
+    "Luippe/AxiSim-Software": {
+      "category": "Hemolysis & CFD",
+      "purpose": "Open-source C++ finite-volume CFD solver for axisymmetric fluid flows, validated against the FDA medical-device blood-damage nozzle benchmark.",
+      "nephrologyImpact": "Hemodialysis catheters, dialyzer headers, and extracorporeal blood pumps face shear-induced red blood cell damage (hemolysis) and thrombosis. Accurate FDA nozzle benchmark labeling keeps blood-damage CFD validation trustworthy for renal device design."
+    },
+    "ansys/pyfluent": {
+      "category": "Biomedical CFD",
+      "purpose": "Official Python interface to Ansys Fluent for automating computational fluid dynamics meshing, solving, and offline field post-processing.",
+      "nephrologyImpact": "Researchers use Fluent and PyFluent to model dialyzer fiber-bundle flow, ultrafiltration shear, and AV fistula hemodynamics. Eliminating quadratic face-velocity copying and documenting zero-fallback scalar fields prevents slow or misleading blood-flow post-processing."
+    },
+    "OSEL-DAM/CFD-and-Blood-Damage-Benchmarks": {
+      "category": "Hemolysis & CFD",
+      "purpose": "FDA Office of Science and Engineering Laboratories (OSEL) public benchmark datasets for validating medical-device CFD and blood-damage predictions.",
+      "nephrologyImpact": "Extracorporeal kidney therapies rely on FDA blood-damage benchmarks to verify shear-stress and hemolysis models before clinical testing. Clarifying which nozzle geometries are actually bundled prevents mismatched validation comparisons."
+    },
+    "Andrew-Keenlyside/zvCFD": {
+      "category": "Hemolysis & CFD",
+      "purpose": "Open-source CFD validation repository tracking classic fluid-dynamics and FDA nozzle benchmark comparisons.",
+      "nephrologyImpact": "Restoring working sources for Re 500 FDA nozzle measurements helps engineers validating low-Reynolds-number blood-flow regimes relevant to dialysis tubing and vascular access."
+    },
+    "mettavector/kidney-access-followups": {
+      "category": "Kidney Care Access",
+      "purpose": "Public follow-up ledger tracking practical kidney care access gaps, dialysis center mapping accuracy, and portable dialysis equipment documentation.",
+      "nephrologyImpact": "Directly improves real-world access for patients living with CKD and dialysis—catching broken patient travel-support links, OpenStreetMap dialysis clinic mapping mismatches, and unclear portable-dialysis weight specs."
+    }
+  },
+  "items": [
+    {
+      "id": "iNephron/W-PCT-E#9",
+      "repo": "iNephron/W-PCT-E",
+      "number": 9,
+      "type": "PR",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "Validate Figure 6A and 8A flux-panel data before plotting",
+      "url": "https://github.com/iNephron/W-PCT-E/pull/9",
+      "createdAt": "2026-12-29T19:58:46Z",
+      "updatedAt": "2026-12-29T19:58:46Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Kidney Simulation",
+      "benefit": "Validates Figure 6A and 8A flux-panel views before plotting so missing membrane transport data raises an error rather than appearing as a genuine zero bar.",
+      "repoPurpose": "Modular Python implementation of the Weinstein epithelial proximal convoluted tubule (W-PCT-E) physiological transport model.",
+      "nephrologyImpact": "The Weinstein PCT model is a foundational benchmark in computational nephrology for electrolyte balance and NHE3/transporter regulation. Fixing numerical blowups, stale solver handoffs, and missing chloride totals makes published renal transport simulations reliable and reproducible.",
+      "verificationSummary": "Verified check_flux_panel accepts 240 valid zero/nonzero paired views and rejects 2,161 invalid probes (missing keys, NaN, and conflicting route/solute views).",
+      "impactMetric": "Rejects missing/NaN flux views across 2,161 bad probes",
+      "featured": false,
+      "bodyExcerpt": "Before: The Figure 6A and 8A plotting blocks in W_PCT_E_Sim_Fig.py and Figures_W_PCT_E.py load pickled flux dictionaries without checking for missing keys, wrong array shapes, non-finite entries (NaN/inf), or mismatches…"
+    },
+    {
+      "id": "iNephron/W-PCT-E#8",
+      "repo": "iNephron/W-PCT-E",
+      "number": 8,
+      "type": "PR",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "Fix small-voltage cancellation and zero-division in goldman()",
+      "url": "https://github.com/iNephron/W-PCT-E/pull/8",
+      "createdAt": "2026-12-29T19:58:41Z",
+      "updatedAt": "2026-12-29T19:58:41Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Kidney Simulation",
+      "benefit": "Replaces 1 - exp(-zab) with -expm1(-abs(zab)) in goldman() near zero membrane voltage to eliminate division-by-zero infinities and cancellation error.",
+      "repoPurpose": "Modular Python implementation of the Weinstein epithelial proximal convoluted tubule (W-PCT-E) physiological transport model.",
+      "nephrologyImpact": "The Weinstein PCT model is a foundational benchmark in computational nephrology for electrolyte balance and NHE3/transporter regulation. Fixing numerical blowups, stale solver handoffs, and missing chloride totals makes published renal transport simulations reliable and reproducible.",
+      "verificationSummary": "Reproduced ±inf at dv = ±1e-13 and 0.54% error at dv = 1e-10; after patching, relative error stays ≤ 1.16e-16 against 50-digit mpmath references across dv in {±1e-13..±1e-3}.",
+      "impactMetric": "≤ 1.16e-16 rel. error near zero voltage (fixes ±inf)",
+      "featured": false,
+      "bodyExcerpt": "Before: In W_PCT_E_Sim_Fig.py, goldman() computes (ca - cb * np.exp(-zab)) / (1 - np.exp(-zab)) (for zab > 0) and (ca * np.exp(zab) - cb) / (np.exp(zab) - 1) (for zab < 0). When the transmembrane voltage difference va -…"
+    },
+    {
+      "id": "iNephron/W-PCT-E#7",
+      "repo": "iNephron/W-PCT-E",
+      "number": 7,
+      "type": "PR",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "Return phi.copy() from eQs so subsequent calls do not overwrite saved residuals",
+      "url": "https://github.com/iNephron/W-PCT-E/pull/7",
+      "createdAt": "2026-12-29T19:58:37Z",
+      "updatedAt": "2026-12-29T19:58:37Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Kidney Simulation",
+      "benefit": "Returns phi.copy() from eQs() so researchers comparing two tubule states do not have earlier residual arrays silently overwritten in place.",
+      "repoPurpose": "Modular Python implementation of the Weinstein epithelial proximal convoluted tubule (W-PCT-E) physiological transport model.",
+      "nephrologyImpact": "The Weinstein PCT model is a foundational benchmark in computational nephrology for electrolyte balance and NHE3/transporter regulation. Fixing numerical blowups, stale solver handoffs, and missing chloride totals makes published renal transport simulations reliable and reproducible.",
+      "verificationSummary": "Confirmed module-level phi was returned by reference (r1 is r2 True across consecutive calls); returning phi.copy() preserves all 140 previously clobbered comparison values.",
+      "impactMetric": "Eliminates aliased residual buffer overwrites",
+      "featured": false,
+      "bodyExcerpt": "Before: eQs in W_PCT_E_Sim_Fig.py mutates the shared module-level NumPy array phi in place and returns phi directly. Any caller or solver routine (such as finite-difference Jacobian computation or residual history inspec…"
+    },
+    {
+      "id": "iNephron/BondGraph_PCT#5",
+      "repo": "iNephron/BondGraph_PCT",
+      "number": 5,
+      "type": "PR",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "Guard top-level execution and plotting imports behind if __name__ == '__main__'",
+      "url": "https://github.com/iNephron/BondGraph_PCT/pull/5",
+      "createdAt": "2026-12-29T19:58:37Z",
+      "updatedAt": "2026-12-29T19:58:37Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Kidney Simulation",
+      "benefit": "Guards top-level simulation and plotting code behind if __name__ == '__main__' so researchers can import dSdt equations cleanly without launching full figure scripts.",
+      "repoPurpose": "Open-source bond-graph mathematical model of epithelial ion, water, and glucose transport across the proximal convoluted tubule (PCT).",
+      "nephrologyImpact": "Proximal tubule transport drives ~65% of kidney reabsorption and is the direct target of SGLT2 inhibitors and diuretics. Fixing silent ion-label swaps and plotting bugs ensures nephrology researchers studying tubular transport get accurate K+, Cl-, Na+, and glucose fluxes.",
+      "verificationSummary": "Verified clean import with empty stdout, no scipy/matplotlib/altair side effects, and exact 16-element finite derivative output from dSdt.",
+      "impactMetric": "Enables side-effect-free model import (0 unintended runs)",
+      "featured": false,
+      "bodyExcerpt": "Before: Importing BG_Epithelial_Transport_GitHub (for example to call dSdt in a test, parameter sweep, or external solver) immediately executes the Figure_No_NaGluc = 1 ODE simulation at module import time, requires opti…"
+    },
+    {
+      "id": "iNephron/BondGraph_PCT#4",
+      "repo": "iNephron/BondGraph_PCT",
+      "number": 4,
+      "type": "PR",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "Validate concentration records in Figure_6B and Figure_8B plotters",
+      "url": "https://github.com/iNephron/BondGraph_PCT/pull/4",
+      "createdAt": "2026-12-29T19:58:33Z",
+      "updatedAt": "2026-12-29T19:58:33Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Kidney Simulation",
+      "benefit": "Adds explicit validation in Figure 6B and 8B concentration plotters so missing, NaN, or malformed records raise a clear ValueError instead of silently plotting as zero.",
+      "repoPurpose": "Open-source bond-graph mathematical model of epithelial ion, water, and glucose transport across the proximal convoluted tubule (PCT).",
+      "nephrologyImpact": "Proximal tubule transport drives ~65% of kidney reabsorption and is the direct target of SGLT2 inhibitors and diuretics. Fixing silent ion-label swaps and plotting bugs ensures nephrology researchers studying tubular transport get accurate K+, Cl-, Na+, and glucose fluxes.",
+      "verificationSummary": "Verified concentration_mmol preserves genuine 0.0 values while rejecting missing, empty, multi-element, NaN, infinite, and string entries across 360 invalid probes and 30 valid chart pairs.",
+      "impactMetric": "Prevents missing concentrations plotting as 0 across 24 bars",
+      "featured": false,
+      "bodyExcerpt": "Before: In Figure_6B and Figure_8B of BG_Epithelial_Transport_GitHub.py, concentration values loaded from pickled defaultdict(list) records are multiplied by 1e3 and passed directly to Altair without checking shape or fi…"
+    },
+    {
+      "id": "iNephron/W-PCT-E#6",
+      "repo": "iNephron/W-PCT-E",
+      "number": 6,
+      "type": "PR",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "Check solver convergence and pass result.x instead of trial vars at each step",
+      "url": "https://github.com/iNephron/W-PCT-E/pull/6",
+      "createdAt": "2026-12-29T19:58:32Z",
+      "updatedAt": "2026-12-29T19:58:32Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Kidney Simulation",
+      "benefit": "Checks scipy.optimize.root convergence and advances each simulation step from the accepted solution (result.x) rather than trailing trial guesses across all 21 call sites.",
+      "repoPurpose": "Modular Python implementation of the Weinstein epithelial proximal convoluted tubule (W-PCT-E) physiological transport model.",
+      "nephrologyImpact": "The Weinstein PCT model is a foundational benchmark in computational nephrology for electrolyte balance and NHE3/transporter regulation. Fixing numerical blowups, stale solver handoffs, and missing chloride totals makes published renal transport simulations reliable and reproducible.",
+      "verificationSummary": "Audited all 21 solver call sites in W_PCT_E_Sim_Fig.py; previously, failed solves silently advanced and trailing finite-difference probes overwrote stored fluxes. Centralized into _advance_one_step(guess) with finite-value guards.",
+      "impactMetric": "21 solver sites protected from stale/failed states",
+      "featured": true,
+      "bodyExcerpt": "Before: At all 21 time-stepping solver sites in W_PCT_E_Sim_Fig.py, the code calls result = scipy.optimize.root(eQs, np.array(guess), 1), ignores result.success, and then builds the next guess and computes fluxes from [v…"
+    },
+    {
+      "id": "iNephron/BondGraph_PCT#3",
+      "repo": "iNephron/BondGraph_PCT",
+      "number": 3,
+      "type": "PR",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "Record computed na_nagluc_mi flux instead of 0 in Figure_No_ClHCO3",
+      "url": "https://github.com/iNephron/BondGraph_PCT/pull/3",
+      "createdAt": "2026-12-29T19:58:29Z",
+      "updatedAt": "2026-12-29T19:58:29Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Kidney Simulation",
+      "benefit": "Exports the computed Na-glucose cotransporter flux (na_nagluc_mi[-1]) instead of a hardcoded 0 when the separate Cl/HCO3 exchanger is switched off.",
+      "repoPurpose": "Open-source bond-graph mathematical model of epithelial ion, water, and glucose transport across the proximal convoluted tubule (PCT).",
+      "nephrologyImpact": "Proximal tubule transport drives ~65% of kidney reabsorption and is the direct target of SGLT2 inhibitors and diuretics. Fixing silent ion-label swaps and plotting bugs ensures nephrology researchers studying tubular transport get accurate K+, Cl-, Na+, and glucose fluxes.",
+      "verificationSummary": "Confirmed dSdt computes nonzero na_nagluc_mi (~1.14e-10 at initial state) with Param[0]=1 while line 540 exported 0. After patch, exports computed carrier flux and preserves all other fields.",
+      "impactMetric": "Restores dropped Na-glucose carrier flux in ClHCO3=0 export",
+      "featured": false,
+      "bodyExcerpt": "Before: In the Figure_No_ClHCO3 block (BG_Epithelial_Transport_GitHub.py), the Cl/HCO3 exchanger is turned off while the apical Na-glucose cotransporter remains active (Param = [1, 0, 1, 1, 1, 1]). Despite computing na_n…"
+    },
+    {
+      "id": "iNephron/W-PCT-E#5",
+      "repo": "iNephron/W-PCT-E",
+      "number": 5,
+      "type": "PR",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "Remove overwritten nnhe3 assignment in W_PCT_E_Glob.py and fix README filename",
+      "url": "https://github.com/iNephron/W-PCT-E/pull/5",
+      "createdAt": "2026-12-29T19:58:28Z",
+      "updatedAt": "2026-12-29T19:58:28Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Kidney Simulation",
+      "benefit": "Removes a duplicate nnhe3 parameter assignment in W_PCT_E_Glob.py that silently overwrote user edits, and fixes the misspelled parameter filename in ReadMe.rst.",
+      "repoPurpose": "Modular Python implementation of the Weinstein epithelial proximal convoluted tubule (W-PCT-E) physiological transport model.",
+      "nephrologyImpact": "The Weinstein PCT model is a foundational benchmark in computational nephrology for electrolyte balance and NHE3/transporter regulation. Fixing numerical blowups, stale solver handoffs, and missing chloride totals makes published renal transport simulations reliable and reproducible.",
+      "verificationSummary": "Reproduced shadowed nnhe3 where editing the first assignment to 1.375e-9 still loaded 2.75e-9; added test_nhe3_abundance.py verifying both unit cases pass.",
+      "impactMetric": "Unblocks NHE3 tuning & fixes README filename typo",
+      "featured": false,
+      "bodyExcerpt": "Before: W_PCT_E_Glob.py assigns nnhe3 = 0.27500e-08 inside the if if2007 == 1: block (line 121), but then unconditionally overwrites nnhe3 = 0.27500e-08 later at line 230. A researcher who edits the first nnhe3 value to…"
+    },
+    {
+      "id": "iNephron/W-PCT-E#4",
+      "repo": "iNephron/W-PCT-E",
+      "number": 4,
+      "type": "PR",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "Compute total chloride flux (flux_cl) in Figure 4a, 4b, and 4c loops",
+      "url": "https://github.com/iNephron/W-PCT-E/pull/4",
+      "createdAt": "2026-12-29T19:58:24Z",
+      "updatedAt": "2026-12-29T19:58:24Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Kidney Simulation",
+      "benefit": "Computes flux_cl[t] = fikm_cl[t] + fekm_cl[t] inside Figure 4a–4c loops instead of leaving the plotted total chloride curve stuck at all zeros.",
+      "repoPurpose": "Modular Python implementation of the Weinstein epithelial proximal convoluted tubule (W-PCT-E) physiological transport model.",
+      "nephrologyImpact": "The Weinstein PCT model is a foundational benchmark in computational nephrology for electrolyte balance and NHE3/transporter regulation. Fixing numerical blowups, stale solver handoffs, and missing chloride totals makes published renal transport simulations reliable and reproducible.",
+      "verificationSummary": "Confirmed flux_cl[t] had zero assignments across all three Figure 4 loops before the patch; after patching, all three panels compute exact transcellular + paracellular chloride totals.",
+      "impactMetric": "Restores total chloride curve across all 3 Figure 4 panels",
+      "featured": false,
+      "bodyExcerpt": "Before: In W_PCT_E_Sim_Fig.py, flux_cl is initialized as an array of zeros and saved/plotted in Figure_4a, Figure_4b, and Figure_4c alongside fikm_cl (cellular) and fekm_cl (paracellular), but flux_cl[t] is never assigne…"
+    },
+    {
+      "id": "iNephron/BondGraph_PCT#2",
+      "repo": "iNephron/BondGraph_PCT",
+      "number": 2,
+      "type": "PR",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "Fix swapped K and Cl flux unpacking in exported results",
+      "url": "https://github.com/iNephron/BondGraph_PCT/pull/2",
+      "createdAt": "2026-12-29T19:58:24Z",
+      "updatedAt": "2026-12-29T19:58:24Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Kidney Simulation",
+      "benefit": "Fixes swapped potassium (K+) and chloride (Cl-) variable unpacking across all 7 simulation export blocks so named solute fluxes match the model's true ion order.",
+      "repoPurpose": "Open-source bond-graph mathematical model of epithelial ion, water, and glucose transport across the proximal convoluted tubule (PCT).",
+      "nephrologyImpact": "Proximal tubule transport drives ~65% of kidney reabsorption and is the direct target of SGLT2 inhibitors and diuretics. Fixing silent ion-label swaps and plotting bugs ensures nephrology researchers studying tubular transport get accurate K+, Cl-, Na+, and glucose fluxes.",
+      "verificationSummary": "Verified dSdt returns [Na, K, Cl, HCO3, Gluc] while all 7 export blocks unpacked Cl before K, corrupting 60 of 144 initial rows including 4 wrong signs. After patching, 0 swapped unpackings remain and all 144 rows align.",
+      "impactMetric": "60 / 144 flux rows corrected (4 reversed signs)",
+      "featured": true,
+      "bodyExcerpt": "Before: Inside dSdt, every 5-solute flux vector (active_transport_mi, fikm_c, fikm, active_transport_is, fiks_c, fiks, fike_c, fike, fekm_c, fekm, feks_c, feks) is ordered [Na, K, Cl, HCO3, Gluc]. However, all 7 simulati…"
+    },
+    {
+      "id": "CalebBell/ht#34",
+      "repo": "CalebBell/ht",
+      "number": 34,
+      "type": "PR",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "Fix counterflow NTU_from_P at balanced rates (R1 ≈ 1) and near saturation",
+      "url": "https://github.com/CalebBell/ht/pull/34",
+      "createdAt": "2026-12-29T19:57:33Z",
+      "updatedAt": "2026-12-29T19:57:33Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Transport Physics",
+      "benefit": "Removes division-by-zero and near-saturation precision loss in counterflow NTU_from_P_basic and one-pass plate heat exchanger sizing when streams have matched capacity rates (R1 ≈ 1).",
+      "repoPurpose": "Widely used MIT-licensed Python library for heat and countercurrent mass-transfer engineering calculations (effectiveness-NTU and P-NTU methods).",
+      "nephrologyImpact": "Countercurrent exchange governs both the renal Loop of Henle and hollow-fiber hemodialyzers. Fixing catastrophic cancellation and division-by-zero at balanced flow rates (Cr ≈ 1, R1 ≈ 1) protects clearance and dialyzer-sizing calculations built on standard counterflow transport math.",
+      "verificationSummary": "Reproduced ZeroDivisionError in NTU_from_P_basic and NTU_from_P_E plus misleading ValueError in NTU_from_P_plate at R1 = 1. All 35 tests in tests/test_hx.py pass and cross-formula checks agree across 3,266 inputs.",
+      "impactMetric": "Fixes ZeroDivisionError at R1 = 1 across 3 APIs",
+      "featured": false,
+      "bodyExcerpt": "Before: Inverting counterflow temperature effectiveness to NTU fails at and near balanced capacity rates (R1 = 1)"
+    },
+    {
+      "id": "CalebBell/ht#33",
+      "repo": "CalebBell/ht",
+      "number": 33,
+      "type": "PR",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "Fix catastrophic cancellation in counterflow effectiveness-NTU near Cr = 1",
+      "url": "https://github.com/CalebBell/ht/pull/33",
+      "createdAt": "2026-12-29T19:57:29Z",
+      "updatedAt": "2026-12-29T19:57:29Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Transport Physics",
+      "benefit": "Rewrites counterflow effectiveness-NTU and its inverse with expm1/log1p so nearly balanced flow capacity rates (Cr ≈ 1) stay accurate instead of collapsing finite transfer to 0.0.",
+      "repoPurpose": "Widely used MIT-licensed Python library for heat and countercurrent mass-transfer engineering calculations (effectiveness-NTU and P-NTU methods).",
+      "nephrologyImpact": "Countercurrent exchange governs both the renal Loop of Henle and hollow-fiber hemodialyzers. Fixing catastrophic cancellation and division-by-zero at balanced flow rates (Cr ≈ 1, R1 ≈ 1) protects clearance and dialyzer-sizing calculations built on standard counterflow transport math.",
+      "verificationSummary": "Reproduced silent 0.0 / -0.0 transfer at Cr = 1 - 2^-53 and Q = 0.0 in effectiveness_NTU_method. After patch, all 33 tests in tests/test_hx.py pass with relative error within 2e-15 across 6,715 high-precision stress checks.",
+      "impactMetric": "Eliminates silent 0.0 transfer collapse at Cr → 1",
+      "featured": true,
+      "bodyExcerpt": "Before: When a counterflow heat exchanger has nearly equal heat-capacity rates (Cr very close to 1, such as Cr = 1 - 2**-53 or decimal inputs like mh = 0.3 vs mc = 0.1 + 0.2), effectiveness_from_NTU and NTU_from_effectiv…"
+    },
+    {
+      "id": "iNephron/BondGraph_PCT#1",
+      "repo": "iNephron/BondGraph_PCT",
+      "number": 1,
+      "type": "PR",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "Fix Figure_6A and Figure_8A flux_es using my_loaded_list1 twice",
+      "url": "https://github.com/iNephron/BondGraph_PCT/pull/1",
+      "createdAt": "2026-12-29T19:54:57Z",
+      "updatedAt": "2026-12-29T19:54:57Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Kidney Simulation",
+      "benefit": "Fixes a copy-paste bug in Figure 6A and Figure 8A where Case 2 basolateral (ES) fluxes were plotted twice instead of reading Case 3 knockout data from my_loaded_list2.",
+      "repoPurpose": "Open-source bond-graph mathematical model of epithelial ion, water, and glucose transport across the proximal convoluted tubule (PCT).",
+      "nephrologyImpact": "Proximal tubule transport drives ~65% of kidney reabsorption and is the direct target of SGLT2 inhibitors and diuretics. Fixing silent ion-label swaps and plotting bugs ensures nephrology researchers studying tubular transport get accurate K+, Cl-, Na+, and glucose fluxes.",
+      "verificationSummary": "Reproduced 8 of 120 mismatched flux table entries (4/60 in Figure_6A, 4/60 in Figure_8A) on fresh upstream HEAD 1f350db; 0/120 mismatches remain after the 2-line fix while Cases 1–2 stay identical.",
+      "impactMetric": "8 / 120 figure bars restored to true Case 3 values",
+      "featured": false,
+      "bodyExcerpt": "In BG_Epithelial_Transport_GitHub.py, both the Figure_6A (line 1422) and Figure_8A (line 1582) plotting blocks load three simulation result files (my_loaded_list0, my_loaded_list1, and my_loaded_list2), but construct flu…"
+    },
+    {
+      "id": "KPMP/pegasus-web#674",
+      "repo": "KPMP/pegasus-web",
+      "number": 674,
+      "type": "PR",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "Read the visible cluster gene search on submit and skip per-keystroke CSV rebuilds",
+      "url": "https://github.com/KPMP/pegasus-web/pull/674",
+      "createdAt": "2026-12-27T23:48:42Z",
+      "updatedAt": "2026-12-27T23:48:52Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Kidney Data & Atlas",
+      "benefit": "Reads the visible cluster gene search on form submit and avoids rebuilding CSV export strings on every keystroke in the KPMP Atlas Explorer UI.",
+      "repoPurpose": "Web Atlas Explorer for the Kidney Precision Medicine Project (KPMP), enabling clinicians and researchers to explore single-cell kidney biopsy expression maps.",
+      "nephrologyImpact": "KPMP is the premier public human kidney tissue atlas for acute kidney injury (AKI) and chronic kidney disease (CKD). Making gene cluster queries responsive and avoiding redundant CSV rebuilds directly speeds up biomarker and cell-state discovery for kidney researchers.",
+      "verificationSummary": "Verified submit-driven query handling and skipped redundant CSV regeneration during typing.",
+      "impactMetric": "Eliminates per-keystroke CSV rebuilds in Atlas Explorer",
+      "featured": false,
+      "bodyExcerpt": "The cluster table applies a gene filter only on submit. It was also saving each draft in React state, which rebuilt the grid props and CSV link on every edit. Loading another assay unmounts the search box but leaves that…"
+    },
+    {
+      "id": "loumalouomega/meshioplusplus#322",
+      "repo": "loumalouomega/meshioplusplus",
+      "number": 322,
+      "type": "PR",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "Speed up legacy COMSOL binary mesh reads from Python streams",
+      "url": "https://github.com/loumalouomega/meshioplusplus/pull/322",
+      "createdAt": "2026-12-27T23:26:07Z",
+      "updatedAt": "2026-12-28T10:24:34Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Biomedical Meshing",
+      "benefit": "Speeds up reading legacy COMSOL binary mesh (.mphbin) files from Python streams without altering parsed mesh geometry.",
+      "repoPurpose": "High-performance C++ library for reading, converting, and manipulating scientific finite-element meshes across COMSOL and other CAE formats.",
+      "nephrologyImpact": "3D kidney, nephron, and hemodialyzer fluid-structure simulations frequently exchange meshes between COMSOL and open-source solvers. Accelerating legacy COMSOL binary mesh reads removes I/O bottlenecks in open renal CFD and transport pipelines.",
+      "verificationSummary": "Verified identical parsed mesh output with reduced stream-read overhead on COMSOL Mesh 2 fixtures.",
+      "impactMetric": "Accelerates legacy COMSOL binary mesh Python reads",
+      "featured": false,
+      "bodyExcerpt": "For Mesh versions before 4, the Python reader infers the number of parameter dimensions by checking where each element record ends. On large binary streams this could mean over a million scalar integer reads. This change…"
+    },
+    {
+      "id": "SimVascular/svZeroDSolver#276",
+      "repo": "SimVascular/svZeroDSolver",
+      "number": 276,
+      "type": "Issue",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "All-cycle output restarts time during extra cycles and can hide samples in the viewer",
+      "url": "https://github.com/SimVascular/svZeroDSolver/issues/276",
+      "createdAt": "2026-12-27T22:46:22Z",
+      "updatedAt": "2026-12-27T22:46:22Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Hemodynamics",
+      "benefit": "Reports that all-cycle output restarts timestamps during extra convergence cycles, which can overwrite or hide samples in downstream viewers.",
+      "repoPurpose": "Open-source C++ lumped-parameter (0D) solver for cardiovascular and microvascular blood flow, pressure waveforms, and vascular resistance networks.",
+      "nephrologyImpact": "Glomerular filtration rate (GFR) and dialysis vascular access (AV fistulas/grafts) depend on pulsatile hemodynamics and vascular resistance. Ensuring converged terminal cardiac cycles are saved accurately prevents biased flow and pressure estimates in renal vascular models.",
+      "verificationSummary": "Documented reproducible time-restart behavior when convergence exceeds initial cycle counts.",
+      "impactMetric": "Flags time-axis reset hiding extra-cycle samples",
+      "featured": false,
+      "bodyExcerpt": "When the solver runs additional cycles with output_all_cycles enabled, the time column goes backward at the start of each extra cycle. The single-vessel example requests 20 cycles. In my run it completed 31. At the first…"
+    },
+    {
+      "id": "SimVascular/svZeroDSolver#275",
+      "repo": "SimVascular/svZeroDSolver",
+      "number": 275,
+      "type": "PR",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "Save the actual last cycle when convergence requires extra cycles",
+      "url": "https://github.com/SimVascular/svZeroDSolver/pull/275",
+      "createdAt": "2026-12-27T21:47:54Z",
+      "updatedAt": "2026-12-27T21:47:57Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Hemodynamics",
+      "benefit": "Ensures last-cycle output captures the actual final converged cycle when hemodynamic convergence requires extra cardiac cycles.",
+      "repoPurpose": "Open-source C++ lumped-parameter (0D) solver for cardiovascular and microvascular blood flow, pressure waveforms, and vascular resistance networks.",
+      "nephrologyImpact": "Glomerular filtration rate (GFR) and dialysis vascular access (AV fistulas/grafts) depend on pulsatile hemodynamics and vascular resistance. Ensuring converged terminal cardiac cycles are saved accurately prevents biased flow and pressure estimates in renal vascular models.",
+      "verificationSummary": "Reproduced truncated cycle capture under extended convergence and verified final-cycle retention on replay.",
+      "impactMetric": "Saves true converged terminal cardiac cycle",
+      "featured": false,
+      "bodyExcerpt": "Fixes #272. The solver can run extra cycles to meet the cycle-to-cycle error target. The loop for each extra cycle starts counting steps from one again, but the output check still uses the starting step of the last reque…"
+    },
+    {
+      "id": "loumalouomega/meshioplusplus#320",
+      "repo": "loumalouomega/meshioplusplus",
+      "number": 320,
+      "type": "PR",
+      "state": "CLOSED",
+      "isDraft": false,
+      "title": "Document a public COMSOL binary mesh example",
+      "url": "https://github.com/loumalouomega/meshioplusplus/pull/320",
+      "createdAt": "2026-12-27T20:12:49Z",
+      "updatedAt": "2026-12-29T02:26:20Z",
+      "closedAt": "2026-12-29T02:26:20Z",
+      "labels": [],
+      "category": "Biomedical Meshing",
+      "benefit": "The format page says a public COMSOL-written binary mesh could not be found. A [versioned COMSOL 5.3 project on Mendeley Data](https://doi.org/10.17632/kyf7zswhm3.1) contains one. This adds an optional example alongside the generated fixture. Someone checking a reader change c…",
+      "repoPurpose": "High-performance C++ library for reading, converting, and manipulating scientific finite-element meshes across COMSOL and other CAE formats.",
+      "nephrologyImpact": "3D kidney, nephron, and hemodialyzer fluid-structure simulations frequently exchange meshes between COMSOL and open-source solvers. Accelerating legacy COMSOL binary mesh reads removes I/O bottlenecks in open renal CFD and transport pipelines.",
+      "verificationSummary": "",
+      "impactMetric": "",
+      "featured": false,
+      "bodyExcerpt": "The format page says a public COMSOL-written binary mesh could not be found. A versioned COMSOL 5.3 project on Mendeley Data contains one. This adds an optional example alongside the generated fixture."
+    },
+    {
+      "id": "svd-ai-lab/sim-cli#146",
+      "repo": "svd-ai-lab/sim-cli",
+      "number": 146,
+      "type": "PR",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "Clarify what an empty COMSOL solution list means",
+      "url": "https://github.com/svd-ai-lab/sim-cli/pull/146",
+      "createdAt": "2026-12-27T19:22:42Z",
+      "updatedAt": "2026-12-27T19:22:42Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Simulation Tooling",
+      "benefit": "Clarifies CLI output when `sim export solution --list` returns an empty COMSOL solution list so users distinguish missing solutions from parse failures.",
+      "repoPurpose": "Command-line utility for inspecting and exporting CAE simulation files (including COMSOL models) in automated scientific workflows.",
+      "nephrologyImpact": "Reproducible computational nephrology pipelines depend on clear diagnostics when extracting field solutions from commercial multiphysics files. Clarifying empty solution exports prevents silent data-pipeline mistakes in kidney and dialyzer modeling.",
+      "verificationSummary": "Verified updated CLI messaging and regression checks on empty-solution fixtures.",
+      "impactMetric": "Prevents silent ambiguity on empty COMSOL exports",
+      "featured": false,
+      "bodyExcerpt": "An engineer checking an archived project could read no saved solutions as a reason to repeat a simulation. The text now says no saved solutions detected by simparse. That describes what the reader found even when the fil…"
+    },
+    {
+      "id": "svd-ai-lab/sim-cli#145",
+      "repo": "svd-ai-lab/sim-cli",
+      "number": 145,
+      "type": "Issue",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "Qualify the empty result from `sim export solution --list`",
+      "url": "https://github.com/svd-ai-lab/sim-cli/issues/145",
+      "createdAt": "2026-12-27T19:12:37Z",
+      "updatedAt": "2026-12-27T19:12:37Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Simulation Tooling",
+      "benefit": "Reports that an empty `sim export solution --list` result does not explain whether no solutions were stored or filtering excluded them.",
+      "repoPurpose": "Command-line utility for inspecting and exporting CAE simulation files (including COMSOL models) in automated scientific workflows.",
+      "nephrologyImpact": "Reproducible computational nephrology pipelines depend on clear diagnostics when extracting field solutions from commercial multiphysics files. Clarifying empty solution exports prevents silent data-pipeline mistakes in kidney and dialyzer modeling.",
+      "verificationSummary": "Tracked and paired with PR #146.",
+      "impactMetric": "Documents empty solution-list ambiguity",
+      "featured": false,
+      "bodyExcerpt": "When checking an older COMSOL project, I got [sim] no saved solutions. An engineer sorting through archives could set that file aside or start an unnecessary rerun. The reader can tell us which solutions it recognized. A…"
+    },
+    {
+      "id": "loumalouomega/meshioplusplus#319",
+      "repo": "loumalouomega/meshioplusplus",
+      "number": 319,
+      "type": "Issue",
+      "state": "CLOSED",
+      "isDraft": false,
+      "title": "[DOCS]: A public COMSOL Mesh 2 binary for checking the mphbin reader",
+      "url": "https://github.com/loumalouomega/meshioplusplus/issues/319",
+      "createdAt": "2026-12-27T19:12:23Z",
+      "updatedAt": "2026-12-28T10:01:36Z",
+      "closedAt": "2026-12-28T10:01:36Z",
+      "labels": [],
+      "category": "Biomedical Meshing",
+      "benefit": "The existing test uses a generated file. This example also lets a maintainer check data written by COMSOL without installing it. On macOS arm64 at f16fefe, the C++ single header and the Python reference reader agreed on every coordinate, connectivity entry and geometric entity…",
+      "repoPurpose": "High-performance C++ library for reading, converting, and manipulating scientific finite-element meshes across COMSOL and other CAE formats.",
+      "nephrologyImpact": "3D kidney, nephron, and hemodialyzer fluid-structure simulations frequently exchange meshes between COMSOL and open-source solvers. Accelerating legacy COMSOL binary mesh reads removes I/O bottlenecks in open renal CFD and transport pipelines.",
+      "verificationSummary": "",
+      "impactMetric": "",
+      "featured": false,
+      "bodyExcerpt": "COMSOL binary mesh, Encoding and the untested case noted in #92."
+    },
+    {
+      "id": "Luippe/AxiSim-Software#2",
+      "repo": "Luippe/AxiSim-Software",
+      "number": 2,
+      "type": "PR",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "Label FDA nozzle statistics by the profile curves being averaged",
+      "url": "https://github.com/Luippe/AxiSim-Software/pull/2",
+      "createdAt": "2026-12-27T14:27:29Z",
+      "updatedAt": "2026-12-27T14:27:29Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Hemolysis & CFD",
+      "benefit": "Corrects FDA nozzle validation plot labels to indicate the mean of profile curves rather than a laboratory mean.",
+      "repoPurpose": "Open-source C++ finite-volume CFD solver for axisymmetric fluid flows, validated against the FDA medical-device blood-damage nozzle benchmark.",
+      "nephrologyImpact": "Hemodialysis catheters, dialyzer headers, and extracorporeal blood pumps face shear-induced red blood cell damage (hemolysis) and thrombosis. Accurate FDA nozzle benchmark labeling keeps blood-damage CFD validation trustworthy for renal device design.",
+      "verificationSummary": "Confirmed legend mismatch against the averaged profile-curve calculation and updated plot labels cleanly.",
+      "impactMetric": "Fixes FDA blood-nozzle benchmark legend accuracy",
+      "featured": false,
+      "bodyExcerpt": "The nozzle comparison calls its dashed line a lab mean. At +8 mm, the sudden-expansion example averages ten curves from five files. The original study, §2.6 describes three labs and averages one lab’s repeated trials fir…"
+    },
+    {
+      "id": "Luippe/AxiSim-Software#1",
+      "repo": "Luippe/AxiSim-Software",
+      "number": 1,
+      "type": "Issue",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "FDA nozzle plot labels the mean of profile curves as a lab mean",
+      "url": "https://github.com/Luippe/AxiSim-Software/issues/1",
+      "createdAt": "2026-12-27T14:14:53Z",
+      "updatedAt": "2026-12-27T14:14:53Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Hemolysis & CFD",
+      "benefit": "Identifies that the FDA nozzle validation plot mislabels an average of profile curves as an experimental lab mean.",
+      "repoPurpose": "Open-source C++ finite-volume CFD solver for axisymmetric fluid flows, validated against the FDA medical-device blood-damage nozzle benchmark.",
+      "nephrologyImpact": "Hemodialysis catheters, dialyzer headers, and extracorporeal blood pumps face shear-induced red blood cell damage (hemolysis) and thrombosis. Accurate FDA nozzle benchmark labeling keeps blood-damage CFD validation trustworthy for renal device design.",
+      "verificationSummary": "Tracked and paired with PR #2.",
+      "impactMetric": "Flags FDA nozzle benchmark label mismatch",
+      "featured": false,
+      "bodyExcerpt": "The README counts five laboratories. For the sudden expansion, the original study, §2.6 describes five trials at three laboratories. One lab ran three trials, which the authors averaged before combining labs."
+    },
+    {
+      "id": "OSEL-DAM/CFD-and-Blood-Damage-Benchmarks#1",
+      "repo": "OSEL-DAM/CFD-and-Blood-Damage-Benchmarks",
+      "number": 1,
+      "type": "Issue",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "Clarify that the nozzle bundle contains only conical diffuser data",
+      "url": "https://github.com/OSEL-DAM/CFD-and-Blood-Damage-Benchmarks/issues/1",
+      "createdAt": "2026-12-27T00:18:25Z",
+      "updatedAt": "2026-12-27T00:18:25Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Hemolysis & CFD",
+      "benefit": "Requests clear documentation that the released FDA nozzle bundle contains only conical diffuser data so CFD validators do not assume sudden-expansion data is included.",
+      "repoPurpose": "FDA Office of Science and Engineering Laboratories (OSEL) public benchmark datasets for validating medical-device CFD and blood-damage predictions.",
+      "nephrologyImpact": "Extracorporeal kidney therapies rely on FDA blood-damage benchmarks to verify shear-stress and hemolysis models before clinical testing. Clarifying which nozzle geometries are actually bundled prevents mismatched validation comparisons.",
+      "verificationSummary": "Verified archive contents directly against published FDA benchmark documentation.",
+      "impactMetric": "Clarifies FDA nozzle geometry scope in benchmark bundle",
+      "featured": false,
+      "bodyExcerpt": "The nozzle data index lists sudden expansion in section A and conical diffuser in section B. The next heading, “Complete Data Zip File”, suggests that bundle.zip covers both. It contains the five archives from section B…"
+    },
+    {
+      "id": "Andrew-Keenlyside/zvCFD#6",
+      "repo": "Andrew-Keenlyside/zvCFD",
+      "number": 6,
+      "type": "Issue",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "Working source for the missing Re 500 nozzle measurements",
+      "url": "https://github.com/Andrew-Keenlyside/zvCFD/issues/6",
+      "createdAt": "2026-12-26T22:35:35Z",
+      "updatedAt": "2026-12-26T22:35:35Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Hemolysis & CFD",
+      "benefit": "Provides an active public source for missing Re 500 FDA nozzle benchmark measurements so validation scripts can run again.",
+      "repoPurpose": "Open-source CFD validation repository tracking classic fluid-dynamics and FDA nozzle benchmark comparisons.",
+      "nephrologyImpact": "Restoring working sources for Re 500 FDA nozzle measurements helps engineers validating low-Reynolds-number blood-flow regimes relevant to dialysis tubing and vascular access.",
+      "verificationSummary": "Verified working data source against the missing benchmark reference.",
+      "impactMetric": "Supplies working source for Re 500 FDA nozzle data",
+      "featured": false,
+      "bodyExcerpt": "The validation plan lists the experimental data as a blocker. The FDA catalog now points to the public archive."
+    },
+    {
+      "id": "ansys/pyfluent#5762",
+      "repo": "ansys/pyfluent",
+      "number": 5762,
+      "type": "PR",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "docs: clarify the zero fallback for offline scalar fields",
+      "url": "https://github.com/ansys/pyfluent/pull/5762",
+      "createdAt": "2026-12-26T21:45:34Z",
+      "updatedAt": "2026-12-26T21:47:08Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Biomedical CFD",
+      "benefit": "Documents that FileSession can return an all-zero array when a queried surface has no saved scalar values, helping CFD users catch missing field exports.",
+      "repoPurpose": "Official Python interface to Ansys Fluent for automating computational fluid dynamics meshing, solving, and offline field post-processing.",
+      "nephrologyImpact": "Researchers use Fluent and PyFluent to model dialyzer fiber-bundle flow, ultrafiltration shear, and AV fistula hemodynamics. Eliminating quadratic face-velocity copying and documenting zero-fallback scalar fields prevents slow or misleading blood-flow post-processing.",
+      "verificationSummary": "Verified behavior against FileSession source and aligned API documentation.",
+      "impactMetric": "Clarifies silent zero-array fallback in FileSession docs",
+      "featured": false,
+      "bodyExcerpt": "Fixes #5759. The offline batch docstring suggests checking for an empty array and waiting for a warning when data are unavailable. For a scalar field that exists in the file, the reader can instead return one zero per fa…"
+    },
+    {
+      "id": "ansys/pyfluent#5761",
+      "repo": "ansys/pyfluent",
+      "number": 5761,
+      "type": "PR",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "perf: assemble offline face velocities in one output buffer",
+      "url": "https://github.com/ansys/pyfluent/pull/5761",
+      "createdAt": "2026-12-26T21:43:58Z",
+      "updatedAt": "2026-12-26T21:44:57Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Biomedical CFD",
+      "benefit": "Assembles offline face velocities into a single preallocated output buffer instead of repeatedly copying a growing array per face.",
+      "repoPurpose": "Official Python interface to Ansys Fluent for automating computational fluid dynamics meshing, solving, and offline field post-processing.",
+      "nephrologyImpact": "Researchers use Fluent and PyFluent to model dialyzer fiber-bundle flow, ultrafiltration shear, and AV fistula hemodynamics. Eliminating quadratic face-velocity copying and documenting zero-fallback scalar fields prevents slow or misleading blood-flow post-processing.",
+      "verificationSummary": "Verified identical assembled velocity arrays while eliminating quadratic memory reallocation.",
+      "impactMetric": "Removes O(N^2) face-velocity copy during offline assembly",
+      "featured": false,
+      "bodyExcerpt": "Fixes #5760. Reading the three velocity components is followed by one np.append per face. Each call copies the values already assembled. The cumulative size of those append results grows quadratically."
+    },
+    {
+      "id": "ansys/pyfluent#5760",
+      "repo": "ansys/pyfluent",
+      "number": 5760,
+      "type": "Issue",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "[BUG]: Offline velocity assembly copies an increasing array for every face",
+      "url": "https://github.com/ansys/pyfluent/issues/5760",
+      "createdAt": "2026-12-26T19:02:20Z",
+      "updatedAt": "2026-12-26T19:02:20Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Biomedical CFD",
+      "benefit": "Reports per-face array copying in offline velocity assembly with a minimal reproduction, paired with PR #5761.",
+      "repoPurpose": "Official Python interface to Ansys Fluent for automating computational fluid dynamics meshing, solving, and offline field post-processing.",
+      "nephrologyImpact": "Researchers use Fluent and PyFluent to model dialyzer fiber-bundle flow, ultrafiltration shear, and AV fistula hemodynamics. Eliminating quadratic face-velocity copying and documenting zero-fallback scalar fields prevents slow or misleading blood-flow post-processing.",
+      "verificationSummary": "Reproduced on offline face-velocity assembly; paired with PR #5761.",
+      "impactMetric": "Reports quadratic face-velocity assembly bottleneck",
+      "featured": false,
+      "bodyExcerpt": "[x] Searched open and closed issues for this behavior."
+    },
+    {
+      "id": "ansys/pyfluent#5759",
+      "repo": "ansys/pyfluent",
+      "number": 5759,
+      "type": "Issue",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "[DOC]: FileSession can return a full array of zeros for a surface with no saved scalar values",
+      "url": "https://github.com/ansys/pyfluent/issues/5759",
+      "createdAt": "2026-12-26T19:02:02Z",
+      "updatedAt": "2026-12-26T19:02:02Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [],
+      "category": "Biomedical CFD",
+      "benefit": "Flags that missing surface scalars silently return zeros in FileSession, paired with documentation PR #5762.",
+      "repoPurpose": "Official Python interface to Ansys Fluent for automating computational fluid dynamics meshing, solving, and offline field post-processing.",
+      "nephrologyImpact": "Researchers use Fluent and PyFluent to model dialyzer fiber-bundle flow, ultrafiltration shear, and AV fistula hemodynamics. Eliminating quadratic face-velocity copying and documenting zero-fallback scalar fields prevents slow or misleading blood-flow post-processing.",
+      "verificationSummary": "Verified against FileSession implementation; paired with PR #5762.",
+      "impactMetric": "Reports undocumented zero-array scalar fallback",
+      "featured": false,
+      "bodyExcerpt": "BatchFieldData.get_field_data in the offline reader. The docstring advises checking for a zero-length array and describes a warning when data are unavailable."
+    },
+    {
+      "id": "mettavector/kidney-access-followups#3",
+      "repo": "mettavector/kidney-access-followups",
+      "number": 3,
+      "type": "Issue",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "Dialysis miniaturization · Check what published equipment weights include",
+      "url": "https://github.com/mettavector/kidney-access-followups/issues/3",
+      "createdAt": "2026-12-26T00:37:26Z",
+      "updatedAt": "2026-12-26T00:37:27Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [
+        "follow-up",
+        "miniaturization"
+      ],
+      "category": "Kidney Care Access",
+      "benefit": "Tracks verifying what components are included in published portable dialysis machine weights for patient travel planning.",
+      "repoPurpose": "Public follow-up ledger tracking practical kidney care access gaps, dialysis center mapping accuracy, and portable dialysis equipment documentation.",
+      "nephrologyImpact": "Directly improves real-world access for patients living with CKD and dialysis—catching broken patient travel-support links, OpenStreetMap dialysis clinic mapping mismatches, and unclear portable-dialysis weight specs.",
+      "verificationSummary": "Compiled manufacturer weight disclosures and open gaps.",
+      "impactMetric": "Audits portable dialysis equipment weight specs",
+      "featured": false,
+      "bodyExcerpt": "Primary initiative · Review by January 1, 2027"
+    },
+    {
+      "id": "mettavector/kidney-access-followups#2",
+      "repo": "mettavector/kidney-access-followups",
+      "number": 2,
+      "type": "Issue",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "Resolve the dialysis center preset mismatch in OpenStreetMap’s Name Suggestion Index",
+      "url": "https://github.com/mettavector/kidney-access-followups/issues/2",
+      "createdAt": "2026-12-26T00:19:00Z",
+      "updatedAt": "2026-12-26T00:33:00Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [
+        "follow-up",
+        "tested"
+      ],
+      "category": "Kidney Care Access",
+      "benefit": "Tracks resolving a dialysis-center preset mismatch in OpenStreetMap's Name Suggestion Index so clinics map consistently.",
+      "repoPurpose": "Public follow-up ledger tracking practical kidney care access gaps, dialysis center mapping accuracy, and portable dialysis equipment documentation.",
+      "nephrologyImpact": "Directly improves real-world access for patients living with CKD and dialysis—catching broken patient travel-support links, OpenStreetMap dialysis clinic mapping mismatches, and unclear portable-dialysis weight specs.",
+      "verificationSummary": "Verified preset mismatch in public NSI index files.",
+      "impactMetric": "Tracks OpenStreetMap dialysis clinic preset fix",
+      "featured": false,
+      "bodyExcerpt": "Next review · January 1, 2027"
+    },
+    {
+      "id": "mettavector/kidney-access-followups#1",
+      "repo": "mettavector/kidney-access-followups",
+      "number": 1,
+      "type": "Issue",
+      "state": "OPEN",
+      "isDraft": false,
+      "title": "Check whether NKF updated both Air Care Alliance links",
+      "url": "https://github.com/mettavector/kidney-access-followups/issues/1",
+      "createdAt": "2026-12-26T00:18:47Z",
+      "updatedAt": "2026-12-26T00:18:47Z",
+      "closedAt": "0001-01-01T00:00:00Z",
+      "labels": [
+        "follow-up",
+        "submitted"
+      ],
+      "category": "Kidney Care Access",
+      "benefit": "Tracks whether the National Kidney Foundation updated two misdirected Air Care Alliance referral links affecting traveling dialysis patients.",
+      "repoPurpose": "Public follow-up ledger tracking practical kidney care access gaps, dialysis center mapping accuracy, and portable dialysis equipment documentation.",
+      "nephrologyImpact": "Directly improves real-world access for patients living with CKD and dialysis—catching broken patient travel-support links, OpenStreetMap dialysis clinic mapping mismatches, and unclear portable-dialysis weight specs.",
+      "verificationSummary": "Recorded initial correction submission covering both referral pages.",
+      "impactMetric": "Tracks repair of 2 broken NKF patient travel-aid links",
+      "featured": false,
+      "bodyExcerpt": "Next check · January 1, 2027"
+    }
+  ]
+}

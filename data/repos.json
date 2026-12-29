@@ -1,0 +1,62 @@
+{
+  "iNephron/BondGraph_PCT": {
+    "category": "Kidney Simulation",
+    "purpose": "Open-source bond-graph mathematical model of epithelial ion, water, and glucose transport across the proximal convoluted tubule (PCT).",
+    "nephrologyImpact": "Proximal tubule transport drives ~65% of kidney reabsorption and is the direct target of SGLT2 inhibitors and diuretics. Fixing silent ion-label swaps and plotting bugs ensures nephrology researchers studying tubular transport get accurate K+, Cl-, Na+, and glucose fluxes."
+  },
+  "iNephron/W-PCT-E": {
+    "category": "Kidney Simulation",
+    "purpose": "Modular Python implementation of the Weinstein epithelial proximal convoluted tubule (W-PCT-E) physiological transport model.",
+    "nephrologyImpact": "The Weinstein PCT model is a foundational benchmark in computational nephrology for electrolyte balance and NHE3/transporter regulation. Fixing numerical blowups, stale solver handoffs, and missing chloride totals makes published renal transport simulations reliable and reproducible."
+  },
+  "CalebBell/ht": {
+    "category": "Transport Physics",
+    "purpose": "Widely used MIT-licensed Python library for heat and countercurrent mass-transfer engineering calculations (effectiveness-NTU and P-NTU methods).",
+    "nephrologyImpact": "Countercurrent exchange governs both the renal Loop of Henle and hollow-fiber hemodialyzers. Fixing catastrophic cancellation and division-by-zero at balanced flow rates (Cr ≈ 1, R1 ≈ 1) protects clearance and dialyzer-sizing calculations built on standard counterflow transport math."
+  },
+  "KPMP/pegasus-web": {
+    "category": "Kidney Data & Atlas",
+    "purpose": "Web Atlas Explorer for the Kidney Precision Medicine Project (KPMP), enabling clinicians and researchers to explore single-cell kidney biopsy expression maps.",
+    "nephrologyImpact": "KPMP is the premier public human kidney tissue atlas for acute kidney injury (AKI) and chronic kidney disease (CKD). Making gene cluster queries responsive and avoiding redundant CSV rebuilds directly speeds up biomarker and cell-state discovery for kidney researchers."
+  },
+  "SimVascular/svZeroDSolver": {
+    "category": "Hemodynamics",
+    "purpose": "Open-source C++ lumped-parameter (0D) solver for cardiovascular and microvascular blood flow, pressure waveforms, and vascular resistance networks.",
+    "nephrologyImpact": "Glomerular filtration rate (GFR) and dialysis vascular access (AV fistulas/grafts) depend on pulsatile hemodynamics and vascular resistance. Ensuring converged terminal cardiac cycles are saved accurately prevents biased flow and pressure estimates in renal vascular models."
+  },
+  "loumalouomega/meshioplusplus": {
+    "category": "Biomedical Meshing",
+    "purpose": "High-performance C++ library for reading, converting, and manipulating scientific finite-element meshes across COMSOL and other CAE formats.",
+    "nephrologyImpact": "3D kidney, nephron, and hemodialyzer fluid-structure simulations frequently exchange meshes between COMSOL and open-source solvers. Accelerating legacy COMSOL binary mesh reads removes I/O bottlenecks in open renal CFD and transport pipelines."
+  },
+  "svd-ai-lab/sim-cli": {
+    "category": "Simulation Tooling",
+    "purpose": "Command-line utility for inspecting and exporting CAE simulation files (including COMSOL models) in automated scientific workflows.",
+    "nephrologyImpact": "Reproducible computational nephrology pipelines depend on clear diagnostics when extracting field solutions from commercial multiphysics files. Clarifying empty solution exports prevents silent data-pipeline mistakes in kidney and dialyzer modeling."
+  },
+  "Luippe/AxiSim-Software": {
+    "category": "Hemolysis & CFD",
+    "purpose": "Open-source C++ finite-volume CFD solver for axisymmetric fluid flows, validated against the FDA medical-device blood-damage nozzle benchmark.",
+    "nephrologyImpact": "Hemodialysis catheters, dialyzer headers, and extracorporeal blood pumps face shear-induced red blood cell damage (hemolysis) and thrombosis. Accurate FDA nozzle benchmark labeling keeps blood-damage CFD validation trustworthy for renal device design."
+  },
+  "ansys/pyfluent": {
+    "category": "Biomedical CFD",
+    "purpose": "Official Python interface to Ansys Fluent for automating computational fluid dynamics meshing, solving, and offline field post-processing.",
+    "nephrologyImpact": "Researchers use Fluent and PyFluent to model dialyzer fiber-bundle flow, ultrafiltration shear, and AV fistula hemodynamics. Eliminating quadratic face-velocity copying and documenting zero-fallback scalar fields prevents slow or misleading blood-flow post-processing."
+  },
+  "OSEL-DAM/CFD-and-Blood-Damage-Benchmarks": {
+    "category": "Hemolysis & CFD",
+    "purpose": "FDA Office of Science and Engineering Laboratories (OSEL) public benchmark datasets for validating medical-device CFD and blood-damage predictions.",
+    "nephrologyImpact": "Extracorporeal kidney therapies rely on FDA blood-damage benchmarks to verify shear-stress and hemolysis models before clinical testing. Clarifying which nozzle geometries are actually bundled prevents mismatched validation comparisons."
+  },
+  "Andrew-Keenlyside/zvCFD": {
+    "category": "Hemolysis & CFD",
+    "purpose": "Open-source CFD validation repository tracking classic fluid-dynamics and FDA nozzle benchmark comparisons.",
+    "nephrologyImpact": "Restoring working sources for Re 500 FDA nozzle measurements helps engineers validating low-Reynolds-number blood-flow regimes relevant to dialysis tubing and vascular access."
+  },
+  "mettavector/kidney-access-followups": {
+    "category": "Kidney Care Access",
+    "purpose": "Public follow-up ledger tracking practical kidney care access gaps, dialysis center mapping accuracy, and portable dialysis equipment documentation.",
+    "nephrologyImpact": "Directly improves real-world access for patients living with CKD and dialysis—catching broken patient travel-support links, OpenStreetMap dialysis clinic mapping mismatches, and unclear portable-dialysis weight specs."
+  }
+}
